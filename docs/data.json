@@ -2,16 +2,16 @@
  "meta": {
   "title": "Competitor Radar",
   "niche": "Client-experience and booking software for salons, spas, medspas, and barbershops",
-  "updated": "2026-11-12T02:30:24+00:00",
+  "updated": "2026-11-16T15:53:34+00:00",
   "window_days": 30,
   "repo": "nico497/Boulevard-Radar",
   "first_run": false,
   "errors": [],
   "pending": 0,
   "analysis_stale": false,
-  "per_run": 400,
+  "per_run": 200,
   "tracking_since": "2026-10-19T03:02:34+00:00",
-  "tracking_days": 23
+  "tracking_days": 28
  },
  "types": [
   [
@@ -48,81 +48,80 @@
   ]
  ],
  "analysis": {
-  "summary": "Zenoti is stacking rival comparisons and customer stories aimed at buyers. Mangomint and Phorest publish heavily for learners and customers, while Mindbody, Vagaro and Fresha were quiet.",
+  "summary": "Zenoti is the one rival pushing hard at buyers, with comparisons and customer stories. Boulevard mostly refreshed old pages, while Mindbody and Vagaro went quiet.",
   "points": [
    {
-    "text": "Zenoti updated its page against Boulevard, framing it around payroll, memberships and medspa charting. Switchers will see that rival framing.",
+    "text": "Zenoti added 35 new pages against Boulevard's 5, mostly comparisons and customer stories aimed at buyers.",
     "names": [
      "Boulevard",
      "Zenoti"
     ]
    },
    {
-    "text": "Mangomint has two guides on switching software inside 52 new and updated how-to pages. It makes a move look easy.",
+    "text": "Zenoti has a page aimed straight at Boulevard buyers, comparing payroll, memberships and medspa charting.",
     "names": [
-     "Mangomint"
+     "Boulevard",
+     "Zenoti"
     ]
    },
    {
-    "text": "Boulevard added 3 new rival comparisons but removed 36 pages, including a chargeback explainer and a spa marketing plan.",
+    "text": "Mangomint added 56 pages, mostly how-to guides on payroll setup and phone porting, plus a switch-without-downtime page.",
     "names": [
-     "Boulevard"
+     "Mangomint"
     ]
    }
   ],
   "plays": {
    "Boulevard": {
-    "play": "Rival comparisons and customer stories that push multi-location owners to switch.",
-    "aimed": "Multi-location owners weighing a switch"
+    "play": "Refreshes old comparison, case study and product pages; only 5 new, three of them comparisons.",
+    "aimed": "Buyers comparing and switching providers"
    },
    "Zenoti": {
-    "play": "21 case studies, mostly new, plus 10 comparisons, many against rivals' medspa and multi-site features.",
-    "aimed": "Buyers comparing salon, spa, medspa software"
+    "play": "Large batch of comparisons and customer stories, including rival-vs-rival matchups, built to capture buyers.",
+    "aimed": "Multi-location salon, spa, medspa buyers"
    },
    "Mindbody": {
-    "play": "No new or updated pages. It deleted 21 pages, including its rival comparison pages.",
-    "aimed": "Unclear; no page data"
+    "play": "Went quiet: no new or updated pages, and removed its competitor comparison pages.",
+    "aimed": "Unclear; mostly templated business pages"
    },
    "Vagaro": {
-    "play": "193 templated pages and no activity this period. Likely directory-style pages for providers.",
-    "aimed": "Providers on its platform"
+    "play": "No new or updated pages; the site is mostly 345 templated pro pages.",
+    "aimed": "Solo beauty pros"
    },
    "Mangomint": {
-    "play": "61 new pages, mostly how-to help guides on payroll, phone, tips and AI receptionist.",
-    "aimed": "Current customers and new switchers"
+    "play": "Push on its AI receptionist plus a big library of how-to and payroll help guides.",
+    "aimed": "Current customers and switchers"
    },
    "Phorest": {
-    "play": "67 new and 87 updated pages: podcast, research, how-tos and events, with big bulk edits.",
-    "aimed": "Salon owners, from learning to buying"
+    "play": "Podcast episodes, salon-owner advice and med spa pages; most updates came from bulk site edits.",
+    "aimed": "Current salon owners, med spa clinics"
    },
    "Fresha": {
-    "play": "Only 4 pages on the site. No content strategy visible.",
-    "aimed": "Unclear; no page data"
+    "play": "Only 4 pages found, so there is no content play to read.",
+    "aimed": "Not enough data"
    }
   },
   "shared": [
    {
     "title": "Rival comparison pages",
-    "text": "Boulevard has 9, Zenoti 10 and Phorest 12. Zenoti even has a page against Boulevard. Mindbody deleted its vs pages, leaving that ground open.",
+    "text": "Zenoti has 15 and Boulevard has 9. Zenoti also writes rival-vs-rival matchups like Fresha vs Booksy. Both name each other, so switchers will see both pitches.",
     "names": [
      "Boulevard",
-     "Zenoti",
-     "Phorest"
+     "Zenoti"
     ]
    },
    {
-    "title": "AI receptionist pitch",
-    "text": "Mangomint promotes Mira, Zenoti has AI receptionist and scribe stories, Phorest covers AI features, Boulevard has a Beau case. AI is now a standard buyer pitch.",
+    "title": "AI receptionist stories",
+    "text": "Mangomint pushes its AI receptionist, Mira, across several pages. Boulevard (Oak & Steel) and Zenoti (Buff Wax Spot) each show it in one customer story, so Mangomint owns the topic.",
     "names": [
      "Boulevard",
      "Zenoti",
-     "Mangomint",
-     "Phorest"
+     "Mangomint"
     ]
    },
    {
-    "title": "Medspa software pages",
-    "text": "Zenoti, Phorest and Boulevard each run medspa pages. Zenoti also compares itself with medspa tools like AestheticsPro and PatientNow.",
+    "title": "Medspa software",
+    "text": "Boulevard, Zenoti and Phorest all updated med spa pages. Zenoti adds charting comparisons (AestheticsPro, PatientNow). Boulevard has an EMR (patient records) page. Expect a crowded fight for medspa buyers.",
     "names": [
      "Boulevard",
      "Zenoti",
@@ -132,29 +131,36 @@
   ],
   "gaps": [
    {
-    "title": "Multi-location switch playbook",
-    "text": "Mangomint has two switching guides, and one targets solo providers. No page shown covers moving a many-site brand. Boulevard has proof like Fellow Barber's 12 locations."
+    "title": "Multi-location switching playbook",
+    "text": "Only Mangomint publishes switching help, and it targets small shops. No one offers a step-by-step guide for moving a multi-location brand, a clear opening for Boulevard."
    },
    {
-    "title": "Multi-location benchmark research",
-    "text": "Phorest has 10 research pages and Zenoti one, a 2024 benchmark. Boulevard has none. Fresh data from its 30+ location clients could win trust."
+    "title": "Multi-location operator guides",
+    "text": "Fellow Barber (12 locations) and Face Foundrié (30+) appear only as case studies. No one publishes ongoing playbooks for running many sites, which Boulevard could own."
    },
    {
-    "title": "Payroll and tips explainers",
-    "text": "Mangomint has about 15 new payroll guides, and Zenoti's Boulevard page leads with payroll. No Boulevard payroll page appears in the pages shown."
+    "title": "Fresh industry benchmark report",
+    "text": "Zenoti's only research page is its 2024 benchmark, and Boulevard has none. A current, multi-location salon and spa data report is open ground."
    }
   ],
-  "versus": {}
+  "versus": {
+   "Zenoti": "Zenoti publishes far more: 35 new pages against Boulevard's 5, with 21 case studies against Boulevard's 11.",
+   "Mindbody": "Mindbody published nothing new and dropped its vs pages, while Boulevard keeps nine comparison pages live and added three.",
+   "Vagaro": "Vagaro is idle, with no new or updated pages. Boulevard refreshed 34 pages and still has a Boulevard vs. Vagaro page.",
+   "Mangomint": "Mangomint writes how-to help (51 pages) for owners. Boulevard writes buying-stage pages: comparisons, case studies and landing pages.",
+   "Phorest": "Phorest leans on podcasts and owner advice. Boulevard focuses on buying-stage pages and has just one how-to page.",
+   "Fresha": "Fresha shows only 4 pages, so there is nothing to compare with Boulevard's 557."
+  }
  },
  "sites": [
   {
    "name": "Boulevard",
    "site": "https://www.joinblvd.com",
    "you": true,
-   "n": 38,
+   "n": 39,
    "site_pages": 557,
-   "n_prev": 2,
-   "refreshed": 36,
+   "n_prev": 69,
+   "refreshed": 38,
    "mix": {
     "compare": 9,
     "howto": 1,
@@ -163,12 +169,12 @@
     "case": 11,
     "opinion": 1,
     "news": 2,
-    "landing": 9
+    "landing": 10
    },
    "stages": {
     "learning": 10,
     "comparing": 6,
-    "buying": 21,
+    "buying": 22,
     "customers": 1
    },
    "topics": [
@@ -197,8 +203,8 @@
     "Salon email marketing",
     "How to find stylists for your salon"
    ],
-   "new": 6,
-   "updated": 32,
+   "new": 5,
+   "updated": 34,
    "bulk": [],
    "programmatic": [],
    "ok": true,
@@ -207,33 +213,33 @@
    "url": "https://www.joinblvd.com/sitemap.xml",
    "pages": 557,
    "undated": 463,
-   "new_urls": 1,
-   "play": "Rival comparisons and customer stories that push multi-location owners to switch.",
-   "aimed": "Multi-location owners weighing a switch"
+   "new_urls": 0,
+   "play": "Refreshes old comparison, case study and product pages; only 5 new, three of them comparisons.",
+   "aimed": "Buyers comparing and switching providers"
   },
   {
    "name": "Zenoti",
    "site": "https://www.zenoti.com",
    "you": false,
-   "n": 46,
-   "site_pages": 602,
-   "n_prev": 112,
+   "n": 50,
+   "site_pages": 607,
+   "n_prev": 143,
    "refreshed": 21,
    "mix": {
-    "compare": 10,
+    "compare": 15,
     "howto": 1,
     "list": 1,
     "research": 1,
     "case": 21,
     "opinion": 0,
-    "news": 3,
+    "news": 2,
     "landing": 9
    },
    "stages": {
     "learning": 3,
     "comparing": 4,
-    "buying": 36,
-    "customers": 3
+    "buying": 41,
+    "customers": 2
    },
    "topics": [
     "beauty wellness industry trends insights",
@@ -242,14 +248,14 @@
     "spa online booking software",
     "salon email marketing automation software"
    ],
-   "unclassified": 0,
+   "unclassified": 1,
    "removed": 3,
    "removed_titles": [
     "Medspa software lp",
     "Salon spa roi calculator",
     "The Q2 2026 Beauty & Wellness Marketing Calendar"
    ],
-   "new": 31,
+   "new": 35,
    "updated": 15,
    "bulk": [],
    "programmatic": [],
@@ -257,18 +263,18 @@
    "error": null,
    "method": "sitemap",
    "url": "https://www.zenoti.com/sitemap.xml",
-   "pages": 602,
+   "pages": 607,
    "undated": 0,
-   "new_urls": 4,
-   "play": "21 case studies, mostly new, plus 10 comparisons, many against rivals' medspa and multi-site features.",
-   "aimed": "Buyers comparing salon, spa, medspa software"
+   "new_urls": 5,
+   "play": "Large batch of comparisons and customer stories, including rival-vs-rival matchups, built to capture buyers.",
+   "aimed": "Multi-location salon, spa, medspa buyers"
   },
   {
    "name": "Mindbody",
    "site": "https://www.mindbodyonline.com",
    "you": false,
    "n": 0,
-   "site_pages": 1015,
+   "site_pages": 1018,
    "n_prev": 0,
    "refreshed": 0,
    "mix": {
@@ -313,8 +319,8 @@
    "programmatic": [
     {
      "section": "business",
-     "pages": 807,
-     "new": 17
+     "pages": 810,
+     "new": 20
     },
     {
      "section": "company",
@@ -326,18 +332,18 @@
    "error": null,
    "method": "sitemap",
    "url": "https://www.mindbodyonline.com/sitemap.xml",
-   "pages": 1015,
+   "pages": 1018,
    "undated": 0,
-   "new_urls": 1,
-   "play": "No new or updated pages. It deleted 21 pages, including its rival comparison pages.",
-   "aimed": "Unclear; no page data"
+   "new_urls": 3,
+   "play": "Went quiet: no new or updated pages, and removed its competitor comparison pages.",
+   "aimed": "Unclear; mostly templated business pages"
   },
   {
    "name": "Vagaro",
    "site": "https://www.vagaro.com",
    "you": false,
    "n": 0,
-   "site_pages": 193,
+   "site_pages": 367,
    "n_prev": 0,
    "refreshed": 0,
    "mix": {
@@ -358,10 +364,9 @@
    },
    "topics": [],
    "unclassified": 0,
-   "removed": 2,
+   "removed": 1,
    "removed_titles": [
-    "Paypro and go",
-    "Pos hardware"
+    "Paypro and go"
    ],
    "new": 0,
    "updated": 0,
@@ -369,41 +374,41 @@
    "programmatic": [
     {
      "section": "pro",
-     "pages": 193,
-     "new": 2
+     "pages": 345,
+     "new": 175
     }
    ],
    "ok": true,
    "error": null,
    "method": "sitemap",
    "url": "https://www.vagaro.com/pro/sitemap.xml",
-   "pages": 193,
+   "pages": 345,
    "undated": 0,
-   "new_urls": 0,
-   "play": "193 templated pages and no activity this period. Likely directory-style pages for providers.",
-   "aimed": "Providers on its platform"
+   "new_urls": 173,
+   "play": "No new or updated pages; the site is mostly 345 templated pro pages.",
+   "aimed": "Solo beauty pros"
   },
   {
    "name": "Mangomint",
    "site": "https://www.mangomint.com",
    "you": false,
-   "n": 78,
-   "site_pages": 870,
-   "n_prev": 57,
-   "refreshed": 18,
+   "n": 77,
+   "site_pages": 880,
+   "n_prev": 72,
+   "refreshed": 22,
    "mix": {
     "compare": 0,
-    "howto": 52,
+    "howto": 51,
     "list": 8,
-    "research": 3,
+    "research": 2,
     "case": 5,
     "opinion": 2,
     "news": 4,
-    "landing": 4
+    "landing": 5
    },
    "stages": {
     "learning": 34,
-    "comparing": 5,
+    "comparing": 4,
     "buying": 10,
     "customers": 29
    },
@@ -414,68 +419,63 @@
     "phone number porting setup guide",
     "transfer phone number to mangomint"
    ],
-   "unclassified": 9,
+   "unclassified": 2,
    "removed": 2,
    "removed_titles": [
     "Kalvin",
     "8 reasons to choose Mangomint's in-app phone system | Mangomint Salon and Spa Software"
    ],
-   "new": 61,
-   "updated": 17,
+   "new": 56,
+   "updated": 21,
    "bulk": [],
    "programmatic": [],
    "ok": true,
    "error": null,
    "method": "sitemap",
-   "url": "https://www.mangomint.com/sitemap.xml",
-   "pages": 870,
-   "undated": 104,
-   "new_urls": 2,
-   "play": "61 new pages, mostly how-to help guides on payroll, phone, tips and AI receptionist.",
-   "aimed": "Current customers and new switchers"
+   "url": "https://mangomint.com/sitemap.xml",
+   "pages": 879,
+   "undated": 106,
+   "new_urls": 10,
+   "play": "Push on its AI receptionist plus a big library of how-to and payroll help guides.",
+   "aimed": "Current customers and switchers"
   },
   {
    "name": "Phorest",
    "site": "https://www.phorest.com",
    "you": false,
-   "n": 154,
+   "n": 127,
    "site_pages": 4655,
-   "n_prev": 214,
-   "refreshed": 95,
+   "n_prev": 190,
+   "refreshed": 98,
    "mix": {
-    "compare": 12,
-    "howto": 67,
+    "compare": 4,
+    "howto": 49,
     "list": 0,
-    "research": 10,
+    "research": 9,
     "case": 1,
     "opinion": 31,
     "news": 18,
     "landing": 15
    },
    "stages": {
-    "learning": 69,
-    "comparing": 26,
-    "buying": 27,
+    "learning": 64,
+    "comparing": 15,
+    "buying": 16,
     "customers": 32
    },
    "topics": [
     "reduce salon no-shows",
-    "payment system costs for salons",
     "salon owners summit 2026 event coverage",
-    "multi-location aesthetic clinic software",
-    "ai features for salon management"
+    "strategic delegation for salon owners",
+    "phorestfm podcast season launch",
+    "aesthetic clinic software revenue protection"
    ],
    "unclassified": 0,
    "removed": 0,
    "removed_titles": [],
-   "new": 67,
-   "updated": 87,
+   "new": 37,
+   "updated": 90,
    "bulk": [
-    {
-     "type": "edit",
-     "day": "2026-10-16",
-     "pages": 22
-    },
     {
      "type": "edit",
      "day": "2026-10-27",
@@ -526,8 +526,8 @@
    "pages": 4655,
    "undated": 18,
    "new_urls": 0,
-   "play": "67 new and 87 updated pages: podcast, research, how-tos and events, with big bulk edits.",
-   "aimed": "Salon owners, from learning to buying"
+   "play": "Podcast episodes, salon-owner advice and med spa pages; most updates came from bulk site edits.",
+   "aimed": "Current salon owners, med spa clinics"
   },
   {
    "name": "Fresha",
@@ -568,11 +568,263 @@
    "pages": 4,
    "undated": 1,
    "new_urls": 0,
-   "play": "Only 4 pages on the site. No content strategy visible.",
-   "aimed": "Unclear; no page data"
+   "play": "Only 4 pages found, so there is no content play to read.",
+   "aimed": "Not enough data"
   }
  ],
  "pages": [
+  {
+   "site": "Boulevard",
+   "url": "https://www.joinblvd.com/roi-calculator",
+   "title": "See How Much You Could Save | Switch to Software by Boulevard",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "ROI calculator salon booking software",
+   "search": "ROI calculator salon software",
+   "why": "Helps prospects quantify financial benefits before switching to Boulevard."
+  },
+  {
+   "site": "Boulevard",
+   "url": "https://www.joinblvd.com/medical-spa-software",
+   "title": "Medspa EMR Software for Med Spas | Boulevard",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "Medical spa EMR software platform",
+   "search": "best EMR software for medical spas",
+   "why": "Converts med spa owners evaluating practice management solutions with feature-rich pitch."
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare",
+   "title": "Zenoti comparisons: how Zenoti compares with other salon and spa software",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "compare",
+   "stage": "buying",
+   "topic": "Zenoti vs competitor salon spa software",
+   "search": "Zenoti vs Mindbody vs Boulevard salon software",
+   "why": "Hub for buyers evaluating Zenoti against direct competitors during purchase decision."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/blog/",
+   "title": "Blog | Mangomint Salon and Spa Software",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "landing",
+   "stage": "learning",
+   "topic": "Salon spa business management guides",
+   "search": "how to run successful salon spa",
+   "why": "Establishes thought leadership and captures early-stage research about salon operations."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/blog/how-to-recognize-and-prevent-fraud-with-online-sales/",
+   "title": "How to recognize and prevent fraud with online sales | Mangomint Salon and Spa Software",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": "2026-10-02T00:00:00+00:00",
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Online payment fraud prevention for salons",
+   "search": "how to prevent online payment fraud",
+   "why": "Educates salon owners on fraud risks, positioning Mangomint's payment features as protective."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/blog/body-chart-templates/",
+   "title": "Free body chart template downloads (PDF) | Mangomint Salon and Spa Software",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": "2026-10-06T00:00:00+00:00",
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "list",
+   "stage": "learning",
+   "topic": "Body chart templates for wellness",
+   "search": "free body chart templates PDF",
+   "why": "Attracts med spa and salon owners researching intake documentation tools."
+  },
+  {
+   "site": "Phorest",
+   "url": "https://www.phorest.com/ca/blog/med-spa-software-clinical-workflows/",
+   "title": "Med Spa Software for Clinical Workflows | Phorest",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": "2026-10-16T09:17:24+00:00",
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Med spa software clinical workflows",
+   "search": "med spa software clinical workflows",
+   "why": "Educates prospects on med spa software requirements and positions Phorest as clinical-grade solution."
+  },
+  {
+   "site": "Phorest",
+   "url": "https://www.phorest.com/au/grow/",
+   "title": "Grow With Phorest 2026 - Parent | Phorest",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": "2026-01-08T15:52:05+00:00",
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "landing",
+   "stage": "customers",
+   "topic": "Membership management features 2026",
+   "search": "salon membership software features",
+   "why": "Educates existing customers on new membership features and upsells payment terminals."
+  },
+  {
+   "site": "Boulevard",
+   "url": "https://www.joinblvd.com/blog/beauty-franchise-opportunities",
+   "title": "Beauty Franchise Opportunities: How to Compare Models",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": "2026-10-19T06:00:00+00:00",
+   "first_seen": "2026-10-26T13:10:07+00:00",
+   "type": "compare",
+   "stage": "learning",
+   "topic": "Beauty franchise opportunities comparison",
+   "search": "best beauty franchise opportunities",
+   "why": "Establishes Boulevard expertise with salon owners exploring franchise options early."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/meetmira/",
+   "title": "Mira: AI Receptionist for Salons & Spas | Mangomint",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-10-26T13:10:07+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "AI receptionist for salons spas",
+   "search": "AI receptionist for salons spas",
+   "why": "Showcases key product feature to drive demos and trials from prospects."
+  },
+  {
+   "site": "Phorest",
+   "url": "https://www.phorest.com/fm/phorest-fm-episode-340/",
+   "title": "PhorestFM Episode 340: Alec Neville on Knowing What You Bring, Who You Need on the Bus & How You Want to Grow | Phorest",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": "2026-10-30T14:42:29+00:00",
+   "first_seen": "2026-11-09T16:28:45+00:00",
+   "type": "opinion",
+   "stage": "learning",
+   "topic": "Building beauty business leadership team",
+   "search": "how to build beauty business leadership",
+   "why": "Establishes thought leadership by featuring experienced beauty industry executives sharing advice."
+  },
+  {
+   "site": "Phorest",
+   "url": "https://www.phorest.com/ca/fm/phorest-fm-episode-340/",
+   "title": "PhorestFM Episode 340: Alec Neville on Knowing What You Bring, Who You Need on the Bus & How You Want to Grow | Phorest",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "updated",
+   "published": "2026-10-30T14:42:29+00:00",
+   "first_seen": "2026-11-09T16:28:45+00:00",
+   "type": "opinion",
+   "stage": "learning",
+   "topic": "Building a beauty business leadership",
+   "search": "how to build a beauty business",
+   "why": "Builds thought leadership by featuring industry experts discussing salon and beauty business growth."
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/aestheticspro-vs-patientnow",
+   "title": "AestheticsPro vs PatientNow (2026): Charting, AI, Pricing",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "new",
+   "published": "2026-11-11T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:53:34+00:00",
+   "type": "compare",
+   "stage": "buying",
+   "topic": "AestheticsPro vs PatientNow medspas",
+   "search": "AestheticsPro vs PatientNow medspa software",
+   "why": "Captures buyers comparing two specific competitors, positions Zenoti as superior choice."
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/fresha-vs-booksy",
+   "title": "Fresha vs Booksy (2026): Fees, Booking and Growth Compared",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "new",
+   "published": "2026-11-11T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:53:34+00:00",
+   "type": "compare",
+   "stage": "buying",
+   "topic": "Fresha vs Booksy salon software",
+   "search": "fresha vs booksy for salons spas",
+   "why": "Positions Zenoti as superior alternative to competitors during active consideration."
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/fresha-vs-square",
+   "title": "Fresha vs Square (2026): Pricing, Fees, AI and Payroll",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "new",
+   "published": "2026-11-11T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:53:34+00:00",
+   "type": "compare",
+   "stage": "buying",
+   "topic": "Fresha vs Square salon booking",
+   "search": "Fresha vs Square salon booking software",
+   "why": "Captures salon owners comparing two rivals and shows Zenoti as superior alternative."
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/glossgenius-vs-square",
+   "title": "GlossGenius vs Square (2026): Pricing, AI and Medspa Tools",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "new",
+   "published": "2026-11-11T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:53:34+00:00",
+   "type": "compare",
+   "stage": "buying",
+   "topic": "GlossGenius vs Square salon booking",
+   "search": "GlossGenius vs Square for salons",
+   "why": "Captures customers evaluating competing platforms before switching to Zenoti."
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/squire-vs-booksy",
+   "title": "Squire vs Booksy (2026): Pricing, Walk-ins and AI Compared",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "new",
+   "published": "2026-11-11T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:53:34+00:00",
+   "type": "compare",
+   "stage": "buying",
+   "topic": "Squire vs Booksy comparison",
+   "search": "Squire vs Booksy barbershop salon",
+   "why": "Captures buyers comparing competitors and positions Zenoti as superior alternative solution."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/blog/the-2027-beauty-and-wellness-calendar-celebrations-holidays-and-more/",
+   "title": "2027 beauty and wellness calendar: Celebrations, holidays, and more | Mangomint Salon and Spa Software",
+   "date": "2026-11-16T15:53:34+00:00",
+   "kind": "new",
+   "published": "2026-11-13T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:53:34+00:00",
+   "type": "list",
+   "stage": "learning",
+   "topic": "2027 beauty wellness calendar celebrations",
+   "search": "beauty wellness calendar 2027 holidays",
+   "why": "Gives salon owners marketing ideas for campaigns tied to seasonal events."
+  },
   {
    "site": "Boulevard",
    "url": "https://www.joinblvd.com/blog",
@@ -754,20 +1006,6 @@
    "topic": "Beauty wellness industry trends insights",
    "search": "salon spa medspa industry trends 2026",
    "why": "Establishes thought leadership and attracts salon/spa owners researching industry benchmarks."
-  },
-  {
-   "site": "Zenoti",
-   "url": "https://www.zenoti.com/compare",
-   "title": "Zenoti comparisons: how Zenoti compares with other salon and spa software",
-   "date": "2026-11-12T02:30:24+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Zenoti vs competitor salon spa software",
-   "search": "Zenoti vs Mindbody vs Boulevard salon software",
-   "why": "Hub for buyers evaluating Zenoti against direct competitors during purchase decision."
   },
   {
    "site": "Mangomint",
@@ -1092,6 +1330,132 @@
    "why": "Educates salon owners on integrated marketing systems before they consider buying solutions."
   },
   {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/learn/use-redeem-a-membership-during-checkout/",
+   "title": "Using a Service-Based Membership During Checkout | Mangomint Salon and Spa Software",
+   "date": "2026-11-09T23:44:35+00:00",
+   "kind": "unknown",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "customers",
+   "topic": "Using membership during checkout",
+   "search": "how to redeem membership checkout",
+   "why": "Helps existing salon staff understand membership redemption workflows."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/learn/how-to-use-redeem-a-package-during-checkout/",
+   "title": "Using a Package During Checkout | Mangomint Salon and Spa Software",
+   "date": "2026-11-09T23:20:00+00:00",
+   "kind": "unknown",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "customers",
+   "topic": "package redemption checkout",
+   "search": "how to redeem package at checkout",
+   "why": "Guides existing users through package application during booking checkout."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/learn/how-to-take-payments-with-the-front-desk-display/",
+   "title": "Taking Payments with the Front Desk Display | Mangomint Salon and Spa Software",
+   "date": "2026-11-09T18:37:34+00:00",
+   "kind": "unknown",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "customers",
+   "topic": "Front desk payment processing",
+   "search": "how to take payments front desk display",
+   "why": "Helps existing salon staff master payment checkout via their display."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/learn/how-do-i-collect-tips-on-a-zero-balance-sale/",
+   "title": "Collecting a Tip on a Zero-Balance Sale | Mangomint Salon and Spa Software",
+   "date": "2026-11-09T18:37:33+00:00",
+   "kind": "unknown",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "customers",
+   "topic": "Collecting tips on zero-balance sales",
+   "search": "how to collect tips zero balance sale",
+   "why": "Helps existing salon/spa customers maximize tip collection from prepaid services."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/learn/client-self-check-out/",
+   "title": "Client Self Checkout in Mangomint | Mangomint Salon and Spa Software",
+   "date": "2026-11-09T18:37:33+00:00",
+   "kind": "unknown",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "customers",
+   "topic": "Client self checkout payments",
+   "search": "how to enable client self checkout",
+   "why": "Helps existing salon/spa customers use and configure the self-checkout feature."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/learn/how-to-charge-cards-on-file/",
+   "title": "Charging Credit Cards on File | Mangomint Salon and Spa Software",
+   "date": "2026-11-09T18:37:33+00:00",
+   "kind": "unknown",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "customers",
+   "topic": "Charging credit cards on file",
+   "search": "how to charge credit card on file",
+   "why": "Guides existing users through charging cards on file during checkout."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/learn/calculating-change-for-cash-transactions/",
+   "title": "Taking Cash Payments and Calculating Change | Mangomint Salon and Spa Software",
+   "date": "2026-11-09T18:37:33+00:00",
+   "kind": "unknown",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "customers",
+   "topic": "Taking cash payments calculating change",
+   "search": "how to take cash payments",
+   "why": "Helps existing users process cash transactions within their software."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/learn/advanced-settings-payments-checkout/",
+   "title": "Advanced Settings: Payments & Checkout | Mangomint Salon and Spa Software",
+   "date": "2026-11-09T18:37:33+00:00",
+   "kind": "unknown",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "customers",
+   "topic": "Payment and checkout settings configuration",
+   "search": "how to customize payments checkout settings",
+   "why": "Helps existing users configure payment options and checkout customization in their salon software."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/learn/how-to-use-redeem-a-gift-card-during-checkout/",
+   "title": "Redeeming a Gift Card During Checkout | Mangomint Salon and Spa Software",
+   "date": "2026-11-09T18:37:33+00:00",
+   "kind": "unknown",
+   "published": null,
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "howto",
+   "stage": "customers",
+   "topic": "Redeeming gift cards during checkout",
+   "search": "how to redeem gift card checkout",
+   "why": "Helps existing salon staff redeem gift cards during customer transactions."
+  },
+  {
    "site": "Boulevard",
    "url": "https://www.joinblvd.com/spa-software",
    "title": "Spa Scheduling & Management Software | Boulevard",
@@ -1118,20 +1482,6 @@
    "topic": "Medical spa booking software implementation",
    "search": "medical spa software zero no-shows",
    "why": "Demonstrates Boulevard's value to prospective medspa clients evaluating booking solutions."
-  },
-  {
-   "site": "Boulevard",
-   "url": "https://www.joinblvd.com/medical-spa-software",
-   "title": "Medspa EMR Software for Med Spas | Boulevard",
-   "date": "2026-11-09T16:28:45+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Medical spa EMR software platform",
-   "search": "best EMR software for medical spas",
-   "why": "Converts med spa owners evaluating practice management solutions with feature-rich pitch."
   },
   {
    "site": "Boulevard",
@@ -1370,20 +1720,6 @@
    "topic": "Med spa software clinical workflows",
    "search": "med spa software clinical features HIPAA",
    "why": "Educates med spa owners on clinical requirements while positioning Phorest as the all-in-one solution."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/grow/",
-   "title": "Grow With Phorest 2026 - Parent | Phorest",
-   "date": "2026-11-09T16:28:45+00:00",
-   "kind": "updated",
-   "published": "2026-01-08T15:52:05+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "customers",
-   "topic": "Membership management features 2026",
-   "search": "salon membership software features",
-   "why": "Educates existing customers on new membership features and upsells payment terminals."
   },
   {
    "site": "Phorest",
@@ -2238,34 +2574,6 @@
    "topic": "Boost salon retail sales",
    "search": "how to increase salon retail sales",
    "why": "Helps existing salon customers maximize holiday revenue with actionable retail strategies."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/fm/phorest-fm-episode-340/",
-   "title": "PhorestFM Episode 340: Alec Neville on Knowing What You Bring, Who You Need on the Bus & How You Want to Grow | Phorest",
-   "date": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
-   "published": "2026-10-30T14:42:29+00:00",
-   "first_seen": "2026-11-09T16:28:45+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "Building beauty business leadership team",
-   "search": "how to build beauty business leadership",
-   "why": "Establishes thought leadership by featuring experienced beauty industry executives sharing advice."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/fm/phorest-fm-episode-340/",
-   "title": "PhorestFM Episode 340: Alec Neville on Knowing What You Bring, Who You Need on the Bus & How You Want to Grow | Phorest",
-   "date": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
-   "published": "2026-10-30T14:42:29+00:00",
-   "first_seen": "2026-11-09T16:28:45+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "Building a beauty business leadership",
-   "search": "how to build a beauty business",
-   "why": "Builds thought leadership by featuring industry experts discussing salon and beauty business growth."
   },
   {
    "site": "Phorest",
@@ -3319,20 +3627,6 @@
   },
   {
    "site": "Mangomint",
-   "url": "https://www.mangomint.com/blog/salon-email-marketing-ideas/",
-   "title": "26 seasonal salon email and text marketing templates | Mangomint Salon and Spa Software",
-   "date": "2026-11-02T16:03:15+00:00",
-   "kind": "updated",
-   "published": "2026-03-31T00:00:00+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "list",
-   "stage": "learning",
-   "topic": "Seasonal salon email marketing templates",
-   "search": "salon email marketing ideas templates",
-   "why": "Educates salon owners on year-round marketing strategies with ready-to-use templates."
-  },
-  {
-   "site": "Mangomint",
    "url": "https://www.mangomint.com/blog/stylist-retention-is-more-than-a-commission-percentage/",
    "title": "Stylist retention is more than a commission percentage | Mangomint Salon and Spa Software",
    "date": "2026-11-02T16:03:15+00:00",
@@ -3974,6 +4268,20 @@
    "topic": "Client experience workflow training",
    "search": "salon admin productivity tools",
    "why": "Trains existing customers on using AI features to improve salon operations and client service."
+  },
+  {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/blog/8-features-your-iv-therapy-business-needs-in-2027/",
+   "title": "8 features your IV therapy business needs in 2027 | Mangomint Salon and Spa Software",
+   "date": "2026-11-01T00:00:00+00:00",
+   "kind": "unknown",
+   "published": "2026-11-01T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:53:34+00:00",
+   "type": "list",
+   "stage": "comparing",
+   "topic": "IV therapy software features",
+   "search": "IV therapy business software features 2027",
+   "why": "Shows IV therapy clinics what software features they need, positioning Mangomint's capabilities."
   },
   {
    "site": "Mangomint",
@@ -6006,20 +6314,6 @@
    "why": "Demonstrates ROI and client success to persuade salon owners evaluating booking software."
   },
   {
-   "site": "Boulevard",
-   "url": "https://www.joinblvd.com/blog/beauty-franchise-opportunities",
-   "title": "Beauty Franchise Opportunities: How to Compare Models",
-   "date": "2026-10-26T13:10:07+00:00",
-   "kind": "new",
-   "published": "2026-10-19T06:00:00+00:00",
-   "first_seen": "2026-10-26T13:10:07+00:00",
-   "type": "compare",
-   "stage": "learning",
-   "topic": "Beauty franchise opportunities comparison",
-   "search": "best beauty franchise opportunities",
-   "why": "Establishes Boulevard expertise with salon owners exploring franchise options early."
-  },
-  {
    "site": "Zenoti",
    "url": "https://www.zenoti.com/beauty-wellness-marketing-calendar-Q4-2026-ungated",
    "title": "The Q4 2026 Beauty & Wellness Marketing Calendar | Zenoti",
@@ -6340,20 +6634,6 @@
    "topic": "AI receptionist for salons spas",
    "search": "AI receptionist salon spa booking software",
    "why": "Promotes integrated AI receptionist solution to help buyers evaluate Mira + Mangomint."
-  },
-  {
-   "site": "Mangomint",
-   "url": "https://www.mangomint.com/meetmira/",
-   "title": "Mira: AI Receptionist for Salons & Spas | Mangomint",
-   "date": "2026-10-26T13:10:07+00:00",
-   "kind": "new",
-   "published": null,
-   "first_seen": "2026-10-26T13:10:07+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "AI receptionist for salons spas",
-   "search": "AI receptionist for salons spas",
-   "why": "Showcases key product feature to drive demos and trials from prospects."
   },
   {
    "site": "Mangomint",
@@ -7183,20 +7463,6 @@
   },
   {
    "site": "Boulevard",
-   "url": "https://www.joinblvd.com/roi-calculator",
-   "title": "See How Much You Could Save | Switch to Software by Boulevard",
-   "date": "2026-10-16T18:49:27+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "ROI calculator salon booking software",
-   "search": "ROI calculator salon software",
-   "why": "Helps prospects quantify financial benefits before switching to Boulevard."
-  },
-  {
-   "site": "Boulevard",
    "url": "https://www.joinblvd.com/why-boulevard",
    "title": "Why Boulevard | Built for Modern Salons, Spas, and Med Spas",
    "date": "2026-10-16T18:49:27+00:00",
@@ -7600,20 +7866,6 @@
    "topic": "Aesthetic clinic software clinical workflows",
    "search": "aesthetic clinic software clinical workflows",
    "why": "Educates prospects on what aesthetic clinic software needs beyond booking basics."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/blog/med-spa-software-clinical-workflows/",
-   "title": "Med Spa Software for Clinical Workflows | Phorest",
-   "date": "2026-10-16T09:17:24+00:00",
-   "kind": "new",
-   "published": "2026-10-16T09:17:24+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Med spa software clinical workflows",
-   "search": "med spa software clinical workflows",
-   "why": "Educates prospects on med spa software requirements and positions Phorest as clinical-grade solution."
   },
   {
    "site": "Phorest",
@@ -9059,20 +9311,6 @@
   },
   {
    "site": "Mangomint",
-   "url": "https://www.mangomint.com/blog/body-chart-templates/",
-   "title": "Free body chart template downloads (PDF) | Mangomint Salon and Spa Software",
-   "date": "2026-10-06T00:00:00+00:00",
-   "kind": "new",
-   "published": "2026-10-06T00:00:00+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "list",
-   "stage": "learning",
-   "topic": "Body chart templates for wellness",
-   "search": "free body chart templates PDF",
-   "why": "Attracts med spa and salon owners researching intake documentation tools."
-  },
-  {
-   "site": "Mangomint",
    "url": "https://www.mangomint.com/blog/personalized-salon-email-marketing/",
    "title": "Email personalization: The key to successful salon and spa email marketing: Personalization | Mangomint Salon and Spa Software",
    "date": "2026-10-06T00:00:00+00:00",
@@ -9440,7 +9678,7 @@
    "url": "https://www.phorest.com/au/blog/what-does-the-card-surcharge-ban-mean-for-australian-salons-and-clinics/",
    "title": "Surcharging Is Banned: What's Next for Salons & Clinics",
    "date": "2026-10-02T13:35:44+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-02T13:35:44+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "type": "howto",
@@ -9479,24 +9717,10 @@
   },
   {
    "site": "Mangomint",
-   "url": "https://www.mangomint.com/blog/how-to-recognize-and-prevent-fraud-with-online-sales/",
-   "title": "How to recognize and prevent fraud with online sales | Mangomint Salon and Spa Software",
-   "date": "2026-10-02T00:00:00+00:00",
-   "kind": "new",
-   "published": "2026-10-02T00:00:00+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Online payment fraud prevention for salons",
-   "search": "how to prevent online payment fraud",
-   "why": "Educates salon owners on fraud risks, positioning Mangomint's payment features as protective."
-  },
-  {
-   "site": "Mangomint",
    "url": "https://www.mangomint.com/blog/barbershop-marketing-ideas/",
    "title": "24 Barbershop marketing ideas to improve business performance | Mangomint Salon and Spa Software",
    "date": "2026-10-02T00:00:00+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-02T00:00:00+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "type": "list",
@@ -9510,7 +9734,7 @@
    "url": "https://www.mangomint.com/blog/medical-spa-tipping-etiquette/",
    "title": "A complete guide to med spa tipping and etiquette | Mangomint Salon and Spa Software",
    "date": "2026-10-02T00:00:00+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-02T00:00:00+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "type": "howto",
@@ -9524,7 +9748,7 @@
    "url": "https://www.mangomint.com/blog/barbershop-menu-ideas/",
    "title": "32 Barbershop menu ideas, services, and pricing examples | Mangomint Salon and Spa Software",
    "date": "2026-10-01T00:00:00+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-01T00:00:00+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "type": "list",
@@ -9566,7 +9790,7 @@
    "url": "https://www.phorest.com/au/release-notes/",
    "title": "Release Notes | Phorest",
    "date": "2026-09-30T16:46:57+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-09-30T16:46:57+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "type": "news",
@@ -9580,7 +9804,7 @@
    "url": "https://www.phorest.com/fi/release-notes/",
    "title": "Release Notes | Phorest",
    "date": "2026-09-30T16:46:57+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-09-30T16:46:57+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "type": "news",
@@ -9608,7 +9832,7 @@
    "url": "https://www.phorest.com/blog/why-87-of-aesthetics-patients-want-booking-confirmations/",
    "title": "Why 87% of Aesthetics Patients Want Booking Confirmations | Phorest",
    "date": "2026-09-30T08:54:31+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-09-30T08:54:31+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "type": "research",
@@ -9622,7 +9846,7 @@
    "url": "https://www.phorest.com/gb/blog/why-87-of-aesthetics-patients-want-booking-confirmations/",
    "title": "Why 87% of Aesthetics Patients Want Booking Confirmations | Phorest",
    "date": "2026-09-30T08:54:31+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-09-30T08:54:31+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "type": "research",
@@ -9692,7 +9916,7 @@
    "url": "https://www.phorest.com/us/blog/why-do-med-spa-ads-attract-the-wrong-patients-what-we-heard-at-aes-2026/",
    "title": "Why Do Med Spa Ads Attract the Wrong Patients? What We Heard at AES 2026. | Phorest",
    "date": "2026-09-29T14:14:23+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-09-29T14:14:23+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "type": "news",
@@ -11089,20 +11313,6 @@
   },
   {
    "site": "Mangomint",
-   "url": "https://www.mangomint.com/blog/",
-   "title": "Blog | Mangomint Salon and Spa Software",
-   "date": "2026-09-25T17:22:11+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "learning",
-   "topic": "Salon spa business management guides",
-   "search": "how to run successful salon spa",
-   "why": "Establishes thought leadership and captures early-stage research about salon operations."
-  },
-  {
-   "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/webhooks-integration/",
    "title": "Webhooks Integration with Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-09-25T16:56:19+00:00",
@@ -11957,622 +12167,6 @@
   },
   {
    "site": "Mangomint",
-   "url": "https://www.mangomint.com/learn/help-articles/online-booking/",
-   "title": "Online Booking with Mangomint - Overview | Mangomint Salon and Spa Software",
-   "date": "2026-09-17T15:05:07+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "customers",
-   "topic": "Online booking software features",
-   "search": "how to enable online booking salon",
-   "why": "Helps existing customers set up and optimize their online booking system."
-  },
-  {
-   "site": "Mangomint",
-   "url": "https://www.mangomint.com/learn/meta-pixel/",
-   "title": "Adding Your Meta Pixel to Mangomint | Mangomint Salon and Spa Software",
-   "date": "2026-09-17T15:05:07+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "customers",
-   "topic": "Add Meta Pixel to Mangomint",
-   "search": "how to add meta pixel mangomint",
-   "why": "Helps existing customers integrate Meta tracking with their booking system."
-  },
-  {
-   "site": "Mangomint",
-   "url": "https://www.mangomint.com/learn/faq-online-booking/",
-   "title": "FAQ: Online Booking | Mangomint Salon and Spa Software",
-   "date": "2026-09-17T15:05:07+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "customers",
-   "topic": "Online booking troubleshooting and setup",
-   "search": "online booking FAQ salon software",
-   "why": "Supports existing users with detailed FAQs on booking feature setup."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/compare/phorest-vs-meevo/",
-   "title": "Compare Salon & Med Spa Software | Phorest vs Meevo",
-   "date": "2026-09-17T10:52:51+00:00",
-   "kind": "updated",
-   "published": "2021-03-23T17:04:38+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Phorest vs Meevo salon software",
-   "search": "Phorest vs Meevo comparison",
-   "why": "Converts Meevo users by highlighting superior features and ease of switching."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/benefits/business-planning-growth/",
-   "title": "Software for Growth-Focused Salons & Med Spas | Phorest",
-   "date": "2026-09-17T10:43:48+00:00",
-   "kind": "updated",
-   "published": "2022-08-23T14:57:12+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Salon growth and business management software",
-   "search": "salon business management software growth",
-   "why": "Targets growth-focused salon owners evaluating tools to scale their business operations."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/industry/multi-location/",
-   "title": "Multi-Location Salon & Med Spa Software | Phorest",
-   "date": "2026-09-16T15:16:01+00:00",
-   "kind": "updated",
-   "published": "2021-10-22T12:34:30+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Multi-location salon spa software",
-   "search": "multi location salon software",
-   "why": "Targets group operators evaluating software for managing multiple sites at scale."
-  },
-  {
-   "site": "Mangomint",
-   "url": "https://www.mangomint.com/learn/payment-disputes/",
-   "title": "Payment Disputes | Mangomint Salon and Spa Software",
-   "date": "2026-09-16T00:08:32+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "customers",
-   "topic": "Payment disputes chargebacks",
-   "search": "how to handle payment disputes chargebacks",
-   "why": "Educates existing salon/spa customers on managing payment dispute issues and protecting revenue."
-  },
-  {
-   "site": "Mangomint",
-   "url": "https://www.mangomint.com/learn/adding-dns-records-to-squarespace/",
-   "title": "Adding DNS Records to Squarespace | Mangomint Salon and Spa Software",
-   "date": "2026-09-15T22:30:12+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "customers",
-   "topic": "Adding DNS records to Squarespace",
-   "search": "how to add DNS records Squarespace",
-   "why": "Helps existing customers configure email on Squarespace domains."
-  },
-  {
-   "site": "Mangomint",
-   "url": "https://www.mangomint.com/learn/signing-up-for-payment-processing/",
-   "title": "Signing Up for Payment Processing | Mangomint Salon and Spa Software",
-   "date": "2026-09-15T18:50:16+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "customers",
-   "topic": "Payment processing setup steps",
-   "search": "how to set up payment processing",
-   "why": "Helps existing users configure integrated payment features in their account."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/blog/how-much-time-does-ai-actually-save-a-salon-spa-or-clinic/",
-   "title": "How Much Time Does AI Actually Save a Salon, Spa, or Clinic? | Phorest",
-   "date": "2026-09-15T14:44:40+00:00",
-   "kind": "unknown",
-   "published": "2026-09-15T14:44:40+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "research",
-   "stage": "buying",
-   "topic": "AI time savings for salons spas",
-   "search": "how much time does AI save salon",
-   "why": "Converts skeptical owners by quantifying AI ROI with real numbers and setup costs."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/industry/multi-location/",
-   "title": "Multi-Location Salon & MedSpa Software | Phorest",
-   "date": "2026-09-15T14:22:29+00:00",
-   "kind": "bulk",
-   "published": "2021-10-22T12:34:30+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Multi-location salon software",
-   "search": "multi-location salon management software",
-   "why": "Targets salon groups deciding between unified platforms for enterprise operations."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/blog/med-spa-software-in-2026-the-buyers-checklist-every-clinic-owner-needs/",
-   "title": "Med Spa Software Buyer's Checklist 2026",
-   "date": "2026-09-15T13:11:42+00:00",
-   "kind": "bulk",
-   "published": "2026-07-23T11:35:09+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "med spa software buyer checklist",
-   "search": "med spa software 2026 features",
-   "why": "Captures clinic owners evaluating med spa platforms by establishing objective selection criteria."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/blog/med-spa-software-in-2026-the-buyers-checklist-every-clinic-owner-needs/",
-   "title": "Med Spa Software Buyer's Checklist 2026",
-   "date": "2026-09-15T13:11:24+00:00",
-   "kind": "bulk",
-   "published": "2026-07-23T11:35:09+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Med spa software selection criteria",
-   "search": "best med spa software 2026",
-   "why": "Captures med spa owners evaluating platforms by positioning Phorest against competitors like Nextech, Zenoti, and Vagaro."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/med-spa-software-in-2026-the-buyers-checklist-every-clinic-owner-needs/",
-   "title": "Aesthetic Clinic Software Buyer's Checklist 2026",
-   "date": "2026-09-15T13:11:02+00:00",
-   "kind": "bulk",
-   "published": "2026-07-23T11:35:09+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Aesthetic clinic software comparison",
-   "search": "best aesthetic clinic software 2026",
-   "why": "Helps clinic owners evaluate software options against Phorest during buying decision."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/med-spa-software-in-2026-the-buyers-checklist-every-clinic-owner-needs/",
-   "title": "Aesthetic Clinic Software Buyer's Checklist 2026",
-   "date": "2026-09-15T13:10:02+00:00",
-   "kind": "bulk",
-   "published": "2026-07-23T11:35:09+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Aesthetic clinic software comparison",
-   "search": "best aesthetic clinic software 2026",
-   "why": "Captures buyers evaluating med spa platforms by positioning Phorest against named competitors."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/med-spa-software-in-2026-the-buyers-checklist-every-clinic-owner-needs/",
-   "title": "Aesthetic Clinic Software Buyer's Checklist 2026",
-   "date": "2026-09-15T13:09:24+00:00",
-   "kind": "bulk",
-   "published": "2026-07-23T11:35:09+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Aesthetic clinic software evaluation",
-   "search": "best aesthetic clinic software 2026",
-   "why": "Positions Phorest against named competitors when clinics evaluate medspa platforms."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/best-med-spa-software-for-injectables-clinics-in-2026/",
-   "title": "Medi-Aesthetic Software for Injectables Clinics 2026",
-   "date": "2026-09-15T13:05:06+00:00",
-   "kind": "bulk",
-   "published": "2026-07-10T10:10:18+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic management software platforms",
-   "search": "best medi-aesthetic software injectables clinics",
-   "why": "Positions Phorest against competitors when clinic owners evaluate software options."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/best-med-spa-software-for-injectables-clinics-in-2026/",
-   "title": "Medi-Aesthetic Software for Injectables Clinics 2026",
-   "date": "2026-09-15T13:04:43+00:00",
-   "kind": "bulk",
-   "published": "2026-07-10T10:10:18+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic management software",
-   "search": "best aesthetic clinic software injectables",
-   "why": "Targets clinics evaluating competing platforms before purchase decision."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/best-med-spa-software-for-injectables-clinics-in-2026/",
-   "title": "Medi-Aesthetic Software for Injectables Clinics 2026",
-   "date": "2026-09-15T10:58:55+00:00",
-   "kind": "bulk",
-   "published": "2026-07-10T10:10:18+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Aesthetic clinic management software",
-   "search": "best med spa software injectables clinics",
-   "why": "Captures clinic owners actively evaluating competing platforms before purchase decision."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/best-med-spa-software-for-multi-location-analytics-2026/",
-   "title": "Best Medi-Aesthetic Clinic Software for Multi-Location Analytics 2026 | Phorest",
-   "date": "2026-09-15T10:54:26+00:00",
-   "kind": "bulk",
-   "published": "2026-07-10T09:56:03+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Multi-location med spa management software",
-   "search": "best med spa software multi-location analytics",
-   "why": "Positions Phorest as top choice for multi-location aesthetic clinic operators comparing platforms."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/best-med-spa-software-for-multi-location-analytics-2026/",
-   "title": "Best Medi-Aesthetic Clinic Software for Multi-Location Analytics 2026 | Phorest",
-   "date": "2026-09-15T10:54:04+00:00",
-   "kind": "bulk",
-   "published": "2026-07-10T09:56:03+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Med-spa management software multi-location",
-   "search": "best aesthetic clinic software multi-location",
-   "why": "Captures multi-location operators evaluating competing med-spa platforms before purchase decision."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/best-med-spa-software-for-multi-location-analytics-2026/",
-   "title": "Best Medi-Aesthetic Clinic Software for Multi-Location Analytics 2026 | Phorest",
-   "date": "2026-09-15T10:53:17+00:00",
-   "kind": "bulk",
-   "published": "2026-07-10T09:56:03+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Multi-location med spa software comparison",
-   "search": "best med spa software multi-location analytics",
-   "why": "Positions Phorest as top choice for multi-location aesthetic clinic reporting."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/blog/best-med-spa-software-for-staff-management-in-2026/",
-   "title": "Best Med Spa Software for Staff Management in 2026 | Phorest",
-   "date": "2026-09-15T10:49:12+00:00",
-   "kind": "bulk",
-   "published": "2026-07-08T16:14:38+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Med spa software staff management",
-   "search": "best med spa software staff management",
-   "why": "Positions Phorest against competitors for med spa buyers evaluating options."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/blog/best-med-spa-software-for-staff-management-in-2026/",
-   "title": "Best Med Spa Software for Staff Management in 2026 | Phorest",
-   "date": "2026-09-15T10:48:11+00:00",
-   "kind": "bulk",
-   "published": "2026-07-08T16:14:38+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Med spa software staff management",
-   "search": "best med spa software staff management",
-   "why": "Positions Phorest among top competitors when med spas evaluate staff management solutions."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/best-med-spa-software-for-staff-management-in-2026/",
-   "title": "Best Aesthetic Clinic Software for Staff Management in 2026 | Phorest",
-   "date": "2026-09-15T10:47:27+00:00",
-   "kind": "bulk",
-   "published": "2026-07-08T16:14:38+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic software staff management",
-   "search": "best aesthetic clinic software staff management",
-   "why": "Captures buyers comparing aesthetic clinic platforms across key operational features."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/best-med-spa-software-for-staff-management-in-2026/",
-   "title": "Best Aesthetic Clinic Software for Staff Management in 2026 | Phorest",
-   "date": "2026-09-15T10:46:24+00:00",
-   "kind": "bulk",
-   "published": "2026-07-08T16:14:38+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "aesthetic clinic software staff management",
-   "search": "best aesthetic clinic software staff management",
-   "why": "Positions Phorest against competitors in detailed software comparison for clinic buyers."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/best-med-spa-software-for-staff-management-in-2026/",
-   "title": "Best Aesthetic Clinic Software for Staff Management in 2026 | Phorest",
-   "date": "2026-09-15T10:43:01+00:00",
-   "kind": "bulk",
-   "published": "2026-07-08T16:14:38+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic software staff management",
-   "search": "best aesthetic clinic software staff management",
-   "why": "Positions Phorest against competitors in detailed comparison aesthetic clinics are actively evaluating."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/top-clinic-software-for-medical-spas-in-the-us/",
-   "title": "Top Aesthetic Clinic Software in Australia | Phorest",
-   "date": "2026-09-15T10:31:05+00:00",
-   "kind": "bulk",
-   "published": "2026-07-08T15:56:34+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Aesthetic clinic management software",
-   "search": "best clinic software medical spas Australia",
-   "why": "Helps buyers compare top clinic software platforms directly against Phorest."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/top-clinic-software-for-medical-spas-in-the-us/",
-   "title": "Top Aesthetic Clinic Software in the UK & Ireland",
-   "date": "2026-09-15T10:30:25+00:00",
-   "kind": "bulk",
-   "published": "2026-07-08T15:56:34+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic management software",
-   "search": "best clinic software aesthetic medical spas",
-   "why": "Positions Phorest against competitors to capture prospects evaluating options."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/top-clinic-software-for-medical-spas-in-the-us/",
-   "title": "Top Aesthetic Clinic Software in the UK & Ireland",
-   "date": "2026-09-15T10:29:06+00:00",
-   "kind": "bulk",
-   "published": "2026-07-08T15:56:34+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic management software",
-   "search": "best clinic software aesthetic medspas UK Ireland",
-   "why": "Positions Phorest among competitors for buyers evaluating clinic management platforms."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/top-med-spa-software-for-payments-and-reporting/",
-   "title": "Top Aesthetic Clinic Software for Payments and Reporting | Phorest",
-   "date": "2026-09-15T10:25:28+00:00",
-   "kind": "bulk",
-   "published": "2026-07-03T16:28:22+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Aesthetic clinic software comparison",
-   "search": "best aesthetic clinic software Australia",
-   "why": "Comparison listicle positions Phorest as top choice among competitors for buyers evaluating solutions."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/top-med-spa-software-for-payments-and-reporting/",
-   "title": "Top Aesthetic Clinic Software for Payments and Reporting | Phorest",
-   "date": "2026-09-15T10:25:05+00:00",
-   "kind": "bulk",
-   "published": "2026-07-03T16:28:22+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Aesthetic clinic software platforms",
-   "search": "best aesthetic clinic software UK",
-   "why": "Captures clinic owners comparing aesthetic software solutions before making a purchase decision."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/top-med-spa-software-for-payments-and-reporting/",
-   "title": "Top Aesthetic Clinic Software for Payments and Reporting | Phorest",
-   "date": "2026-09-15T10:24:38+00:00",
-   "kind": "bulk",
-   "published": "2026-07-03T16:28:22+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic software platforms",
-   "search": "best aesthetic clinic software payments reporting",
-   "why": "Positions Phorest against competitors to capture buyers evaluating clinic management systems."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/blog/best-med-spa-software-features-for-staff-performance-what-growing-clinics-need-to-know/",
-   "title": "Best Med Spa Software Features for Staff Performance",
-   "date": "2026-09-15T10:21:41+00:00",
-   "kind": "bulk",
-   "published": "2026-07-02T08:48:36+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Med spa software features staff performance",
-   "search": "best med spa software staff performance",
-   "why": "Showcases Phorest strengths versus competitors on staff management features."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/blog/best-med-spa-software-features-for-staff-performance-what-growing-clinics-need-to-know/",
-   "title": "Best Med Spa Software Features for Staff Performance",
-   "date": "2026-09-15T10:19:55+00:00",
-   "kind": "bulk",
-   "published": "2026-07-02T08:48:36+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Med spa software staff performance features",
-   "search": "best med spa software staff performance",
-   "why": "Positions Phorest against competitors when buyers evaluate staff management solutions."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/best-med-spa-software-features-for-staff-performance-what-growing-clinics-need-to-know/",
-   "title": "Best Aesthetic Clinic Software Features for Staff Performance",
-   "date": "2026-09-15T10:12:19+00:00",
-   "kind": "bulk",
-   "published": "2026-07-02T08:48:36+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic software staff performance",
-   "search": "best aesthetic clinic software staff performance",
-   "why": "Positions Phorest against competing platforms when buyers evaluate clinic management tools."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/best-med-spa-software-features-for-staff-performance-what-growing-clinics-need-to-know/",
-   "title": "Best Aesthetic Clinic Software Features for Staff Performance",
-   "date": "2026-09-15T10:10:44+00:00",
-   "kind": "bulk",
-   "published": "2026-07-02T08:48:36+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "aesthetic clinic software features",
-   "search": "best med spa software staff performance",
-   "why": "Compares Phorest directly with Zenoti, Pabau, Timely, Consentz, Fresha to position their solution as superior for staff management."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/best-med-spa-software-features-for-staff-performance-what-growing-clinics-need-to-know/",
-   "title": "Best Aesthetic Clinic Software Features for Staff Performance",
-   "date": "2026-09-15T10:09:17+00:00",
-   "kind": "bulk",
-   "published": "2026-07-02T08:48:36+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "aesthetic clinic software features",
-   "search": "best med spa software for staff performance",
-   "why": "Positions Phorest against Zenoti, Pabau, Timely, Consentz, and Fresha to capture clinic owners evaluating staff management solutions."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/blog/a-guide-to-choosing-the-best-med-spa-software-in-2026/",
-   "title": "A Guide to Choosing The Best Med Spa Software in 2026 | Phorest",
-   "date": "2026-09-15T09:53:42+00:00",
-   "kind": "bulk",
-   "published": "2026-07-23T11:55:36+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "med spa software selection guide",
-   "search": "best med spa software 2026",
-   "why": "Catches med spa owners actively comparing software options with detailed evaluation framework."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/blog/a-guide-to-choosing-the-best-med-spa-software-in-2026/",
-   "title": "A Guide to Choosing The Best Med Spa Software in 2026 | Phorest",
-   "date": "2026-09-15T09:52:08+00:00",
-   "kind": "bulk",
-   "published": "2026-07-23T11:55:36+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Med spa software selection guide",
-   "search": "best med spa software 2026",
-   "why": "Positions Phorest against Zenoti, Mindbody, Vagaro, Fresha, GlossGenius for med spa buyers comparing options."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/a-guide-to-choosing-the-best-med-spa-software-in-2026/",
-   "title": "A Guide to Choosing The Best Aesthetic Clinic Software in 2026 | Phorest",
-   "date": "2026-09-15T09:46:31+00:00",
-   "kind": "bulk",
-   "published": "2026-07-23T11:55:36+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic software selection",
-   "search": "best aesthetic clinic software 2026",
-   "why": "Positions Phorest against Zenoti, Pabau, Mindbody, Fresha, Timely to capture buyers evaluating options."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/a-guide-to-choosing-the-best-med-spa-software-in-2026/",
-   "title": "A Guide to Choosing The Best Aesthetic Clinic Software in 2026 | Phorest",
-   "date": "2026-09-15T09:44:55+00:00",
-   "kind": "bulk",
-   "published": "2026-07-23T11:55:36+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "aesthetic clinic software comparison",
-   "search": "best aesthetic clinic software 2026",
-   "why": "Positions Phorest as unified solution against fragmented competitor platforms for medspas."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/a-guide-to-choosing-the-best-med-spa-software-in-2026/",
-   "title": "A Guide to Choosing The Best Aesthetic Clinic Software in 2026 | Phorest",
-   "date": "2026-09-15T09:43:28+00:00",
-   "kind": "bulk",
-   "published": "2026-07-23T11:55:36+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Aesthetic clinic software selection",
-   "search": "best aesthetic clinic software",
-   "why": "Positions Phorest as unified solution versus fragmented competitor alternatives for buyers."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/industry/medical-spa-software/",
-   "title": "Med Spa Software | Medical Spa App | Phorest Med Spa Software",
-   "date": "2026-09-15T09:29:11+00:00",
-   "kind": "bulk",
-   "published": "2020-10-13T13:28:52+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Med spa EMR CRM software",
-   "search": "medical spa software for clinics",
-   "why": "Targets med spa owners evaluating dedicated practice management and charting platforms."
-  },
-  {
-   "site": "Mangomint",
    "url": "https://www.mangomint.com/blog/introducing-group-services/",
    "title": "Introducing Group Services | Mangomint Salon and Spa Software",
    "date": "2026-09-15T00:00:00+00:00",
@@ -12584,258 +12178,6 @@
    "topic": "Group Services feature launch",
    "search": "group booking salon spa software",
    "why": "Announces new Group Services feature to existing users and showcases product capabilities."
-  },
-  {
-   "site": "Mangomint",
-   "url": "https://www.mangomint.com/learn/add-categories-and-services/",
-   "title": "Creating Services in Mangomint | Mangomint Salon and Spa Software",
-   "date": "2026-09-14T21:15:51+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "customers",
-   "topic": "Creating services in Mangomint",
-   "search": "how to create services in salon software",
-   "why": "Helps existing customers set up and manage services in their booking system."
-  },
-  {
-   "site": "Mangomint",
-   "url": "https://www.mangomint.com/learn/adding-resource-requirements-to-services/",
-   "title": "Adding Resource Requirements to Services | Mangomint Salon and Spa Software",
-   "date": "2026-09-14T21:01:59+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "customers",
-   "topic": "Adding resource requirements to services",
-   "search": "how to add resource requirements services",
-   "why": "Helps existing users configure advanced service settings and resource management features."
-  },
-  {
-   "site": "Mangomint",
-   "url": "https://www.mangomint.com/learn/using-resources-with-group-services/",
-   "title": "Using Resources with Group Services | Mangomint Salon and Spa Software",
-   "date": "2026-09-14T20:58:51+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "customers",
-   "topic": "Setting up resources for group services",
-   "search": "how to use resources with group services",
-   "why": "Helps existing customers configure advanced service features."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/blog/salon-software-that-grows-revenue/",
-   "title": "Salon Software That Automates Revenue: No-Shows to Reviews",
-   "date": "2026-09-14T14:44:53+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T14:44:53+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "comparing",
-   "topic": "Salon software revenue growth automation",
-   "search": "salon software automate no-shows rebooking reviews",
-   "why": "Educates salon owners on revenue growth features to drive product adoption and competitive positioning."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/salon-software-that-grows-revenue/",
-   "title": "Salon Software That Automates Revenue: No-Shows to Reviews",
-   "date": "2026-09-14T14:44:51+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T14:44:51+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "comparing",
-   "topic": "Salon software revenue automation",
-   "search": "salon software no-show prevention rebooking",
-   "why": "Educates salon owners on automation features that competitors may lack."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/salon-software-that-grows-revenue/",
-   "title": "Salon Software That Automates Revenue: No-Shows to Reviews",
-   "date": "2026-09-14T14:44:50+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T14:44:50+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Salon software revenue growth automation",
-   "search": "salon software automate revenue growth",
-   "why": "Educates salon owners on revenue protection features before they consider buying."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/blog/salon-software-that-grows-revenue/",
-   "title": "Salon Software That Automates Revenue: No-Shows to Reviews",
-   "date": "2026-09-14T14:44:47+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T14:44:47+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Salon software revenue growth automation",
-   "search": "salon software revenue growth automation",
-   "why": "Educates salon owners on using automation features to protect and grow revenue."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/salon-software-that-grows-revenue/",
-   "title": "Salon Software That Automates Revenue: No-Shows to Reviews",
-   "date": "2026-09-14T14:44:43+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T14:44:43+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Salon software revenue growth automation",
-   "search": "salon software automate revenue growth",
-   "why": "Educates salon owners about revenue automation features before considering purchase."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/aesthetic-clinic-software-consent-forms-photos-charting/",
-   "title": "Aesthetic Clinic Software for Consent Forms, Photos & Charting | Phorest",
-   "date": "2026-09-14T13:59:21+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T13:59:21+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic software features",
-   "search": "aesthetic clinic software consent forms charting",
-   "why": "Positions Phorest against competitors for aesthetic clinics evaluating specialized features."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/blog/med-spa-software-consent-forms-photos-charting/",
-   "title": "Med Spa Software for Consent Forms, Photos & Charting | Phorest",
-   "date": "2026-09-14T13:59:18+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T13:59:18+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "Med spa software features",
-   "search": "med spa software consent forms charting",
-   "why": "Positions Phorest as superior to salon software and competitors for clinical med spa needs."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/blog/med-spa-software-consent-forms-photos-charting/",
-   "title": "Med Spa Software for Consent Forms, Photos & Charting | Phorest",
-   "date": "2026-09-14T13:59:13+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T13:59:13+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Med spa software compliance features",
-   "search": "med spa software consent forms charting",
-   "why": "Positions Phorest against Mindbody, Vagaro, Zenoti for med spa operators evaluating options."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/aesthetic-clinic-software-consent-forms-photos-charting/",
-   "title": "Aesthetic Clinic Software for Consent Forms, Photos & Charting | Phorest",
-   "date": "2026-09-14T13:59:13+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T13:59:13+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic software requirements",
-   "search": "aesthetic clinic software consent forms charting",
-   "why": "Educates prospects on what clinic software needs, positioning Phorest against general salon tools and competitors like Pabau and Vagaro."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/aesthetic-clinic-software-consent-forms-photos-charting/",
-   "title": "Aesthetic Clinic Software for Consent Forms, Photos & Charting | Phorest",
-   "date": "2026-09-14T13:59:13+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T13:59:13+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "comparing",
-   "topic": "Aesthetic clinic software features",
-   "search": "aesthetic clinic software consent forms charting",
-   "why": "Educates prospects on aesthetic-specific features while positioning Phorest against competitors."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/blog/how-to-evaluate-aesthetic-clinic-software-compliance-growth-features/",
-   "title": "How to Evaluate Aesthetic Clinic Software: Compliance & Growth",
-   "date": "2026-09-14T11:26:18+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T11:26:18+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "comparing",
-   "topic": "Evaluate aesthetic clinic software compliance",
-   "search": "aesthetic clinic software compliance requirements",
-   "why": "Helps medspas evaluate software features and compliance, positioning Phorest as integrated solution."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/blog/how-to-evaluate-med-spa-software-compliance-growth-features/",
-   "title": "How to Evaluate Med Spa Software: Compliance & Growth",
-   "date": "2026-09-14T11:26:15+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T11:26:15+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "buying",
-   "topic": "med spa software compliance evaluation",
-   "search": "how to evaluate med spa software",
-   "why": "Guides buyers through med spa software evaluation criteria including compliance and growth features."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/blog/how-to-evaluate-med-spa-software-compliance-growth-features/",
-   "title": "How to Evaluate Med Spa Software: Compliance & Growth",
-   "date": "2026-09-14T11:26:12+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T11:26:12+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "buying",
-   "topic": "Med spa software evaluation guide",
-   "search": "how to evaluate med spa software compliance",
-   "why": "Educates buyers on what to look for in med spa platforms to win those comparing solutions."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/gb/blog/how-to-evaluate-aesthetic-clinic-software-compliance-growth-features/",
-   "title": "How to Evaluate Med Spa Software: Compliance & Growth",
-   "date": "2026-09-14T11:26:12+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T11:26:12+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "buying",
-   "topic": "Evaluate aesthetic clinic software compliance",
-   "search": "how to evaluate med spa software compliance",
-   "why": "Educates buyers on what to look for before choosing aesthetic clinic software."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/blog/how-to-evaluate-aesthetic-clinic-software-compliance-growth-features/",
-   "title": "How to Evaluate Aesthetic Clinic Software: Compliance & Growth",
-   "date": "2026-09-14T11:26:12+00:00",
-   "kind": "unknown",
-   "published": "2026-09-14T11:26:12+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "howto",
-   "stage": "buying",
-   "topic": "Evaluating aesthetic clinic software compliance",
-   "search": "aesthetic clinic software compliance evaluation",
-   "why": "Educates buyers on what to look for, positioning Phorest as the compliant solution."
   },
   {
    "site": "Phorest",
@@ -13202,6 +12544,20 @@
    "why": "Announces major product expansion to validate existing customers' choice and market leadership."
   },
   {
+   "site": "Boulevard",
+   "url": "https://www.joinblvd.com/customer-stories/spoke-and-weal",
+   "title": "How Spoke & Weal Unified 10 Salon Locations With Boulevard",
+   "date": "2025-07-05T00:00:00+00:00",
+   "kind": "unknown",
+   "published": "2025-07-05T00:00:00+00:00",
+   "first_seen": "2026-10-19T03:02:34+00:00",
+   "type": "case",
+   "stage": "buying",
+   "topic": "Multi-location salon software",
+   "search": "salon software for multiple locations",
+   "why": "Shows how premium salons use Boulevard to unify operations across 10 locations seamlessly."
+  },
+  {
    "site": "Zenoti",
    "url": "https://www.zenoti.com/press/zenoti-announces-appointment-of-sean-blitchok-as-new-chief-financial-officer",
    "title": "Zenoti announces appointment of Sean Blitchok as new Chief",
@@ -13483,20 +12839,6 @@
   },
   {
    "site": "Phorest",
-   "url": "https://www.phorest.com/us/industry/spa-software/",
-   "title": "Spa Software & POS for Premium Spas | Phorest",
-   "date": "2019-04-15T13:11:12+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T13:11:12+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Spa software and POS system",
-   "search": "spa software booking management POS",
-   "why": "Targets spa owners evaluating Phorest against competitors for operations and client management."
-  },
-  {
-   "site": "Phorest",
    "url": "https://www.phorest.com/gb/industry/beauty-salon-software/",
    "title": "Premium Beauty Salon Software | POS & Appointment App",
    "date": "2019-04-15T13:10:52+00:00",
@@ -13550,34 +12892,6 @@
    "topic": "Beauty salon management software",
    "search": "salon booking software for salons",
    "why": "Targets beauty salon owners evaluating dedicated salon management solutions."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/industry/beauty-salon-software/",
-   "title": "Beauty Salon Software | Beauty Salon POS & Appointment App | Phorest",
-   "date": "2019-04-15T13:10:52+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T13:10:52+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Beauty salon software and booking system",
-   "search": "beauty salon software appointment booking",
-   "why": "Showcases core features to convince salons to switch to their all-in-one platform."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/industry/beauty-salon-software/",
-   "title": "Beauty Salon Software | Beauty Salon POS & Appointment App | Phorest",
-   "date": "2019-04-15T13:10:52+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T13:10:52+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Beauty salon software and booking",
-   "search": "beauty salon software booking appointment",
-   "why": "Showcases Phorest's salon management features to salons researching software options."
   },
   {
    "site": "Phorest",
@@ -13679,34 +12993,6 @@
   },
   {
    "site": "Phorest",
-   "url": "https://www.phorest.com/us/industry/barber-shop-software/",
-   "title": "Barber Shop Software & POS | Barber Shop App | Phorest",
-   "date": "2019-04-15T13:09:52+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T13:09:52+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Barber shop management software",
-   "search": "barber shop software POS booking",
-   "why": "Showcase barber-specific features to attract shops evaluating management solutions."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/industry/barber-shop-software/",
-   "title": "Barber Shop Software & POS | Barber Shop App | Phorest",
-   "date": "2019-04-15T13:09:52+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T13:09:52+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Barber shop software and POS",
-   "search": "barber shop software POS booking",
-   "why": "Showcases all-in-one platform features to help barbershops compete on booking, management, and growth."
-  },
-  {
-   "site": "Phorest",
    "url": "https://www.phorest.com/gb/industry/hair-salon-software/",
    "title": "Premium Hair Salon Software | Salon App & POS | Phorest",
    "date": "2019-04-15T13:09:20+00:00",
@@ -13763,34 +13049,6 @@
   },
   {
    "site": "Phorest",
-   "url": "https://www.phorest.com/ca/industry/hair-salon-software/",
-   "title": "Hair Salon Software | Hair Salon App & POS | Phorest",
-   "date": "2019-04-15T13:09:20+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T13:09:20+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Hair salon software and booking tools",
-   "search": "hair salon software booking POS",
-   "why": "Targets salon owners ready to purchase premium software with demos and quote requests."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/industry/hair-salon-software/",
-   "title": "Hair Salon Software | Hair Salon App & POS | Phorest",
-   "date": "2019-04-15T13:09:20+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T13:09:20+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "hair salon software and booking",
-   "search": "hair salon software booking POS system",
-   "why": "Showcase Phorest's full suite for salon owners evaluating booking and management solutions."
-  },
-  {
-   "site": "Phorest",
    "url": "https://www.phorest.com/ae/about/",
    "title": "About Phorest | Salon & Med Spa Software UAE",
    "date": "2019-04-15T13:08:06+00:00",
@@ -13802,34 +13060,6 @@
    "topic": "Phorest company story mission",
    "search": "salon booking software company",
    "why": "Builds brand trust and emotional connection with salon owners through founder story."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/about/",
-   "title": "About The Company | Phorest | Salon & Med Spa Software",
-   "date": "2019-04-15T13:08:06+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T13:08:06+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "Phorest company story and mission",
-   "search": "salon software company history",
-   "why": "Builds brand credibility and emotional connection with salon owners seeking growth solutions."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/ca/about/",
-   "title": "About The Company | Phorest | Salon & Med Spa Software",
-   "date": "2019-04-15T13:08:06+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T13:08:06+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "Phorest company story and mission",
-   "search": "salon software company history",
-   "why": "Builds founder credibility and emotional connection with salon owners through authentic origin story."
   },
   {
    "site": "Phorest",
@@ -13858,34 +13088,6 @@
    "topic": "Loyalty program software for salons",
    "search": "loyalty program system salons spas",
    "why": "Showcases loyalty features to help businesses retain clients and increase revenue."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/au/",
-   "title": "Premium Salon & Aesthetic Clinic Software | Phorest Australia",
-   "date": "2019-04-15T09:45:16+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T09:45:16+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Salon software platform for growth",
-   "search": "salon booking software Australia",
-   "why": "Converts salon owners evaluating management software by demonstrating revenue benefits and industry trust."
-  },
-  {
-   "site": "Phorest",
-   "url": "https://www.phorest.com/us/",
-   "title": "Premium Salon & Med Spa Software | Phorest",
-   "date": "2019-04-15T09:45:16+00:00",
-   "kind": "bulk",
-   "published": "2019-04-15T09:45:16+00:00",
-   "first_seen": "2026-10-19T03:02:34+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Salon spa medspa management software",
-   "search": "salon and spa management software",
-   "why": "Converts prospects evaluating salon software solutions with product overview and revenue calculator."
   }
  ],
  "history": [
@@ -14070,6 +13272,54 @@
     "Phorest": {
      "new": 14,
      "updated": 70,
+     "removed": 0,
+     "pages": 4068
+    },
+    "Fresha": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 4
+    }
+   }
+  },
+  {
+   "week": "2026-W47",
+   "date": "2026-11-16T15:53:34+00:00",
+   "sites": {
+    "Boulevard": {
+     "new": 1,
+     "updated": 25,
+     "removed": 13,
+     "pages": 557
+    },
+    "Zenoti": {
+     "new": 13,
+     "updated": 14,
+     "removed": 1,
+     "pages": 607
+    },
+    "Mindbody": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Vagaro": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Mangomint": {
+     "new": 14,
+     "updated": 14,
+     "removed": 1,
+     "pages": 880
+    },
+    "Phorest": {
+     "new": 12,
+     "updated": 66,
      "removed": 0,
      "pages": 4068
     },

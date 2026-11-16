@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Client-experience and booking software for salons, spas, medspas, and barbershops",
   "you": "Boulevard",
-  "generated": "2026-11-12T02:54:15+00:00",
+  "generated": "2026-11-16T15:57:52+00:00",
   "state_updated": "2026-10-19T03:02:34+00:00",
   "repo": "nico497/Boulevard-Radar"
  },
@@ -49,8 +49,8 @@
   },
   {
    "name": "Zenoti",
-   "tracked": 605,
-   "considered": 512,
+   "tracked": 610,
+   "considered": 517,
    "own_pricing": "https://www.zenoti.com/platform/dynamic-pricing",
    "hubs": [
     "https://www.zenoti.com/compare"
@@ -58,22 +58,22 @@
   },
   {
    "name": "Mindbody",
-   "tracked": 1036,
+   "tracked": 1039,
    "considered": 0,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Vagaro",
-   "tracked": 195,
+   "tracked": 368,
    "considered": 0,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Mangomint",
-   "tracked": 872,
-   "considered": 871,
+   "tracked": 882,
+   "considered": 881,
    "own_pricing": "https://www.mangomint.com/pricing/",
    "hubs": [
     "https://www.mangomint.com/go/customers/"
@@ -125,7 +125,7 @@
  ],
  "excluded": {
   "webinars, glossary, events and category pages": 94,
-  "templated pages": 1818
+  "templated pages": 1994
  },
  "pages": [
   {
@@ -1223,6 +1223,45 @@
    "type": "vs_you",
    "targets": [
     "GlossGenius",
+    "Booksy"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/fresha-vs-booksy",
+   "path": "/compare/fresha-vs-booksy",
+   "type": "vs_you",
+   "targets": [
+    "Fresha",
+    "Booksy"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/fresha-vs-square",
+   "path": "/compare/fresha-vs-square",
+   "type": "vs_you",
+   "targets": [
+    "Fresha",
+    "Square Appointments"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/glossgenius-vs-square",
+   "path": "/compare/glossgenius-vs-square",
+   "type": "vs_you",
+   "targets": [
+    "GlossGenius",
+    "Square Appointments"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/squire-vs-booksy",
+   "path": "/compare/squire-vs-booksy",
+   "type": "vs_you",
+   "targets": [
     "Booksy"
    ]
   },
