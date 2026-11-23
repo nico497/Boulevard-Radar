@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Client-experience and booking software for salons, spas, medspas, and barbershops",
   "you": "Boulevard",
-  "generated": "2026-11-16T15:57:52+00:00",
+  "generated": "2026-11-23T18:30:06+00:00",
   "state_updated": "2026-10-19T03:02:34+00:00",
   "repo": "nico497/Boulevard-Radar"
  },
@@ -40,17 +40,18 @@
  "sites": [
   {
    "name": "Boulevard",
-   "tracked": 593,
-   "considered": 593,
+   "tracked": 600,
+   "considered": 600,
    "own_pricing": "https://www.joinblvd.com/pricing",
    "hubs": [
-    "https://www.joinblvd.com/customer-stories"
+    "https://www.joinblvd.com/customer-stories",
+    "https://www.joinblvd.com/compare"
    ]
   },
   {
    "name": "Zenoti",
-   "tracked": 610,
-   "considered": 517,
+   "tracked": 634,
+   "considered": 541,
    "own_pricing": "https://www.zenoti.com/platform/dynamic-pricing",
    "hubs": [
     "https://www.zenoti.com/compare"
@@ -58,22 +59,22 @@
   },
   {
    "name": "Mindbody",
-   "tracked": 1039,
+   "tracked": 1044,
    "considered": 0,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Vagaro",
-   "tracked": 368,
+   "tracked": 371,
    "considered": 0,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Mangomint",
-   "tracked": 882,
-   "considered": 881,
+   "tracked": 888,
+   "considered": 887,
    "own_pricing": "https://www.mangomint.com/pricing/",
    "hubs": [
     "https://www.mangomint.com/go/customers/"
@@ -81,8 +82,8 @@
   },
   {
    "name": "Phorest",
-   "tracked": 4655,
-   "considered": 4068,
+   "tracked": 4693,
+   "considered": 4105,
    "own_pricing": "https://www.phorest.com/pricing/",
    "hubs": [
     "https://www.phorest.com/compare/",
@@ -125,9 +126,18 @@
  ],
  "excluded": {
   "webinars, glossary, events and category pages": 94,
-  "templated pages": 1994
+  "templated pages": 2003
  },
  "pages": [
+  {
+   "site": "Boulevard",
+   "url": "https://www.joinblvd.com/blog/glossgenius-alternatives",
+   "path": "/blog/glossgenius-alternatives",
+   "type": "alt",
+   "targets": [
+    "GlossGenius"
+   ]
+  },
   {
    "site": "Boulevard",
    "url": "https://www.joinblvd.com/blog/mindbody-alternatives",
@@ -1218,11 +1228,31 @@
   },
   {
    "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/booker-vs-zenoti-vs-vagaro",
+   "path": "/compare/booker-vs-zenoti-vs-vagaro",
+   "type": "vs_you",
+   "targets": [
+    "Vagaro",
+    "Booker"
+   ]
+  },
+  {
+   "site": "Zenoti",
    "url": "https://www.zenoti.com/compare/booksy-vs-glossgenius",
    "path": "/compare/booksy-vs-glossgenius",
    "type": "vs_you",
    "targets": [
     "GlossGenius",
+    "Booksy"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/booksy-vs-vagaro",
+   "path": "/compare/booksy-vs-vagaro",
+   "type": "vs_you",
+   "targets": [
+    "Vagaro",
     "Booksy"
    ]
   },
@@ -1258,8 +1288,104 @@
   },
   {
    "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/glossgenius-vs-vagaro",
+   "path": "/compare/glossgenius-vs-vagaro",
+   "type": "vs_you",
+   "targets": [
+    "Vagaro",
+    "GlossGenius"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/mangomint-vs-boulevard",
+   "path": "/compare/mangomint-vs-boulevard",
+   "type": "vs_you",
+   "targets": [
+    "Mangomint",
+    "Boulevard"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/meevo-vs-vagaro",
+   "path": "/compare/meevo-vs-vagaro",
+   "type": "vs_you",
+   "targets": [
+    "Vagaro"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/mindbody-vs-fresha",
+   "path": "/compare/mindbody-vs-fresha",
+   "type": "vs_you",
+   "targets": [
+    "Mindbody",
+    "Fresha"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/mindbody-vs-gymdesk",
+   "path": "/compare/mindbody-vs-gymdesk",
+   "type": "vs_you",
+   "targets": [
+    "Mindbody"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/mindbody-vs-vagaro",
+   "path": "/compare/mindbody-vs-vagaro",
+   "type": "vs_you",
+   "targets": [
+    "Mindbody",
+    "Vagaro"
+   ]
+  },
+  {
+   "site": "Zenoti",
    "url": "https://www.zenoti.com/compare/squire-vs-booksy",
    "path": "/compare/squire-vs-booksy",
+   "type": "vs_you",
+   "targets": [
+    "Booksy"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/vagaro-vs-boulevard",
+   "path": "/compare/vagaro-vs-boulevard",
+   "type": "vs_you",
+   "targets": [
+    "Vagaro",
+    "Boulevard"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/vagaro-vs-square",
+   "path": "/compare/vagaro-vs-square",
+   "type": "vs_you",
+   "targets": [
+    "Vagaro",
+    "Square Appointments"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/zenoti-vs-booker",
+   "path": "/compare/zenoti-vs-booker",
+   "type": "vs_you",
+   "targets": [
+    "Booker"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/zenoti-vs-booksy",
+   "path": "/compare/zenoti-vs-booksy",
    "type": "vs_you",
    "targets": [
     "Booksy"
@@ -1281,6 +1407,15 @@
    "type": "vs_you",
    "targets": [
     "Fresha"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/zenoti-vs-glossgenius",
+   "path": "/compare/zenoti-vs-glossgenius",
+   "type": "vs_you",
+   "targets": [
+    "GlossGenius"
    ]
   },
   {
@@ -1321,10 +1456,29 @@
   },
   {
    "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/zenoti-vs-square-appointments",
+   "path": "/compare/zenoti-vs-square-appointments",
+   "type": "vs_you",
+   "targets": [
+    "Square Appointments"
+   ]
+  },
+  {
+   "site": "Zenoti",
    "url": "https://www.zenoti.com/compare/zenoti-vs-vagaro",
    "path": "/compare/zenoti-vs-vagaro",
    "type": "vs_you",
    "targets": [
+    "Vagaro"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/zenoti-vs-vagaro-vs-mindbody",
+   "path": "/compare/zenoti-vs-vagaro-vs-mindbody",
+   "type": "vs_you",
+   "targets": [
+    "Mindbody",
     "Vagaro"
    ]
   },
