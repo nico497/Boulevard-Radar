@@ -810,7 +810,7 @@
    "pub": null,
    "mod": null,
    "fp": "4ea939047924d2b1",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:17:44+00:00",
    "bulk_pub": false,
@@ -1387,10 +1387,11 @@
    "bulk_mod": false,
    "pub": "2026-09-18T00:00:00+00:00",
    "mod": null,
-   "fp": "71a57302795646d7",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "unknown",
-   "event": "2026-09-18T00:00:00+00:00"
+   "fp": "2efe407663dd4129",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "fp_verified": true
   },
   "joinblvd.com/features/ai-receptionist": {
    "site": "Boulevard",
@@ -1779,10 +1780,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "f69addff2223a60b",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
-   "kind": "unknown",
-   "event": "2026-10-16T18:49:27+00:00"
+   "fp": "ed5d70b267dc70ea",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "fp_verified": true
   },
   "joinblvd.com/features/reporting": {
    "site": "Boulevard",
@@ -2174,7 +2176,7 @@
    "pub": null,
    "mod": null,
    "fp": "3d4472c5a2c8c6be",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-16T18:49:27+00:00"
   },
@@ -2683,7 +2685,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/assembly-bill-5": {
    "site": "Boulevard",
@@ -2762,7 +2765,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/boulevard-subscription-whats-included": {
    "site": "Boulevard",
@@ -2815,7 +2819,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/medical-spa-profit-margin": {
    "site": "Boulevard",
@@ -2909,7 +2914,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/spa-management": {
    "site": "Boulevard",
@@ -2936,7 +2942,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/seasonal-massage-menu-ideas": {
    "site": "Boulevard",
@@ -3132,7 +3139,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/tech-kpis-skya-jones": {
    "site": "Boulevard",
@@ -3237,7 +3245,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/tip-management": {
    "site": "Boulevard",
@@ -3264,7 +3273,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/behind-the-look-sev-laser-aesthetics": {
    "site": "Boulevard",
@@ -3778,7 +3788,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/spotlight-heyday-skincare": {
    "site": "Boulevard",
@@ -4225,7 +4236,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/before-and-after-photos": {
    "site": "Boulevard",
@@ -4358,7 +4370,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/essential-kpis-for-self-care-industry": {
    "site": "Boulevard",
@@ -4580,7 +4593,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/videos/boulevard-walk-ins-fox-and-jane": {
    "site": "Boulevard",
@@ -4843,7 +4857,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/creating-vip-spa-experience": {
    "site": "Boulevard",
@@ -5188,7 +5203,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/medical-spa-advertising": {
    "site": "Boulevard",
@@ -5228,7 +5244,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/how-to-retain-good-employees": {
    "site": "Boulevard",
@@ -5372,7 +5389,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/blvd-best-client-notifications": {
    "site": "Boulevard",
@@ -6196,7 +6214,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/scaling-your-medical-aesthetic-practice": {
    "site": "Boulevard",
@@ -6424,7 +6443,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/business-expansion-plan": {
    "site": "Boulevard",
@@ -6676,7 +6696,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/lessons-from-the-best-in-tech-dyson": {
    "site": "Boulevard",
@@ -6846,7 +6867,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/how-to-get-massage-clients-to-rebook": {
    "site": "Boulevard",
@@ -7114,7 +7136,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/spa-reporting": {
    "site": "Boulevard",
@@ -7584,7 +7607,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/spa-franchise": {
    "site": "Boulevard",
@@ -7730,7 +7754,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/guides/self-care-trends": {
    "site": "Boulevard",
@@ -7874,7 +7899,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/ai-powered-scheduling": {
    "site": "Boulevard",
@@ -7953,7 +7979,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/barbershop-vs-salon": {
    "site": "Boulevard",
@@ -8075,7 +8102,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/category-2-peptides": {
    "site": "Boulevard",
@@ -8557,7 +8585,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/behind-the-look-michelle-saunders": {
    "site": "Boulevard",
@@ -8610,7 +8639,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:21:35+00:00"
+   "missing_since": "2026-11-30T19:21:35+00:00",
+   "removed": "2026-12-07T19:44:29+00:00"
   },
   "joinblvd.com/blog/virtual-receptionist-software": {
    "site": "Boulevard",
@@ -8708,7 +8738,7 @@
    "url": "https://www.zenoti.com/ai-workforce",
    "title": "AI Workforce for Beauty, Wellness & Fitness | Zenoti",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -8723,7 +8753,7 @@
    "pub": null,
    "mod": null,
    "fp": "3b116ce8791efb65",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:17:44+00:00",
    "bulk_pub": false,
@@ -8735,7 +8765,7 @@
    "url": "https://www.zenoti.com/blog",
    "title": "Zenoti Blog: Product News & Customer Stories",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -8750,7 +8780,7 @@
    "pub": null,
    "mod": null,
    "fp": "8d77b873997d7165",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-16T15:53:34+00:00",
    "bulk_pub": false,
@@ -8762,7 +8792,7 @@
    "url": "https://www.zenoti.com/thecheckin",
    "title": "The Check-In by Zenoti: Beauty & Wellness Insights",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -8776,10 +8806,10 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "29fd1c9053f35513",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "0e347638605150b5",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -8789,7 +8819,7 @@
    "url": "https://www.zenoti.com/resources",
    "title": "Resources Library: Guides, eBooks & Case Studies | Zenoti",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -8804,7 +8834,7 @@
    "pub": null,
    "mod": null,
    "fp": "6121694bbabfacd0",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-30T19:21:35+00:00",
    "bulk_pub": false,
@@ -8816,7 +8846,7 @@
    "url": "https://www.zenoti.com/success-stories",
    "title": "Customer Success Stories | Zenoti",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -8831,7 +8861,7 @@
    "pub": null,
    "mod": null,
    "fp": "f92931e76cc5b12d",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-30T19:21:35+00:00",
    "bulk_pub": false,
@@ -8843,7 +8873,7 @@
    "url": "https://www.zenoti.com/press",
    "title": "Zenoti Newsroom: Press Releases & Company News",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -8858,7 +8888,7 @@
    "pub": "2026-10-13T00:00:00+00:00",
    "mod": null,
    "fp": "766eadc50554f263",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:17:44+00:00",
    "bulk_pub": false,
@@ -8889,14 +8919,15 @@
    "kind": "unknown",
    "event": "2026-10-15T13:37:24+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "missing_since": "2026-12-07T19:44:29+00:00"
   },
   "zenoti.com/contact-us": {
    "site": "Zenoti",
    "url": "https://www.zenoti.com/contact-us",
    "title": "Contact Zenoti: Sales, Support & General Inquiries",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -8911,7 +8942,7 @@
    "pub": null,
    "mod": null,
    "fp": "ff6682a59e69f1fe",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-15T13:37:24+00:00",
    "bulk_pub": false,
@@ -8922,7 +8953,7 @@
    "url": "https://www.zenoti.com/book-a-demo",
    "title": "Book a Demo: See the Zenoti Platform in Action",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -8937,7 +8968,7 @@
    "pub": null,
    "mod": null,
    "fp": "0d0b03fff96d8a77",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-15T13:37:24+00:00",
    "bulk_pub": false,
@@ -8948,7 +8979,7 @@
    "url": "https://www.zenoti.com/pricing-zenoti",
    "title": "Zenoti Pricing — Everything Your Business Needs",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -8963,7 +8994,7 @@
    "pub": null,
    "mod": null,
    "fp": "834b14504f832a9e",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-15T13:37:24+00:00",
    "bulk_pub": false,
@@ -8974,7 +9005,7 @@
    "url": "https://www.zenoti.com/refer-a-business",
    "title": "Refer a Business & Earn Rewards | Zenoti",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -8989,7 +9020,7 @@
    "pub": null,
    "mod": null,
    "fp": "80904eb70239ca7b",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-15T13:37:24+00:00",
    "bulk_pub": false,
@@ -9000,7 +9031,7 @@
    "url": "https://www.zenoti.com/proven-results",
    "title": "Proven Results for Wellness Businesses | Zenoti",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -9015,7 +9046,7 @@
    "pub": null,
    "mod": null,
    "fp": "ee71d6ac6a49c062",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-15T13:37:24+00:00",
    "bulk_pub": false,
@@ -9026,7 +9057,7 @@
    "url": "https://www.zenoti.com/dedicated-service",
    "title": "Dedicated Service & Support | Zenoti",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -9041,7 +9072,7 @@
    "pub": null,
    "mod": null,
    "fp": "d6a37c98c1f715db",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-15T13:37:24+00:00",
    "bulk_pub": false,
@@ -9052,7 +9083,7 @@
    "url": "https://www.zenoti.com/medical-spa-software",
    "title": "Medical Spa Software for Medspas of Every Size | Zenoti",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -9067,7 +9098,7 @@
    "pub": null,
    "mod": null,
    "fp": "95763f2ee3934191",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-09T16:28:45+00:00",
    "bulk_pub": false,
@@ -9079,7 +9110,7 @@
    "url": "https://www.zenoti.com/fitness-center-membership-software",
    "title": "Fitness Center & Gym Management Software | Zenoti",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -9094,7 +9125,7 @@
    "pub": null,
    "mod": null,
    "fp": "c97feb86a2828dcd",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-15T13:37:24+00:00",
    "bulk_pub": false,
@@ -9105,7 +9136,7 @@
    "url": "https://www.zenoti.com/barbershop-software",
    "title": "Barbershop Software: Booking, POS & Walk-Ins | Zenoti",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -9120,7 +9151,7 @@
    "pub": null,
    "mod": null,
    "fp": "9c5f2764bc6c1530",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-09T16:28:45+00:00",
    "bulk_pub": false,
@@ -9132,7 +9163,7 @@
    "url": "https://www.zenoti.com/growth-diaries",
    "title": "Growth Diaries: Wellness Business Stories | Zenoti",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -9147,7 +9178,7 @@
    "pub": null,
    "mod": null,
    "fp": "f9f7a566aed42b85",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-15T13:37:24+00:00",
    "bulk_pub": false,
@@ -9158,7 +9189,7 @@
    "url": "https://www.zenoti.com/llms.txt",
    "title": "Llms.txt",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -9172,10 +9203,10 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "44f7883ed009eca6",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "6d31b54ce6eaf39e",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-23T18:17:44+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -9185,7 +9216,7 @@
    "url": "https://www.zenoti.com/llms-full.txt",
    "title": "Llms full.txt",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -9199,10 +9230,10 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "6c40ca19823abd4e",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "ed67a978ec9fee1f",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-23T18:17:44+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -9277,7 +9308,7 @@
    "url": "https://www.zenoti.com/platform/commission-management",
    "title": "Commission Management Software for Salons, Spas & Medspas | Zenoti",
    "date": "2026-10-27T08:42:21+00:00",
-   "lastmod": "2026-10-27T08:42:21+00:00",
+   "lastmod": "2026-12-02T04:41:21+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -9293,10 +9324,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "19f9346e5d94dceb",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "unknown",
-   "event": "2026-10-27T08:42:21+00:00"
+   "fp": "fad1e9ce28ff80ab",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "fp_verified": true
   },
   "zenoti.com/definitive-guide-to-growth-thank-you": {
    "site": "Zenoti",
@@ -9322,7 +9354,8 @@
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "missing_since": "2026-12-07T19:44:29+00:00"
   },
   "zenoti.com/beauty-and-wellness-marketingcalendar-Q22026": {
    "site": "Zenoti",
@@ -9891,7 +9924,7 @@
    "pub": null,
    "mod": null,
    "fp": "90c046501c445b24",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-11T05:46:27+00:00"
   },
@@ -9912,14 +9945,20 @@
    "site": "Zenoti",
    "url": "https://www.zenoti.com/beauty-and-wellness-benchmark-report-2026",
    "title": "Beauty and wellness benchmark report 2026",
-   "date": "2026-06-04T06:37:00+00:00",
-   "lastmod": "2026-06-04T06:37:00+00:00",
+   "date": "2026-08-10T11:21:19+00:00",
+   "lastmod": "2026-08-10T11:21:19+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": null,
+   "mod": null,
+   "fp": "18b22c8cda78e45d",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "unknown",
+   "event": "2026-08-10T11:21:19+00:00"
   },
   "zenoti.com/beauty-and-wellness-benchmark-report-2026-europe": {
    "site": "Zenoti",
@@ -10399,7 +10438,7 @@
    "pub": null,
    "mod": null,
    "fp": "9e04dde9eb759e36",
-   "dates_checked": "2026-11-16T15:53:34+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-09-29T09:51:24+00:00"
   },
@@ -10538,7 +10577,7 @@
    "url": "https://www.zenoti.com/ai-for-gyms-and-health-clubs",
    "title": "AI for Gyms and Fitness Studios: A Complete Guide | Zenoti",
    "date": "2026-10-27T07:47:06+00:00",
-   "lastmod": "2026-10-27T07:47:06+00:00",
+   "lastmod": "2026-11-27T10:07:02+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -10554,10 +10593,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "00ac28be84c5550e",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "unknown",
-   "event": "2026-10-27T07:47:06+00:00"
+   "fp": "2fd3a6502b4442f0",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "fp_verified": true
   },
   "zenoti.com/ai-for-salons-and-spas": {
    "site": "Zenoti",
@@ -10733,7 +10773,7 @@
    "url": "https://www.zenoti.com/company/about-us",
    "title": "About Zenoti | Our Mission & Story",
    "date": "2026-10-14T12:00:46+00:00",
-   "lastmod": "2026-10-14T12:00:46+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -10748,7 +10788,7 @@
    "pub": null,
    "mod": null,
    "fp": "64660e2181e49a3e",
-   "dates_checked": "2026-11-16T15:53:34+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-14T12:00:46+00:00",
    "bulk_pub": false,
@@ -10778,7 +10818,8 @@
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "missing_since": "2026-12-07T19:44:29+00:00"
   },
   "zenoti.com/fitness-center-membership-software/ai-for-gyms-and-clubs": {
    "site": "Zenoti",
@@ -10881,7 +10922,7 @@
    "pub": null,
    "mod": null,
    "fp": "7312eb5ca60f3b74",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-09-29T09:33:36+00:00"
   },
@@ -11180,7 +11221,7 @@
    "pub": null,
    "mod": null,
    "fp": "981ac8160e79aa89",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-09-25T09:05:55+00:00"
   },
@@ -11373,7 +11414,7 @@
    "url": "https://www.zenoti.com/platform/payroll-and-tipping",
    "title": "Salon, Spa & Medspa Payroll & Tipping Software | Zenoti",
    "date": "2026-10-14T07:30:47+00:00",
-   "lastmod": "2026-10-16T10:19:23+00:00",
+   "lastmod": "2026-12-02T04:24:42+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -11387,12 +11428,13 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "ddb3235e9c9ec648",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
-   "kind": "unknown",
-   "event": "2026-10-14T07:30:47+00:00",
+   "fp": "54c4a93d9b48b36c",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "zenoti.com/platform/photo-manager": {
    "site": "Zenoti",
@@ -11954,7 +11996,8 @@
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "missing_since": "2026-12-07T19:44:29+00:00"
   },
   "zenoti.com/trust/cookie-notice-webstore": {
    "site": "Zenoti",
@@ -12032,7 +12075,8 @@
    "fp": "32ee257847cc57fb",
    "dates_checked": "2026-10-19T13:25:03+00:00",
    "kind": "unknown",
-   "event": "2026-05-19T00:00:00+00:00"
+   "event": "2026-05-19T00:00:00+00:00",
+   "missing_since": "2026-12-07T19:44:29+00:00"
   },
   "zenoti.com/trust/countries-list": {
    "site": "Zenoti",
@@ -13374,7 +13418,7 @@
    "pub": null,
    "mod": null,
    "fp": "42c91288cff4bf5d",
-   "dates_checked": "2026-11-16T15:53:34+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-09-29T09:51:24+00:00"
   },
@@ -13608,7 +13652,7 @@
    "pub": null,
    "mod": null,
    "fp": "85b7c8a76c181fe4",
-   "dates_checked": "2026-11-02T16:03:15+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-26T10:51:58+00:00"
   },
@@ -15662,7 +15706,7 @@
    "pub": null,
    "mod": null,
    "fp": "e0955fe362a2dcff",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-09-29T09:51:24+00:00"
   },
@@ -15727,7 +15771,7 @@
    "pub": null,
    "mod": null,
    "fp": "c01ccc334d646f78",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-09-29T09:51:24+00:00"
   },
@@ -17339,7 +17383,7 @@
    "pub": "2024-05-28T00:00:00+00:00",
    "mod": null,
    "fp": "f250dbba5393cf91",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2024-05-28T00:00:00+00:00"
   },
@@ -17529,14 +17573,20 @@
    "site": "Zenoti",
    "url": "https://www.zenoti.com/press/hair-cuttery-family-of-brands-partners-with-zenoti-to-reduce-operational-costs",
    "title": "Hair cuttery family of brands partners with zenoti to reduce operational costs",
-   "date": "2026-02-18T09:07:26+00:00",
-   "lastmod": "2026-02-18T09:07:26+00:00",
+   "date": "2026-11-27T11:55:08+00:00",
+   "lastmod": "2026-11-27T11:55:08+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": "2020-11-16T00:00:00+00:00",
+   "mod": null,
+   "fp": "81cb74b2ae97db7c",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "unknown",
+   "event": "2020-11-16T00:00:00+00:00"
   },
   "zenoti.com/press/hand-and-stone-upgrades-to-zenoti-software-to-leverage-the-cloud": {
    "site": "Zenoti",
@@ -18584,7 +18634,7 @@
    "url": "https://www.zenoti.com/compare",
    "title": "Zenoti comparisons: how Zenoti compares with other salon and spa software",
    "date": "2026-10-15T13:37:24+00:00",
-   "lastmod": "2026-11-26T14:13:22+00:00",
+   "lastmod": "2026-12-04T14:05:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -18598,10 +18648,10 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "21411345e255fc1b",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "c16569eb2b4d7b80",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -18611,7 +18661,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-boulevard",
    "title": "Zenoti vs Boulevard (2026): Payroll, Memberships and Medspa Charting Compared",
    "date": "2026-10-14T06:49:55+00:00",
-   "lastmod": "2026-11-25T06:27:32+00:00",
+   "lastmod": "2026-12-01T15:18:25+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -18627,10 +18677,10 @@
    "bulk_mod": false,
    "pub": "2026-09-30T00:00:00+00:00",
    "mod": "2026-10-09T00:00:00+00:00",
-   "fp": "6b6d85576cb4891b",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "49eb88cf701b9be0",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "fp_verified": true
   },
   "zenoti.com/compare/zenoti-vs-aesthetic-record": {
@@ -18638,7 +18688,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-aesthetic-record",
    "title": "Zenoti vs Aesthetic Record (2026): Built-in CRM, AI Receptionist and Payroll Compared",
    "date": "2026-10-12T09:56:03+00:00",
-   "lastmod": "2026-11-25T06:27:45+00:00",
+   "lastmod": "2026-12-01T15:18:53+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -18654,10 +18704,10 @@
    "bulk_mod": false,
    "pub": "2026-10-01T00:00:00+00:00",
    "mod": "2026-10-09T00:00:00+00:00",
-   "fp": "edb2d30bda6a9333",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "55dfdd6c3b0d9d72",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "fp_verified": true
   },
   "zenoti.com/compare/zenoti-vs-aestheticspro": {
@@ -18665,7 +18715,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-aestheticspro",
    "title": "Zenoti vs AestheticsPro (2026): Charting, AI and Payroll Compared",
    "date": "2026-10-14T07:34:55+00:00",
-   "lastmod": "2026-11-25T06:27:17+00:00",
+   "lastmod": "2026-12-01T15:18:54+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -18679,10 +18729,10 @@
    "prog": null,
    "pub": "2026-10-07T00:00:00+00:00",
    "mod": "2026-10-09T00:00:00+00:00",
-   "fp": "e4931b07c1a6272a",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "855f6325bb8145c2",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -18692,7 +18742,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-mindbody",
    "title": "Zenoti vs Mindbody (2026): Charting, Payroll and AI Receptionist Compared",
    "date": "2026-10-14T06:48:42+00:00",
-   "lastmod": "2026-11-25T06:22:59+00:00",
+   "lastmod": "2026-12-01T15:19:09+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -18708,10 +18758,10 @@
    "bulk_mod": false,
    "pub": "2026-10-09T00:00:00+00:00",
    "mod": "2026-10-09T00:00:00+00:00",
-   "fp": "ed3e61b7f4be91d2",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "873b726f0a272a2d",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "fp_verified": true
   },
   "zenoti.com/compare/zenoti-vs-salonbiz": {
@@ -18719,7 +18769,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-salonbiz",
    "title": "Zenoti vs SalonBiz (2026): Built-in AI, Payroll and Aveda Compared",
    "date": "2026-10-12T09:55:49+00:00",
-   "lastmod": "2026-11-25T06:21:25+00:00",
+   "lastmod": "2026-12-01T15:19:17+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -18735,10 +18785,10 @@
    "bulk_mod": false,
    "pub": "2026-10-09T00:00:00+00:00",
    "mod": "2026-10-09T00:00:00+00:00",
-   "fp": "79e2172bfdff730d",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "010c9823d98782af",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "fp_verified": true
   },
   "zenoti.com/compare/zenoti-vs-vagaro": {
@@ -18746,7 +18796,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-vagaro",
    "title": "Zenoti vs Vagaro (2026): AI Front Desk, Multi-Location and Inventory Compared",
    "date": "2026-10-14T06:50:54+00:00",
-   "lastmod": "2026-11-25T06:20:39+00:00",
+   "lastmod": "2026-12-01T15:19:23+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -18760,10 +18810,10 @@
    "prog": null,
    "pub": "2026-10-01T00:00:00+00:00",
    "mod": "2026-10-09T00:00:00+00:00",
-   "fp": "54f352fc725708c7",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "759c110b53147748",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -21428,7 +21478,7 @@
    "url": "https://www.mindbodyonline.com/business/education/blog/ai-assistant",
    "title": "Ai assistant",
    "date": "2026-08-06T01:54:04+00:00",
-   "lastmod": "2026-08-06T01:54:04+00:00",
+   "lastmod": "2026-12-02T16:54:18+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -21538,7 +21588,7 @@
    "url": "https://www.mindbodyonline.com/business/education/blog/fitness-franchises",
    "title": "Fitness franchises",
    "date": "2025-12-16T11:42:51+00:00",
-   "lastmod": "2025-12-16T11:42:51+00:00",
+   "lastmod": "2026-12-04T16:13:59+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -23982,7 +24032,7 @@
    "url": "https://www.mindbodyonline.com/business/education/customer-stories/power-visbility-somaspace-uses-analytics-20-drive-success",
    "title": "Power visbility somaspace uses analytics 20 drive success",
    "date": "2026-09-09T22:16:05+00:00",
-   "lastmod": "2026-09-09T22:16:05+00:00",
+   "lastmod": "2026-12-04T21:12:41+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -24184,7 +24234,8 @@
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "business"
+   "prog": "business",
+   "missing_since": "2026-12-07T19:44:29+00:00"
   },
   "mindbodyonline.com/business/education/customer-stories/mindbody-x-grouse-studio": {
    "site": "Mindbody",
@@ -24415,7 +24466,8 @@
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "business"
+   "prog": "business",
+   "missing_since": "2026-12-07T19:44:29+00:00"
   },
   "mindbodyonline.com/business/education/wellness-insights": {
    "site": "Mindbody",
@@ -30035,7 +30087,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-square",
    "title": "Vagaro vs square",
    "date": "2026-10-15T00:00:00+00:00",
-   "lastmod": "2026-11-16T23:47:43+00:00",
+   "lastmod": "2026-12-02T23:11:32+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30255,7 +30307,7 @@
    "url": "https://www.vagaro.com/pro/salon-software",
    "title": "Salon software",
    "date": "2026-09-16T00:00:00+00:00",
-   "lastmod": "2026-10-20T19:35:41+00:00",
+   "lastmod": "2026-12-04T19:57:58+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30288,7 +30340,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-rosy",
    "title": "Vagaro vs rosy",
    "date": "2026-09-14T00:00:00+00:00",
-   "lastmod": "2026-10-05T20:58:44+00:00",
+   "lastmod": "2026-12-03T16:38:18+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30299,7 +30351,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-phorest",
    "title": "Vagaro vs phorest",
    "date": "2026-09-14T00:00:00+00:00",
-   "lastmod": "2026-11-16T19:45:15+00:00",
+   "lastmod": "2026-12-02T23:46:31+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30310,7 +30362,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-styleseat",
    "title": "Vagaro vs styleseat",
    "date": "2026-09-14T00:00:00+00:00",
-   "lastmod": "2026-10-13T19:17:38+00:00",
+   "lastmod": "2026-12-02T23:33:56+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30321,7 +30373,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-fresha",
    "title": "Vagaro vs fresha",
    "date": "2026-09-14T00:00:00+00:00",
-   "lastmod": "2026-11-05T16:44:54+00:00",
+   "lastmod": "2026-12-02T23:17:07+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30332,7 +30384,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-booker",
    "title": "Vagaro vs booker",
    "date": "2026-09-14T00:00:00+00:00",
-   "lastmod": "2026-11-16T22:20:28+00:00",
+   "lastmod": "2026-12-02T22:48:51+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30343,7 +30395,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-mindbody",
    "title": "Vagaro vs mindbody",
    "date": "2026-09-14T00:00:00+00:00",
-   "lastmod": "2026-11-16T23:10:08+00:00",
+   "lastmod": "2026-12-02T22:27:02+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30354,7 +30406,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-glossgenius",
    "title": "Vagaro vs glossgenius",
    "date": "2026-09-14T00:00:00+00:00",
-   "lastmod": "2026-10-07T19:10:29+00:00",
+   "lastmod": "2026-12-02T22:17:13+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30398,7 +30450,7 @@
    "url": "https://www.vagaro.com/pro/sola-limited-time-offer",
    "title": "Sola limited time offer",
    "date": "2026-09-09T00:00:00+00:00",
-   "lastmod": "2026-10-14T21:13:49+00:00",
+   "lastmod": "2026-12-02T23:09:36+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30420,7 +30472,7 @@
    "url": "https://www.vagaro.com/pro/medical-spa-software",
    "title": "Medical spa software",
    "date": "2026-08-31T00:00:00+00:00",
-   "lastmod": "2026-11-25T18:56:39+00:00",
+   "lastmod": "2026-12-04T18:26:45+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30431,7 +30483,7 @@
    "url": "https://www.vagaro.com/pro/nail-salon-software",
    "title": "Nail salon software",
    "date": "2026-08-31T00:00:00+00:00",
-   "lastmod": "2026-10-12T21:49:24+00:00",
+   "lastmod": "2026-12-04T22:38:19+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30453,7 +30505,7 @@
    "url": "https://www.vagaro.com/pro/bex-co",
    "title": "Bex co",
    "date": "2026-08-26T00:00:00+00:00",
-   "lastmod": "2026-11-10T23:23:38+00:00",
+   "lastmod": "2026-12-03T00:50:22+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30475,7 +30527,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-zenoti",
    "title": "Vagaro vs zenoti",
    "date": "2026-08-26T00:00:00+00:00",
-   "lastmod": "2026-11-16T23:44:33+00:00",
+   "lastmod": "2026-12-02T23:55:04+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30486,7 +30538,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-acuity",
    "title": "Vagaro vs acuity",
    "date": "2026-08-26T00:00:00+00:00",
-   "lastmod": "2026-10-06T21:23:10+00:00",
+   "lastmod": "2026-12-02T23:38:31+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30497,7 +30549,7 @@
    "url": "https://www.vagaro.com/pro/tattoo-shop-software",
    "title": "Tattoo shop software",
    "date": "2026-08-26T00:00:00+00:00",
-   "lastmod": "2026-11-06T17:23:11+00:00",
+   "lastmod": "2026-12-04T22:40:44+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30519,7 +30571,7 @@
    "url": "https://www.vagaro.com/pro/solera",
    "title": "Solera",
    "date": "2026-08-25T00:00:00+00:00",
-   "lastmod": "2026-10-14T22:07:10+00:00",
+   "lastmod": "2026-12-03T19:59:28+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30530,7 +30582,7 @@
    "url": "https://www.vagaro.com/pro/sola",
    "title": "Sola",
    "date": "2026-08-17T00:00:00+00:00",
-   "lastmod": "2026-11-25T17:58:14+00:00",
+   "lastmod": "2026-12-02T23:05:19+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30585,7 +30637,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-boulevard",
    "title": "Vagaro vs boulevard",
    "date": "2026-08-10T00:00:00+00:00",
-   "lastmod": "2026-10-07T18:24:19+00:00",
+   "lastmod": "2026-12-02T23:51:28+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30596,7 +30648,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-booksy",
    "title": "Vagaro vs booksy",
    "date": "2026-08-10T00:00:00+00:00",
-   "lastmod": "2026-11-16T23:27:17+00:00",
+   "lastmod": "2026-12-02T23:10:14+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30697,7 +30749,7 @@
    "url": "https://www.vagaro.com/pro/salons-by-jc",
    "title": "Salons by jc",
    "date": "2026-07-08T00:00:00+00:00",
-   "lastmod": "2026-11-11T18:41:36+00:00",
+   "lastmod": "2026-12-02T22:56:32+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30721,7 +30773,7 @@
    "url": "https://www.vagaro.com/pro/calendar",
    "title": "Calendar",
    "date": "2026-07-01T00:00:00+00:00",
-   "lastmod": "2026-11-03T17:24:24+00:00",
+   "lastmod": "2026-12-02T17:41:13+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30831,7 +30883,7 @@
    "url": "https://www.vagaro.com/pro/personal-training-software",
    "title": "Personal training software",
    "date": "2026-07-01T00:00:00+00:00",
-   "lastmod": "2026-10-28T18:14:34+00:00",
+   "lastmod": "2026-12-04T18:28:40+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -30930,7 +30982,7 @@
    "url": "https://www.vagaro.com/pro/spa-software",
    "title": "Spa software",
    "date": "2026-07-01T00:00:00+00:00",
-   "lastmod": "2026-11-03T16:53:13+00:00",
+   "lastmod": "2026-12-04T18:26:12+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -31163,7 +31215,7 @@
    "url": "https://www.vagaro.com/pro/card-processing",
    "title": "Card processing",
    "date": "2026-05-18T00:00:00+00:00",
-   "lastmod": "2026-11-02T21:50:17+00:00",
+   "lastmod": "2026-12-03T01:01:25+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -31334,7 +31386,7 @@
    "url": "https://www.vagaro.com/pro/total-salon-studios",
    "title": "Total salon studios",
    "date": "2026-05-01T00:00:00+00:00",
-   "lastmod": "2026-11-11T23:53:04+00:00",
+   "lastmod": "2026-12-02T23:14:02+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -31393,7 +31445,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-mangomint",
    "title": "Vagaro vs mangomint",
    "date": "2026-05-01T00:00:00+00:00",
-   "lastmod": "2026-10-06T20:46:56+00:00",
+   "lastmod": "2026-12-03T16:53:02+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -31404,7 +31456,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-squire",
    "title": "Vagaro vs squire",
    "date": "2026-05-01T00:00:00+00:00",
-   "lastmod": "2026-11-05T19:53:10+00:00",
+   "lastmod": "2026-12-03T16:48:34+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -31441,7 +31493,7 @@
    "url": "https://www.vagaro.com/pro/compare",
    "title": "Compare",
    "date": "2026-05-01T00:00:00+00:00",
-   "lastmod": "2026-11-17T19:48:25+00:00",
+   "lastmod": "2026-12-03T17:16:29+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -31496,7 +31548,7 @@
    "url": "https://www.vagaro.com/pro/paypro-specs",
    "title": "Paypro specs",
    "date": "2026-05-01T00:00:00+00:00",
-   "lastmod": "2026-11-10T17:56:53+00:00",
+   "lastmod": "2026-12-03T21:30:01+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -31507,7 +31559,7 @@
    "url": "https://www.vagaro.com/pro/paypro-mini-specs",
    "title": "Paypro mini specs",
    "date": "2026-05-01T00:00:00+00:00",
-   "lastmod": "2026-11-10T20:50:57+00:00",
+   "lastmod": "2026-12-03T21:32:29+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -31529,7 +31581,7 @@
    "url": "https://www.vagaro.com/pro/pricing",
    "title": "Pricing",
    "date": "2026-05-01T00:00:00+00:00",
-   "lastmod": "2026-11-13T20:57:58+00:00",
+   "lastmod": "2026-12-05T00:19:13+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -31750,7 +31802,7 @@
    "url": "https://www.vagaro.com/pro/salon-republic",
    "title": "Salon republic",
    "date": "2026-05-01T00:00:00+00:00",
-   "lastmod": "2026-10-29T17:40:59+00:00",
+   "lastmod": "2026-12-03T00:49:01+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -31807,7 +31859,7 @@
    "url": "https://www.vagaro.com/pro/design-services",
    "title": "Design services",
    "date": "2026-05-01T00:00:00+00:00",
-   "lastmod": "2026-11-02T22:16:24+00:00",
+   "lastmod": "2026-12-04T21:34:29+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -33287,7 +33339,7 @@
    "pub": null,
    "mod": null,
    "fp": "adfc7b854327ce11",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-06T19:10:51+00:00"
   },
@@ -33428,7 +33480,7 @@
    "pub": null,
    "mod": null,
    "fp": "33a6d1077b9b2dc9",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-14T22:22:35+00:00",
    "bulk_pub": false,
@@ -35256,7 +35308,7 @@
    "pub": null,
    "mod": null,
    "fp": "7d7df34002e753ab",
-   "dates_checked": "2026-11-16T15:53:34+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-15T16:52:30+00:00",
    "bulk_pub": false,
@@ -35886,14 +35938,20 @@
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/staff-member-permissions/",
    "title": "Staff member permissions",
-   "date": "2026-08-24T18:01:24+00:00",
-   "lastmod": "2026-08-24T18:01:24+00:00",
+   "date": "2026-12-07T18:36:39+00:00",
+   "lastmod": "2026-12-07T18:36:39+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": null,
+   "mod": null,
+   "fp": "8af41890aa32d09e",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "unknown",
+   "event": "2026-12-07T18:36:39+00:00"
   },
   "mangomint.com/learn/help-articles/staff-members/staff-member-work-hours-and-days-off": {
    "site": "Mangomint",
@@ -36333,7 +36391,7 @@
    "pub": null,
    "mod": null,
    "fp": "ef3ad6d6a6593d14",
-   "dates_checked": "2026-11-16T15:53:34+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-09-10T23:55:23+00:00"
   },
@@ -36786,7 +36844,7 @@
   "mangomint.com/learn/use-a-clients-account-balance-as-a-payment-method": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/use-a-clients-account-balance-as-a-payment-method/",
-   "title": "Use a clients account balance as a payment method",
+   "title": "Use a Client's Account Balance as a Payment Method | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:55:02+00:00",
    "lastmod": "2026-11-23T22:55:02+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -36798,7 +36856,7 @@
    "pub": null,
    "mod": null,
    "fp": "40f02d875961c9cc",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:55:02+00:00"
   },
@@ -36837,7 +36895,7 @@
    "pub": null,
    "mod": null,
    "fp": "01a9aaddba9a7bb9",
-   "dates_checked": "2026-11-16T15:53:34+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-09-29T20:57:31+00:00"
   },
@@ -37383,7 +37441,7 @@
    "pub": null,
    "mod": null,
    "fp": "7f91e61452ef92c2",
-   "dates_checked": "2026-11-16T15:53:34+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-14T20:29:06+00:00",
    "bulk_pub": false,
@@ -39749,7 +39807,7 @@
    "pub": null,
    "mod": null,
    "fp": "cc526f340c04ca9b",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-29T21:50:15+00:00"
   },
@@ -39758,7 +39816,7 @@
    "url": "https://www.mangomint.com/learn/payroll-report/",
    "title": "Payroll report",
    "date": "2026-11-23T22:03:17+00:00",
-   "lastmod": "2026-11-23T22:03:17+00:00",
+   "lastmod": "2026-12-05T02:53:22+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -39767,10 +39825,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "0cd54d7d323ba9b2",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
-   "kind": "unknown",
-   "event": "2026-11-23T22:03:17+00:00"
+   "fp": "b5d4280f5cc7831c",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "fp_verified": true
   },
   "mangomint.com/learn/running-payroll-in-mangomint": {
    "site": "Mangomint",
@@ -39826,7 +39885,7 @@
   "mangomint.com/learn/setting-up-the-quickbooks-payroll-sync": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/setting-up-the-quickbooks-payroll-sync/",
-   "title": "Setting up the quickbooks payroll sync",
+   "title": "Setting Up the QuickBooks Payroll Sync | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:05:29+00:00",
    "lastmod": "2026-11-23T22:05:29+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -39838,7 +39897,7 @@
    "pub": null,
    "mod": null,
    "fp": "d381f6144d88e879",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:05:29+00:00"
   },
@@ -39884,7 +39943,7 @@
   "mangomint.com/learn/payroll-accounts": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/payroll-accounts/",
-   "title": "Payroll accounts",
+   "title": "Adding Payroll Accounts | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:06:34+00:00",
    "lastmod": "2026-11-23T22:06:34+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -39896,7 +39955,7 @@
    "pub": null,
    "mod": null,
    "fp": "260145a2f5e163a8",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:06:34+00:00"
   },
@@ -39942,7 +40001,7 @@
   "mangomint.com/learn/signing-up-for-payroll-as-a-worker": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/signing-up-for-payroll-as-a-worker/",
-   "title": "Signing up for payroll as a worker",
+   "title": "Signing Up for Payroll as a Worker | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:08:56+00:00",
    "lastmod": "2026-11-23T22:08:56+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -39954,14 +40013,14 @@
    "pub": null,
    "mod": null,
    "fp": "add50e86bb929e10",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:08:56+00:00"
   },
   "mangomint.com/learn/updating-your-payroll-settings-as-a-worker": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/updating-your-payroll-settings-as-a-worker/",
-   "title": "Updating your payroll settings as a worker",
+   "title": "Updating Your Payroll Settings as a Worker | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:09:06+00:00",
    "lastmod": "2026-11-23T22:09:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -39973,7 +40032,7 @@
    "pub": null,
    "mod": null,
    "fp": "8f77a51366397905",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:09:06+00:00"
   },
@@ -40038,7 +40097,7 @@
   "mangomint.com/learn/staff-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/staff-reports/",
-   "title": "Staff reports",
+   "title": "Staff Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:18:16+00:00",
    "lastmod": "2026-11-23T22:18:16+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40050,14 +40109,14 @@
    "pub": null,
    "mod": null,
    "fp": "b11c099310559d47",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:18:16+00:00"
   },
   "mangomint.com/learn/sales-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/sales-reports/",
-   "title": "Sales reports",
+   "title": "Sales Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:18:29+00:00",
    "lastmod": "2026-11-23T22:18:29+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40069,14 +40128,14 @@
    "pub": null,
    "mod": null,
    "fp": "79bb1ec80370e141",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:18:29+00:00"
   },
   "mangomint.com/learn/refunds-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/refunds-reports/",
-   "title": "Refunds reports",
+   "title": "Refund Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:18:44+00:00",
    "lastmod": "2026-11-23T22:18:44+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40088,14 +40147,14 @@
    "pub": null,
    "mod": null,
    "fp": "9044e70542bc7264",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:18:44+00:00"
   },
   "mangomint.com/learn/custom-fee-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/custom-fee-reports/",
-   "title": "Custom fee reports",
+   "title": "Custom Fee Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:19:06+00:00",
    "lastmod": "2026-11-23T22:19:06+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40107,14 +40166,14 @@
    "pub": null,
    "mod": null,
    "fp": "a2432a3f12943de3",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:19:06+00:00"
   },
   "mangomint.com/learn/offers-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/offers-reports/",
-   "title": "Offers reports",
+   "title": "Offers Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:19:28+00:00",
    "lastmod": "2026-11-23T22:19:28+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40126,14 +40185,14 @@
    "pub": null,
    "mod": null,
    "fp": "84c423c693277f13",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:19:28+00:00"
   },
   "mangomint.com/learn/client-account-balances-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/client-account-balances-reports/",
-   "title": "Client account balances reports",
+   "title": "Client Account Balances Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:19:51+00:00",
    "lastmod": "2026-11-23T22:19:51+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40145,14 +40204,14 @@
    "pub": null,
    "mod": null,
    "fp": "3d9636497023cb87",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:19:51+00:00"
   },
   "mangomint.com/learn/gift-card-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/gift-card-reports/",
-   "title": "Gift card reports",
+   "title": "Gift Card Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:20:09+00:00",
    "lastmod": "2026-11-23T22:20:09+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40164,14 +40223,14 @@
    "pub": null,
    "mod": null,
    "fp": "956f0b7ffc598299",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:20:09+00:00"
   },
   "mangomint.com/learn/packages-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/packages-reports/",
-   "title": "Packages reports",
+   "title": "Packages Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:20:26+00:00",
    "lastmod": "2026-11-23T22:20:26+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40183,7 +40242,7 @@
    "pub": null,
    "mod": null,
    "fp": "6906da6f88bcf0b5",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:20:26+00:00"
   },
@@ -40209,7 +40268,7 @@
   "mangomint.com/learn/payment-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/payment-reports/",
-   "title": "Payment reports",
+   "title": "Payment Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:22:13+00:00",
    "lastmod": "2026-11-23T22:22:13+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40221,14 +40280,14 @@
    "pub": null,
    "mod": null,
    "fp": "ab21288883fbbd4c",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:22:13+00:00"
   },
   "mangomint.com/learn/inventory-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/inventory-reports/",
-   "title": "Inventory reports",
+   "title": "Inventory Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:22:27+00:00",
    "lastmod": "2026-11-23T22:22:27+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40240,14 +40299,14 @@
    "pub": null,
    "mod": null,
    "fp": "4e53c7cafa24149c",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:22:27+00:00"
   },
   "mangomint.com/learn/business-reports": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/business-reports/",
-   "title": "Business reports",
+   "title": "Business Reports in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:22:43+00:00",
    "lastmod": "2026-11-23T22:22:43+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40259,7 +40318,7 @@
    "pub": null,
    "mod": null,
    "fp": "1e7268c740012091",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:22:43+00:00"
   },
@@ -40292,7 +40351,7 @@
   "mangomint.com/learn/managing-your-apps-and-integrations": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/managing-your-apps-and-integrations/",
-   "title": "Managing your apps and integrations",
+   "title": "Managing Your Apps & Integrations | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:27:36+00:00",
    "lastmod": "2026-11-23T22:27:36+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40304,7 +40363,7 @@
    "pub": null,
    "mod": null,
    "fp": "d5b486271766aeb8",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:27:36+00:00"
   },
@@ -40545,7 +40604,7 @@
   "mangomint.com/learn/automated-messages-appointment-booked": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/automated-messages-appointment-booked/",
-   "title": "Automated messages appointment booked",
+   "title": "Automated Messages: Appointment Booked | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:35:00+00:00",
    "lastmod": "2026-11-23T22:35:00+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40557,14 +40616,14 @@
    "pub": null,
    "mod": null,
    "fp": "16aaed2801f9ff29",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:35:00+00:00"
   },
   "mangomint.com/learn/automated-messages-appointment-canceled": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/automated-messages-appointment-canceled/",
-   "title": "Automated messages appointment canceled",
+   "title": "Automated Messages: Appointment Canceled | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:35:32+00:00",
    "lastmod": "2026-11-23T22:35:32+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40576,14 +40635,14 @@
    "pub": null,
    "mod": null,
    "fp": "78ef2afad0280cb2",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:35:32+00:00"
   },
   "mangomint.com/learn/automated-messages-appointment-rescheduled": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/automated-messages-appointment-rescheduled/",
-   "title": "Automated messages appointment rescheduled",
+   "title": "Automated Messages: Appointment Rescheduled | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:35:58+00:00",
    "lastmod": "2026-11-23T22:35:58+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40595,7 +40654,7 @@
    "pub": null,
    "mod": null,
    "fp": "a50d9d14fa4a28fc",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:35:58+00:00"
   },
@@ -40621,7 +40680,7 @@
   "mangomint.com/learn/automated-messages-waitlist-entries": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/automated-messages-waitlist-entries/",
-   "title": "Automated messages waitlist entries",
+   "title": "Automated Messages: Waitlist Entries | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:36:47+00:00",
    "lastmod": "2026-11-23T22:36:47+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40633,14 +40692,14 @@
    "pub": null,
    "mod": null,
    "fp": "07eb92a1ab686570",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:36:47+00:00"
   },
   "mangomint.com/learn/automated-messages-check-in-process": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/automated-messages-check-in-process/",
-   "title": "Automated messages check in process",
+   "title": "Automated Messages: Check-In Process | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:37:10+00:00",
    "lastmod": "2026-11-23T22:37:10+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40652,14 +40711,14 @@
    "pub": null,
    "mod": null,
    "fp": "bdc814d697376f68",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:37:10+00:00"
   },
   "mangomint.com/learn/automated-messages-sale-closed": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/automated-messages-sale-closed/",
-   "title": "Automated messages sale closed",
+   "title": "Automated Messages: Sale Closed | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:37:28+00:00",
    "lastmod": "2026-11-23T22:37:28+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40671,14 +40730,14 @@
    "pub": null,
    "mod": null,
    "fp": "e799faaa53288938",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:37:28+00:00"
   },
   "mangomint.com/learn/automated-messages-gift-cards": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/automated-messages-gift-cards/",
-   "title": "Automated messages gift cards",
+   "title": "Automated Messages: Gift Cards | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:37:41+00:00",
    "lastmod": "2026-11-23T22:37:41+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40690,14 +40749,14 @@
    "pub": null,
    "mod": null,
    "fp": "1a4f02ed14507a31",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:37:41+00:00"
   },
   "mangomint.com/learn/automated-messages-packages": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/automated-messages-packages/",
-   "title": "Automated messages packages",
+   "title": "Automated Messages: Packages | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:37:52+00:00",
    "lastmod": "2026-11-23T22:37:52+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40709,14 +40768,14 @@
    "pub": null,
    "mod": null,
    "fp": "18c6543c60ccfa3d",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:37:52+00:00"
   },
   "mangomint.com/learn/automated-messages-memberships": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/automated-messages-memberships/",
-   "title": "Automated messages memberships",
+   "title": "Automated Messages: Memberships | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:38:15+00:00",
    "lastmod": "2026-11-23T22:38:15+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40728,14 +40787,14 @@
    "pub": null,
    "mod": null,
    "fp": "6198a36f7bab0b37",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:38:15+00:00"
   },
   "mangomint.com/learn/enabling-and-disabling-automated-messages": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/enabling-and-disabling-automated-messages/",
-   "title": "Enabling and disabling automated messages",
+   "title": "Enabling and Disabling Automated Messages | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:39:14+00:00",
    "lastmod": "2026-11-23T22:39:14+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40747,14 +40806,14 @@
    "pub": null,
    "mod": null,
    "fp": "a0120a1a1aa12dc5",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:39:14+00:00"
   },
   "mangomint.com/learn/customize-automated-messages": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/customize-automated-messages/",
-   "title": "Customize automated messages",
+   "title": "Customizing Automated Messages | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:39:51+00:00",
    "lastmod": "2026-11-23T22:39:51+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40766,14 +40825,14 @@
    "pub": null,
    "mod": null,
    "fp": "9d23206bf76bb21b",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:39:51+00:00"
   },
   "mangomint.com/learn/advanced-settings-automated-messages": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/advanced-settings-automated-messages/",
-   "title": "Advanced settings automated messages",
+   "title": "Advanced Settings: Automated Messages | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:40:25+00:00",
    "lastmod": "2026-11-23T22:40:25+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40785,7 +40844,7 @@
    "pub": null,
    "mod": null,
    "fp": "4d5afaf598a7aa1a",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:40:25+00:00"
   },
@@ -40805,9 +40864,9 @@
   "mangomint.com/learn/business-details": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/business-details/",
-   "title": "Business details",
+   "title": "Business Details in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:42:58+00:00",
-   "lastmod": "2026-11-23T22:42:58+00:00",
+   "lastmod": "2026-12-01T19:11:28+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": null,
    "baseline": true,
@@ -40816,15 +40875,15 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "b433f4ee2c2e4f7f",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "12606eee1e713e81",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:42:58+00:00"
   },
   "mangomint.com/learn/business-hours": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/business-hours/",
-   "title": "Business hours",
+   "title": "Business Hours in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:43:14+00:00",
    "lastmod": "2026-11-23T22:43:14+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40836,14 +40895,14 @@
    "pub": null,
    "mod": null,
    "fp": "701592453a56753c",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:43:14+00:00"
   },
   "mangomint.com/learn/business-setup-locations": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/learn/business-setup-locations/",
-   "title": "Business setup locations",
+   "title": "Locations in Mangomint | Mangomint Salon and Spa Software",
    "date": "2026-11-23T22:43:47+00:00",
    "lastmod": "2026-11-23T22:43:47+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -40855,7 +40914,7 @@
    "pub": null,
    "mod": null,
    "fp": "f47353e645491d64",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:43:47+00:00"
   },
@@ -42224,7 +42283,7 @@
   "mangomint.com/meet/reschedule": {
    "site": "Mangomint",
    "url": "https://www.mangomint.com/meet/reschedule/",
-   "title": "Reschedule",
+   "title": "Reschedule | Mangomint Salon and Spa Software",
    "date": "2026-11-23T23:05:27+00:00",
    "lastmod": "2026-11-23T23:05:27+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -42236,7 +42295,7 @@
    "pub": null,
    "mod": null,
    "fp": "da39a3ee5e6b4b0d",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-11-23T23:05:27+00:00"
   },
@@ -43547,7 +43606,7 @@
    "pub": "2026-10-12T00:00:00+00:00",
    "mod": null,
    "fp": "a5c3e88065d66ce1",
-   "dates_checked": "2026-11-16T15:53:34+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-12T00:00:00+00:00",
    "bulk_pub": false,
@@ -43967,7 +44026,7 @@
    "pub": "2026-10-02T00:00:00+00:00",
    "mod": null,
    "fp": "c1aca3612a572909",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-02T00:00:00+00:00"
   },
@@ -44071,7 +44130,7 @@
    "pub": "2026-09-25T00:00:00+00:00",
    "mod": null,
    "fp": "aed4c4bbc2d59001",
-   "dates_checked": "2026-11-02T16:03:15+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-09-25T00:00:00+00:00"
   },
@@ -44360,7 +44419,7 @@
    "pub": "2026-09-03T00:00:00+00:00",
    "mod": null,
    "fp": "9df0564013412faf",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-09-03T00:00:00+00:00"
   },
@@ -44413,7 +44472,7 @@
    "pub": "2026-08-11T00:00:00+00:00",
    "mod": null,
    "fp": "31e5c1c8324831b1",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-08-11T00:00:00+00:00"
   },
@@ -44439,7 +44498,7 @@
    "pub": "2026-10-28T00:00:00+00:00",
    "mod": null,
    "fp": "3175661c83d5c99f",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "new",
    "event": "2026-10-28T00:00:00+00:00"
   },
@@ -44792,7 +44851,7 @@
    "mod": null,
    "fp": "9f092b3f8590e0ca",
    "dates_checked": "2026-11-12T02:30:24+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-21T00:00:00+00:00"
   },
   "mangomint.com/blog/switch-salon-software": {
@@ -45145,7 +45204,7 @@
    "mod": null,
    "fp": "dafda78dad378036",
    "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-20T00:00:00+00:00"
   },
   "mangomint.com/blog/spa-membership-ideas": {
@@ -45171,7 +45230,7 @@
    "mod": null,
    "fp": "132461bb2a1d445f",
    "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-23T00:00:00+00:00"
   },
   "mangomint.com/blog/salon-compensation-structures": {
@@ -45301,7 +45360,7 @@
    "mod": null,
    "fp": "b4cac82808e85731",
    "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-20T00:00:00+00:00"
   },
   "mangomint.com/blog/salon-spa-loyalty-programs": {
@@ -45353,7 +45412,7 @@
    "mod": null,
    "fp": "4fca3c641db36c24",
    "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-22T00:00:00+00:00"
   },
   "mangomint.com/blog/tanning-salon-service-menu-ideas": {
@@ -45470,7 +45529,7 @@
    "mod": null,
    "fp": "4ca334f062569357",
    "dates_checked": "2026-11-02T16:03:15+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-20T00:00:00+00:00"
   },
   "mangomint.com/blog/mangomint-named-one-of-inc-best-workplaces-for-2025": {
@@ -45653,7 +45712,7 @@
    "mod": null,
    "fp": "d477e92ecf90fe5b",
    "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-23T00:00:00+00:00"
   },
   "mangomint.com/blog/massage-therapy-packages": {
@@ -45679,7 +45738,7 @@
    "mod": null,
    "fp": "fe4c386199574c33",
    "dates_checked": "2026-11-02T16:03:15+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-20T00:00:00+00:00"
   },
   "mangomint.com/blog/hair-salon-packages": {
@@ -45705,7 +45764,7 @@
    "mod": null,
    "fp": "3d599d06f6ddf581",
    "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-22T00:00:00+00:00"
   },
   "mangomint.com/blog/inclusive-salon-spa": {
@@ -45731,7 +45790,7 @@
    "mod": null,
    "fp": "04ea4a5db3e22aea",
    "dates_checked": "2026-11-12T02:30:24+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-22T00:00:00+00:00"
   },
   "mangomint.com/blog/growing-your-salon": {
@@ -45783,7 +45842,7 @@
    "mod": null,
    "fp": "cb51fc9165793f47",
    "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-22T00:00:00+00:00"
   },
   "mangomint.com/blog/premium-salon-brand": {
@@ -45809,7 +45868,7 @@
    "mod": null,
    "fp": "d9e8a5b03a10ea2e",
    "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-20T00:00:00+00:00"
   },
   "mangomint.com/blog/salon-package-agreements": {
@@ -45835,7 +45894,7 @@
    "mod": null,
    "fp": "9213557d2509c147",
    "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-20T00:00:00+00:00"
   },
   "mangomint.com/blog/hourly-vs-salary-payroll": {
@@ -45939,7 +45998,7 @@
    "mod": null,
    "fp": "7e8b9273bddd9eb1",
    "dates_checked": "2026-11-09T16:28:45+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-22T00:00:00+00:00"
   },
   "mangomint.com/blog/lash-brow-service-menu": {
@@ -63401,7 +63460,7 @@
    "pub": "2023-06-27T08:52:59+00:00",
    "mod": "2026-10-28T17:29:24+00:00",
    "fp": "a565b30f7092f04f",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "bulk",
    "event": "2026-10-28T17:29:24+00:00",
    "bulk_type": "edit"
@@ -64006,7 +64065,7 @@
    "pub": "2023-08-04T14:36:09+00:00",
    "mod": "2026-10-28T12:48:16+00:00",
    "fp": "8d548d628b6c8729",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "bulk",
    "event": "2026-10-28T12:48:16+00:00",
    "bulk_type": "edit"
@@ -78492,11 +78551,12 @@
    "bulk_mod": true,
    "pub": "2026-07-08T15:56:34+00:00",
    "mod": "2026-09-15T10:30:25+00:00",
-   "fp": "0d7a1a8b63a87bac",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
-   "kind": "bulk",
-   "event": "2026-09-15T10:30:25+00:00",
-   "bulk_type": "edit"
+   "fp": "0cb994481982ee84",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "bulk_type": "edit",
+   "fp_verified": true
   },
   "phorest.com/au/blog/top-clinic-software-for-medical-spas-in-the-us": {
    "site": "Phorest",
@@ -78546,11 +78606,12 @@
    "bulk_mod": true,
    "pub": "2026-07-08T16:14:38+00:00",
    "mod": "2026-09-15T10:43:01+00:00",
-   "fp": "54d33932537c0406",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
-   "kind": "bulk",
-   "event": "2026-09-15T10:43:01+00:00",
-   "bulk_type": "edit"
+   "fp": "5c3d94b3b72285ec",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "bulk_type": "edit",
+   "fp_verified": true
   },
   "phorest.com/gb/blog/best-med-spa-software-for-staff-management-in-2026": {
    "site": "Phorest",
@@ -78844,7 +78905,7 @@
    "pub": "2026-07-23T11:35:09+00:00",
    "mod": "2026-09-15T13:09:24+00:00",
    "fp": "e5fa3e820b4cdbd3",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "bulk",
    "event": "2026-09-15T13:09:24+00:00",
    "bulk_type": "edit"
@@ -79584,7 +79645,7 @@
    "pub": "2026-09-24T14:00:44+00:00",
    "mod": "2026-09-24T14:00:48+00:00",
    "fp": "cf82a746ccc99b88",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "bulk",
    "event": "2026-09-24T14:00:44+00:00",
    "bulk_type": "launch"
@@ -80090,7 +80151,7 @@
    "pub": "2025-11-06T16:24:51+00:00",
    "mod": "2026-10-02T15:21:36+00:00",
    "fp": "5dc1ea03b00d8c24",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-10-02T15:21:36+00:00"
   },
@@ -80142,7 +80203,7 @@
    "pub": "2025-08-22T11:54:28+00:00",
    "mod": "2026-10-02T15:44:26+00:00",
    "fp": "4e88c00a3ba62114",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-10-02T15:44:26+00:00"
   },
@@ -80246,7 +80307,7 @@
    "pub": "2025-08-22T11:54:28+00:00",
    "mod": "2026-10-02T15:47:23+00:00",
    "fp": "6e9536f490c56619",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-10-02T15:47:23+00:00"
   },
@@ -80323,10 +80384,11 @@
    "bulk_mod": true,
    "pub": "2026-10-05T11:00:28+00:00",
    "mod": "2026-10-05T11:00:31+00:00",
-   "fp": "dc1541c071ab2d1d",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
-   "kind": "unknown",
-   "event": "2026-10-05T11:00:28+00:00"
+   "fp": "fa7ae7eb80711d82",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "fp_verified": true
   },
   "phorest.com/ca/blog/med-spa-startup-guide-what-it-really-takes-to-launch-a-clinic": {
    "site": "Phorest",
@@ -80534,7 +80596,7 @@
    "pub": "2021-10-12T11:21:23+00:00",
    "mod": "2026-10-08T16:02:20+00:00",
    "fp": "826e9a74dd21f21b",
-   "dates_checked": "2026-11-02T16:03:15+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-10-08T16:02:20+00:00"
   },
@@ -80612,10 +80674,10 @@
    "bulk_mod": false,
    "pub": "2023-07-03T09:06:25+00:00",
    "mod": "2026-10-09T15:23:21+00:00",
-   "fp": "7739b6ac0c229230",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "fp": "d7c679c953b3b240",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-12T02:30:24+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "fp_verified": true
   },
   "phorest.com/us/blog/7-things-you-may-not-know-you-can-do-with-your-phorest-salon-system": {
@@ -81033,7 +81095,7 @@
    "pub": "2026-10-13T10:55:12+00:00",
    "mod": "2026-10-13T11:20:38+00:00",
    "fp": "4b39751a5c306e5d",
-   "dates_checked": "2026-10-19T03:02:34+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-13T10:55:12+00:00",
    "bulk_pub": false,
@@ -81111,7 +81173,7 @@
    "pub": "2026-10-13T11:48:37+00:00",
    "mod": "2026-10-13T11:55:36+00:00",
    "fp": "dc9c476fe6ce400e",
-   "dates_checked": "2026-11-02T16:03:15+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-13T11:48:37+00:00",
    "bulk_pub": false,
@@ -81475,7 +81537,7 @@
    "pub": "2026-10-16T08:29:34+00:00",
    "mod": "2026-10-16T08:29:45+00:00",
    "fp": "674cbcd3cf32ee3c",
-   "dates_checked": "2026-11-16T15:53:34+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-16T08:29:34+00:00",
    "bulk_pub": false,
@@ -82784,7 +82846,7 @@
   "phorest.com/downloads": {
    "site": "Phorest",
    "url": "https://www.phorest.com/downloads/",
-   "title": "Downloads",
+   "title": "Downloads | Phorest",
    "date": "2026-11-30T11:59:01+00:00",
    "lastmod": "2026-11-30T11:59:01+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -82796,7 +82858,7 @@
    "pub": "2019-07-23T15:52:29+00:00",
    "mod": "2026-11-30T11:59:01+00:00",
    "fp": "2473f97602c7028f",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "bulk",
    "event": "2026-11-30T11:59:01+00:00",
    "bulk_type": "edit"
@@ -86715,11 +86777,12 @@
    "bulk_mod": true,
    "pub": "2021-03-31T13:59:39+00:00",
    "mod": "2026-10-28T15:25:36+00:00",
-   "fp": "6ae82a656dcda560",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
-   "kind": "bulk",
-   "event": "2026-10-28T15:25:36+00:00",
-   "bulk_type": "edit"
+   "fp": "b4375313c64c0b17",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "bulk_type": "edit",
+   "fp_verified": true
   },
   "phorest.com/features/salon-rostering-software": {
    "site": "Phorest",
@@ -89891,7 +89954,7 @@
    "pub": "2019-04-15T13:10:52+00:00",
    "mod": "2026-10-28T12:16:02+00:00",
    "fp": "6a8f446be6be08ef",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "bulk",
    "event": "2019-04-15T13:10:52+00:00",
    "bulk_type": "launch"
@@ -90758,7 +90821,7 @@
    "pub": "2019-04-15T13:10:25+00:00",
    "mod": "2026-10-28T11:34:38+00:00",
    "fp": "0abdc8f5a9049dce",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "bulk",
    "event": "2019-04-15T13:10:25+00:00",
    "bulk_type": "launch"
@@ -91213,11 +91276,12 @@
    "bulk_mod": true,
    "pub": "2020-02-24T16:55:12+00:00",
    "mod": "2026-10-29T16:26:09+00:00",
-   "fp": "ec24e8f29d992a50",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T16:26:09+00:00",
-   "bulk_type": "edit"
+   "fp": "d4529a66bdf99619",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "bulk_type": "edit",
+   "fp_verified": true
   },
   "phorest.com/compare/phorest-vs-salon-control-software": {
    "site": "Phorest",
@@ -91321,11 +91385,12 @@
    "bulk_mod": true,
    "pub": "2020-02-20T14:32:51+00:00",
    "mod": "2026-10-28T17:03:40+00:00",
-   "fp": "0ff203525f03c83b",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
-   "kind": "bulk",
-   "event": "2026-10-28T17:03:40+00:00",
-   "bulk_type": "edit"
+   "fp": "8dee241c0f569dba",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "bulk_type": "edit",
+   "fp_verified": true
   },
   "phorest.com/compare/phorest-vs-salon-iris": {
    "site": "Phorest",
@@ -91402,11 +91467,12 @@
    "bulk_mod": true,
    "pub": "2021-05-18T14:02:52+00:00",
    "mod": "2026-10-28T17:07:31+00:00",
-   "fp": "ef1d396d472dc570",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
-   "kind": "bulk",
-   "event": "2026-10-28T17:07:31+00:00",
-   "bulk_type": "edit"
+   "fp": "2b4d17b1461383b2",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "bulk_type": "edit",
+   "fp_verified": true
   },
   "phorest.com/gb/compare/phorest-vs-salon-control-software": {
    "site": "Phorest",
@@ -91883,7 +91949,7 @@
   "phorest.com/us/compare/phorest-vs-aesthetic-record": {
    "site": "Phorest",
    "url": "https://www.phorest.com/us/compare/phorest-vs-aesthetic-record/",
-   "title": "Phorest vs aesthetic record",
+   "title": "Phorest vs Aesthetic Record | Phorest",
    "date": "2026-11-27T16:32:15+00:00",
    "lastmod": "2026-11-27T16:32:15+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -91895,14 +91961,14 @@
    "pub": "2026-08-28T08:25:39+00:00",
    "mod": "2026-11-27T16:32:15+00:00",
    "fp": "8e1c6d2e614954e5",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-27T16:32:15+00:00"
   },
   "phorest.com/ca/compare/phorest-vs-aesthetic-record": {
    "site": "Phorest",
    "url": "https://www.phorest.com/ca/compare/phorest-vs-aesthetic-record/",
-   "title": "Phorest vs aesthetic record",
+   "title": "Phorest vs Aesthetic Record | Phorest",
    "date": "2026-11-27T16:32:23+00:00",
    "lastmod": "2026-11-27T16:32:23+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -91914,14 +91980,14 @@
    "pub": "2026-08-28T08:25:39+00:00",
    "mod": "2026-11-27T16:32:23+00:00",
    "fp": "8e1c6d2e614954e5",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-27T16:32:23+00:00"
   },
   "phorest.com/us/compare/phorest-vs-aestheticspro": {
    "site": "Phorest",
    "url": "https://www.phorest.com/us/compare/phorest-vs-aestheticspro/",
-   "title": "Phorest vs aestheticspro",
+   "title": "Phorest vs AestheticsPro | Phorest",
    "date": "2026-11-27T16:34:58+00:00",
    "lastmod": "2026-11-27T16:34:58+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -91933,14 +91999,14 @@
    "pub": "2026-08-28T08:55:43+00:00",
    "mod": "2026-11-27T16:34:58+00:00",
    "fp": "78192d0428414769",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-27T16:34:58+00:00"
   },
   "phorest.com/ca/compare/phorest-vs-aestheticspro": {
    "site": "Phorest",
    "url": "https://www.phorest.com/ca/compare/phorest-vs-aestheticspro/",
-   "title": "Phorest vs aestheticspro",
+   "title": "Phorest vs AestheticsPro | Phorest",
    "date": "2026-11-27T16:35:07+00:00",
    "lastmod": "2026-11-27T16:35:07+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -91952,14 +92018,14 @@
    "pub": "2026-08-28T08:55:43+00:00",
    "mod": "2026-11-27T16:35:07+00:00",
    "fp": "78192d0428414769",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-27T16:35:07+00:00"
   },
   "phorest.com/us/compare/phorest-vs-jane-app": {
    "site": "Phorest",
    "url": "https://www.phorest.com/us/compare/phorest-vs-jane-app/",
-   "title": "Phorest vs jane app",
+   "title": "Phorest vs Jane App | Phorest",
    "date": "2026-11-27T16:34:46+00:00",
    "lastmod": "2026-11-27T16:34:46+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -91971,14 +92037,14 @@
    "pub": "2026-08-28T09:09:24+00:00",
    "mod": "2026-11-27T16:34:46+00:00",
    "fp": "1c37291cf0dd9655",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-27T16:34:46+00:00"
   },
   "phorest.com/ca/compare/phorest-vs-jane-app": {
    "site": "Phorest",
    "url": "https://www.phorest.com/ca/compare/phorest-vs-jane-app/",
-   "title": "Phorest vs jane app",
+   "title": "Phorest vs Jane App | Phorest",
    "date": "2026-11-27T16:34:55+00:00",
    "lastmod": "2026-11-27T16:34:55+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
@@ -91990,7 +92056,7 @@
    "pub": "2026-08-28T09:09:24+00:00",
    "mod": "2026-11-27T16:34:55+00:00",
    "fp": "1c37291cf0dd9655",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-27T16:34:55+00:00"
   },
@@ -92200,7 +92266,7 @@
    "url": "https://www.phorest.com/ca/pricing/",
    "title": "How Much Does Phorest Software Cost? Plans, Pricing & Quote",
    "date": "2026-09-15T13:42:33+00:00",
-   "lastmod": "2026-09-15T13:42:33+00:00",
+   "lastmod": "2026-12-01T20:57:52+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -92217,7 +92283,7 @@
    "pub": "2019-04-15T11:13:26+00:00",
    "mod": "2026-09-15T13:42:33+00:00",
    "fp": "c5bff13186634156",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "bulk",
    "event": "2019-04-15T11:13:26+00:00",
    "bulk_type": "launch"
@@ -92511,7 +92577,7 @@
    "pub": "2022-08-23T14:57:12+00:00",
    "mod": "2026-09-17T10:43:48+00:00",
    "fp": "8733e0b689008490",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-09-17T10:43:48+00:00"
   },
@@ -92572,7 +92638,7 @@
    "url": "https://www.phorest.com/us/compare/phorest-vs-mangomint/",
    "title": "Compare Salon & Med Spa Software | Phorest vs Mangomint",
    "date": "2026-09-17T16:08:13+00:00",
-   "lastmod": "2026-09-17T16:08:13+00:00",
+   "lastmod": "2026-12-02T10:49:31+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -92588,10 +92654,11 @@
    "bulk_mod": false,
    "pub": "2022-08-05T11:10:54+00:00",
    "mod": "2026-09-17T16:08:13+00:00",
-   "fp": "664b70a5bef2a8a1",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "fp": "4f48179072d9c0fd",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-09-17T16:08:13+00:00"
+   "event": "2026-12-07T19:44:29+00:00",
+   "fp_verified": true
   },
   "phorest.com/us/case-study/gold-society-case-study-marketing-suite": {
    "site": "Phorest",
@@ -92897,7 +92964,7 @@
    "url": "https://www.phorest.com/us/pricing/",
    "title": "How Much Does Phorest Cost? | Plans, Pricing & Quote",
    "date": "2026-10-28T10:38:34+00:00",
-   "lastmod": "2026-10-28T10:38:34+00:00",
+   "lastmod": "2026-12-01T20:56:07+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -92913,11 +92980,12 @@
    "bulk_mod": true,
    "pub": "2019-04-15T11:13:26+00:00",
    "mod": "2026-10-28T10:38:34+00:00",
-   "fp": "eae4f92f1b9ca687",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
-   "kind": "bulk",
-   "event": "2019-04-15T11:13:26+00:00",
-   "bulk_type": "launch"
+   "fp": "cb9d74e2f72a2be7",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "phorest.com/us/compare/phorest-vs-pabau": {
    "site": "Phorest",
@@ -93045,7 +93113,7 @@
    "pub": "2026-09-29T08:42:00+00:00",
    "mod": "2026-10-30T07:40:47+00:00",
    "fp": "1b20f40e9af313c1",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-10-30T07:40:47+00:00"
   },
@@ -94007,7 +94075,7 @@
    "url": "https://www.phorest.com/au/grow/",
    "title": "Grow With Phorest 2026 - Parent | Phorest",
    "date": "2026-10-15T16:32:24+00:00",
-   "lastmod": "2026-11-24T02:20:23+00:00",
+   "lastmod": "2026-12-01T05:38:52+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -94021,10 +94089,10 @@
    "prog": null,
    "pub": "2026-01-08T15:52:05+00:00",
    "mod": "2026-10-15T16:32:24+00:00",
-   "fp": "c7dd897e88341274",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "1092cc99c9216558",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -96424,7 +96492,7 @@
    "pub": "2026-08-17T06:46:33+00:00",
    "mod": "2026-09-25T09:50:12+00:00",
    "fp": "b3d839dda7c14672",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-09-25T09:50:12+00:00"
   },
@@ -96815,7 +96883,7 @@
    "pub": "2026-03-05T16:57:42+00:00",
    "mod": "2026-09-29T10:23:18+00:00",
    "fp": "31ed57085c465553",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-09-29T10:23:18+00:00"
   },
@@ -106779,7 +106847,7 @@
    "pub": "2025-03-17T12:26:00+00:00",
    "mod": "2026-11-04T21:58:52+00:00",
    "fp": "4e80d9b0da5c3528",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "bulk",
    "event": "2026-11-04T21:58:52+00:00",
    "bulk_type": "edit"
@@ -107728,7 +107796,7 @@
    "pub": "2026-09-24T14:33:01+00:00",
    "mod": "2026-10-05T12:51:13+00:00",
    "fp": "fedf93e9ff9d1de7",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-09T16:28:45+00:00",
    "bulk_type": "launch",
@@ -107756,7 +107824,7 @@
    "pub": "2026-09-24T14:33:01+00:00",
    "mod": "2026-10-05T12:51:14+00:00",
    "fp": "fedf93e9ff9d1de7",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "updated",
    "event": "2026-11-09T16:28:45+00:00",
    "bulk_type": "launch",
@@ -111276,7 +111344,7 @@
    "url": "https://www.fresha.com/download-app",
    "title": "Fresha mobile and tablet APP downloads for iOS and Android",
    "date": "2026-10-19T02:12:49+00:00",
-   "lastmod": "2026-11-30T18:56:25+00:00",
+   "lastmod": "2026-12-07T19:01:51+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -111291,7 +111359,7 @@
    "pub": null,
    "mod": null,
    "fp": "1162c1d5dfa2ae03",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-19T02:12:49+00:00",
    "bulk_pub": false,
@@ -111302,7 +111370,7 @@
    "url": "https://www.fresha.com/buy-fresha-gift-card",
    "title": "Gift cards on Fresha",
    "date": "2026-10-19T02:12:49+00:00",
-   "lastmod": "2026-11-30T18:56:25+00:00",
+   "lastmod": "2026-12-07T19:01:51+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": false,
@@ -111317,7 +111385,7 @@
    "pub": null,
    "mod": null,
    "fp": "2dc00fd7caf09369",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-19T02:12:49+00:00",
    "bulk_pub": false,
@@ -111328,7 +111396,7 @@
    "url": "https://www.fresha.com/calculator/makeup-hygiene-calculator",
    "title": "Makeup Hygiene Calculator | Fresha",
    "date": "2026-10-19T02:12:49+00:00",
-   "lastmod": "2026-11-30T18:56:25+00:00",
+   "lastmod": "2026-12-07T19:01:51+00:00",
    "first_seen": "2026-10-19T03:02:34+00:00",
    "cls": {
     "is_content": true,
@@ -111343,7 +111411,7 @@
    "pub": null,
    "mod": null,
    "fp": "f38723baacd62599",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "kind": "unknown",
    "event": "2026-10-19T02:12:49+00:00",
    "bulk_pub": false,
@@ -111423,7 +111491,7 @@
    "pub": null,
    "mod": null,
    "fp": "402d17f902149d39",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -112195,7 +112263,7 @@
    "url": "https://www.mindbodyonline.com/business/compare/mindbody-vs-momence",
    "title": "Mindbody vs momence",
    "date": "2026-10-23T00:41:46+00:00",
-   "lastmod": "2026-10-23T00:41:46+00:00",
+   "lastmod": "2026-12-02T18:49:02+00:00",
    "first_seen": "2026-10-26T13:10:07+00:00",
    "cls": null,
    "baseline": false,
@@ -112247,7 +112315,7 @@
    "url": "https://www.mindbodyonline.com/business/compare/mindbody-vs-arketa",
    "title": "Mindbody vs arketa",
    "date": "2026-10-25T02:20:59+00:00",
-   "lastmod": "2026-10-25T02:20:59+00:00",
+   "lastmod": "2026-12-07T18:58:49+00:00",
    "first_seen": "2026-10-26T13:10:07+00:00",
    "cls": null,
    "baseline": false,
@@ -112260,7 +112328,7 @@
    "url": "https://www.mindbodyonline.com/business/compare/mindbody-vs-mariana-tek",
    "title": "Mindbody vs mariana tek",
    "date": "2026-10-21T16:22:48+00:00",
-   "lastmod": "2026-10-21T16:22:48+00:00",
+   "lastmod": "2026-12-07T18:08:39+00:00",
    "first_seen": "2026-10-26T13:10:07+00:00",
    "cls": null,
    "baseline": false,
@@ -112299,7 +112367,7 @@
    "url": "https://www.mindbodyonline.com/business/compare/mindbody-vs-wellnessliving",
    "title": "Mindbody vs wellnessliving",
    "date": "2026-10-23T00:45:15+00:00",
-   "lastmod": "2026-11-23T14:58:35+00:00",
+   "lastmod": "2026-12-01T15:44:53+00:00",
    "first_seen": "2026-10-26T13:10:07+00:00",
    "cls": null,
    "baseline": false,
@@ -112460,7 +112528,7 @@
    "pub": null,
    "mod": null,
    "fp": "c353e0d405645840",
-   "dates_checked": "2026-11-12T02:30:24+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -112495,7 +112563,7 @@
    "url": "https://www.mangomint.com/learn/mira-support/",
    "title": "Mira Support | Mangomint Salon and Spa Software",
    "date": "2026-10-21T20:13:56+00:00",
-   "lastmod": "2026-10-21T20:13:56+00:00",
+   "lastmod": "2026-12-04T02:37:57+00:00",
    "first_seen": "2026-10-26T13:10:07+00:00",
    "cls": {
     "is_content": false,
@@ -112506,15 +112574,16 @@
     "why": "Directs existing Mira users to support channels and documentation."
    },
    "baseline": false,
-   "kind": "new",
-   "event": "2026-10-26T13:10:07+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "93692d096cd859d6",
-   "dates_checked": "2026-10-26T13:10:07+00:00",
+   "fp": "8493921c82c50c85",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "mangomint.com/blog/introducing-mira-the-ai-receptionist-for-beauty-and-wellness": {
    "site": "Mangomint",
@@ -112744,14 +112813,15 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-10-23T07:00:00+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-01-15T00:01:00+00:00",
    "mod": "2026-10-23T07:00:00+00:00",
-   "fp": "14fad1efdd8a19ba",
-   "dates_checked": "2026-11-02T16:03:15+00:00",
+   "fp": "20556130707b80c8",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "mindbodyonline.com/business/education/blog/how-open-fitness-studio-step-step-guide": {
    "site": "Mindbody",
@@ -113557,7 +113627,7 @@
    "pub": "2026-10-27T11:11:06+00:00",
    "mod": "2026-10-27T11:11:10+00:00",
    "fp": "e583b0274142beb7",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -113793,7 +113863,7 @@
    "pub": "2024-08-13T00:00:00+00:00",
    "mod": null,
    "fp": "9a8d084b3722b5f6",
-   "dates_checked": "2026-11-23T18:17:44+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -113962,7 +114032,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-mangomint",
    "title": "Zenoti vs Mangomint (2026): Locations, Medspa and Loyalty Compared",
    "date": "2026-11-06T07:53:17+00:00",
-   "lastmod": "2026-11-25T06:23:19+00:00",
+   "lastmod": "2026-12-01T15:19:06+00:00",
    "first_seen": "2026-11-09T16:28:45+00:00",
    "cls": {
     "is_content": true,
@@ -113974,12 +114044,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-05T00:00:00+00:00",
    "mod": "2026-11-05T00:00:00+00:00",
-   "fp": "ff9ea960e1f067f8",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "72a2124ed70bd870",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -113989,7 +114059,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-pabau",
    "title": "Zenoti vs Pabau (2026): Patient Scheduling, Clinic Management and Payroll Compared",
    "date": "2026-11-06T07:52:48+00:00",
-   "lastmod": "2026-11-25T06:28:08+00:00",
+   "lastmod": "2026-12-01T15:19:11+00:00",
    "first_seen": "2026-11-09T16:28:45+00:00",
    "cls": {
     "is_content": true,
@@ -114001,12 +114071,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-03T00:00:00+00:00",
    "mod": "2026-11-03T00:00:00+00:00",
-   "fp": "ae0638ee11c33005",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "559910bbafcc0d66",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -114016,7 +114086,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-phorest-uk",
    "title": "Zenoti vs Phorest (2026): AI Phone Answering, Features and Switching",
    "date": "2026-11-06T07:52:38+00:00",
-   "lastmod": "2026-11-25T06:22:14+00:00",
+   "lastmod": "2026-12-01T15:19:13+00:00",
    "first_seen": "2026-11-09T16:28:45+00:00",
    "cls": {
     "is_content": true,
@@ -114028,12 +114098,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-02T00:00:00+00:00",
    "mod": "2026-11-02T00:00:00+00:00",
-   "fp": "1c23bae375b8c75e",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "229022a365d9f33c",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -114622,7 +114692,7 @@
    "pub": "2026-07-06T16:05:00+00:00",
    "mod": "2026-11-04T21:49:42+00:00",
    "fp": "d589abfc46a93253",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -114934,7 +115004,7 @@
    "pub": "2026-10-05T22:08:37+00:00",
    "mod": "2026-11-04T21:53:50+00:00",
    "fp": "63f219931794fb3c",
-   "dates_checked": "2026-11-09T16:28:45+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -115335,7 +115405,7 @@
    "url": "https://www.zenoti.com/compare/booksy-vs-glossgenius",
    "title": "Booksy vs GlossGenius (2026): Booking, Memberships and AI Compared",
    "date": "2026-11-10T12:56:18+00:00",
-   "lastmod": "2026-11-25T06:26:15+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-12T02:30:24+00:00",
    "cls": {
     "is_content": true,
@@ -115347,12 +115417,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-10T00:00:00+00:00",
    "mod": "2026-11-10T00:00:00+00:00",
-   "fp": "6d0c9dd74f6b71fd",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "9a7bd035b9e44a90",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -115362,7 +115432,7 @@
    "url": "https://www.zenoti.com/compare/aestheticspro-vs-aesthetic-record",
    "title": "AestheticsPro vs Aesthetic Record (2026): Charting, AI and Payroll Compared",
    "date": "2026-11-10T12:56:18+00:00",
-   "lastmod": "2026-11-25T06:31:06+00:00",
+   "lastmod": "2026-12-04T04:19:51+00:00",
    "first_seen": "2026-11-12T02:30:24+00:00",
    "cls": {
     "is_content": true,
@@ -115374,12 +115444,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-10T00:00:00+00:00",
    "mod": "2026-11-10T00:00:00+00:00",
-   "fp": "c25326bd54160ee7",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "3fa9dbb4704e6df0",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -115389,7 +115459,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-fresha-uk",
    "title": "Zenoti vs Fresha (2026): Memberships, Spa Days and Multi-Site Growth Compared",
    "date": "2026-11-09T11:52:03+00:00",
-   "lastmod": "2026-11-25T06:27:56+00:00",
+   "lastmod": "2026-12-01T15:19:00+00:00",
    "first_seen": "2026-11-12T02:30:24+00:00",
    "cls": {
     "is_content": true,
@@ -115401,12 +115471,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-06T00:00:00+00:00",
    "mod": "2026-11-06T00:00:00+00:00",
-   "fp": "ba132d683f7c1bb8",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "7ff9c406cdc39db6",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -115416,7 +115486,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-patientnow",
    "title": "Zenoti vs PatientNow (2026): Charting, Payroll and Multi-Location Compared",
    "date": "2026-11-10T04:44:31+00:00",
-   "lastmod": "2026-11-25T06:22:40+00:00",
+   "lastmod": "2026-12-01T15:19:12+00:00",
    "first_seen": "2026-11-12T02:30:24+00:00",
    "cls": {
     "is_content": true,
@@ -115428,12 +115498,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-06T00:00:00+00:00",
    "mod": "2026-11-06T00:00:00+00:00",
-   "fp": "eeb0ebfc63fb759f",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "0a3d482b891b9346",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -115508,7 +115578,7 @@
    "url": "https://www.zenoti.com/compare/aestheticspro-vs-patientnow",
    "title": "AestheticsPro vs PatientNow (2026): Charting, AI, Pricing",
    "date": "2026-11-11T11:00:19+00:00",
-   "lastmod": "2026-11-25T11:20:20+00:00",
+   "lastmod": "2026-12-02T05:03:44+00:00",
    "first_seen": "2026-11-16T15:53:34+00:00",
    "cls": {
     "is_content": true,
@@ -115520,12 +115590,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-11T00:00:00+00:00",
    "mod": "2026-11-11T00:00:00+00:00",
-   "fp": "198cd0c7613d1036",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "b0f8cb0623b2f852",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -115535,7 +115605,7 @@
    "url": "https://www.zenoti.com/compare/fresha-vs-booksy",
    "title": "Fresha vs Booksy (2026): Fees, Booking and Growth Compared",
    "date": "2026-11-11T08:53:44+00:00",
-   "lastmod": "2026-11-25T06:26:01+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-16T15:53:34+00:00",
    "cls": {
     "is_content": true,
@@ -115547,12 +115617,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-11T00:00:00+00:00",
    "mod": "2026-11-11T00:00:00+00:00",
-   "fp": "6ece7b2daeb443fa",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "02b1742a5b956d1f",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -115562,7 +115632,7 @@
    "url": "https://www.zenoti.com/compare/fresha-vs-square",
    "title": "Fresha vs Square (2026): Pricing, Fees, AI and Payroll",
    "date": "2026-11-12T04:07:08+00:00",
-   "lastmod": "2026-11-25T10:59:39+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-16T15:53:34+00:00",
    "cls": {
     "is_content": true,
@@ -115574,12 +115644,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-11T00:00:00+00:00",
    "mod": "2026-11-11T00:00:00+00:00",
-   "fp": "8f14e1b544d150ab",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "23512c79084490e8",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -115589,7 +115659,7 @@
    "url": "https://www.zenoti.com/compare/glossgenius-vs-square",
    "title": "GlossGenius vs Square (2026): Pricing, AI and Medspa Tools",
    "date": "2026-11-12T04:06:50+00:00",
-   "lastmod": "2026-11-25T07:43:44+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-16T15:53:34+00:00",
    "cls": {
     "is_content": true,
@@ -115601,12 +115671,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-11T00:00:00+00:00",
    "mod": "2026-11-11T00:00:00+00:00",
-   "fp": "14f05a759e738f32",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "65882830ec158bff",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -115616,7 +115686,7 @@
    "url": "https://www.zenoti.com/compare/squire-vs-booksy",
    "title": "Squire vs Booksy (2026): Pricing, Walk-ins and AI Compared",
    "date": "2026-11-11T11:00:01+00:00",
-   "lastmod": "2026-11-25T06:24:39+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-16T15:53:34+00:00",
    "cls": {
     "is_content": true,
@@ -115628,12 +115698,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-11T00:00:00+00:00",
    "mod": "2026-11-11T00:00:00+00:00",
-   "fp": "4e8d74e5fdcffd99",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "e486b8f783b592be",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -115669,7 +115739,7 @@
    "url": "https://www.mindbodyonline.com/business/education/blog/2026-studio-software-comparison-mindbody-vs-glofox",
    "title": "2026 studio software comparison mindbody vs glofox",
    "date": "2026-11-14T00:17:13+00:00",
-   "lastmod": "2026-11-14T00:17:13+00:00",
+   "lastmod": "2026-12-04T22:08:02+00:00",
    "first_seen": "2026-11-16T15:53:34+00:00",
    "cls": null,
    "baseline": false,
@@ -115877,7 +115947,7 @@
    "url": "https://www.vagaro.com/pro",
    "title": "Pro",
    "date": "2026-11-12T23:04:58+00:00",
-   "lastmod": "2026-11-24T17:32:59+00:00",
+   "lastmod": "2026-12-04T21:41:14+00:00",
    "first_seen": "2026-11-16T15:53:34+00:00",
    "cls": null,
    "baseline": false,
@@ -115916,7 +115986,7 @@
    "url": "https://www.vagaro.com/pro/templates",
    "title": "Templates",
    "date": "2026-06-10T20:16:38+00:00",
-   "lastmod": "2026-11-25T22:25:50+00:00",
+   "lastmod": "2026-12-02T00:47:17+00:00",
    "first_seen": "2026-11-16T15:53:34+00:00",
    "cls": null,
    "baseline": false,
@@ -115929,7 +115999,7 @@
    "url": "https://www.vagaro.com/pro/updates",
    "title": "Updates",
    "date": "2026-10-28T23:53:54+00:00",
-   "lastmod": "2026-10-28T23:53:54+00:00",
+   "lastmod": "2026-12-04T20:44:26+00:00",
    "first_seen": "2026-11-16T15:53:34+00:00",
    "cls": null,
    "baseline": false,
@@ -117983,7 +118053,7 @@
    "url": "https://www.mangomint.com/security/",
    "title": "Security Report Policy | Mangomint Salon and Spa Software",
    "date": "2026-11-13T21:03:20+00:00",
-   "lastmod": "2026-11-28T03:57:36+00:00",
+   "lastmod": "2026-12-04T19:03:08+00:00",
    "first_seen": "2026-11-16T15:53:34+00:00",
    "cls": {
     "is_content": false,
@@ -117995,12 +118065,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:21:35+00:00",
+   "event": "2026-12-07T19:44:29+00:00",
    "prog": null,
    "pub": "2026-11-12T00:00:00+00:00",
    "mod": null,
-   "fp": "370004ece4d6fa12",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "b74ea59c67d32193",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -118202,7 +118272,7 @@
    "pub": null,
    "mod": null,
    "fp": "db9c67c817eb9944",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118220,8 +118290,8 @@
    "prog": null,
    "pub": "2026-11-17T06:00:00+00:00",
    "mod": "2026-11-17T06:00:00+00:00",
-   "fp": "514668e7733f70ca",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "731e09a87321d6bf",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118239,8 +118309,8 @@
    "prog": null,
    "pub": "2026-11-17T06:00:00+00:00",
    "mod": "2026-11-17T06:00:00+00:00",
-   "fp": "6440a41402aafe4c",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "b851c098285ddfcd",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118258,8 +118328,8 @@
    "prog": null,
    "pub": "2026-11-19T06:00:00+00:00",
    "mod": "2026-11-19T06:00:00+00:00",
-   "fp": "9be94816d04615d1",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "b7f41f080c384c49",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118277,8 +118347,8 @@
    "prog": null,
    "pub": "2026-11-17T06:00:00+00:00",
    "mod": "2026-11-17T06:00:00+00:00",
-   "fp": "b22d74cf3a58a479",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "e22e2b76eb50bd82",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118296,8 +118366,8 @@
    "prog": null,
    "pub": "2026-11-19T06:00:00+00:00",
    "mod": "2026-11-19T06:00:00+00:00",
-   "fp": "dd50165a0b1aea9e",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "e3038676b1a45f3d",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118315,8 +118385,8 @@
    "prog": null,
    "pub": "2026-11-17T06:00:00+00:00",
    "mod": "2026-11-17T06:00:00+00:00",
-   "fp": "fc049cc41c57d95f",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "a45499b0b47ea2be",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118335,7 +118405,7 @@
    "pub": null,
    "mod": null,
    "fp": "648fc8544f9689ae",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118344,7 +118414,7 @@
    "url": "https://www.zenoti.com/compare/booker-vs-zenoti-vs-vagaro",
    "title": "Booker vs Zenoti vs Vagaro (2026): AI, Spa Booking and Payroll Compared",
    "date": "2026-11-23T10:12:44+00:00",
-   "lastmod": "2026-11-25T07:30:05+00:00",
+   "lastmod": "2026-12-01T15:18:31+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118353,8 +118423,8 @@
    "prog": null,
    "pub": "2026-10-07T00:00:00+00:00",
    "mod": "2026-10-07T00:00:00+00:00",
-   "fp": "e3a377e80080ceaf",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "ec42245048bdc55b",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118363,7 +118433,7 @@
    "url": "https://www.zenoti.com/compare/booksy-vs-vagaro",
    "title": "Booksy vs Vagaro (2026): Booking, AI and Payroll Compared",
    "date": "2026-11-23T10:07:32+00:00",
-   "lastmod": "2026-11-25T06:30:40+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118372,8 +118442,8 @@
    "prog": null,
    "pub": "2026-11-11T00:00:00+00:00",
    "mod": "2026-11-11T00:00:00+00:00",
-   "fp": "15c832aadaa2aeb6",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "8ef32e3a2f172298",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118382,7 +118452,7 @@
    "url": "https://www.zenoti.com/compare/glossgenius-vs-vagaro",
    "title": "GlossGenius vs Vagaro (2026): Booking, AI and Payroll",
    "date": "2026-11-23T10:06:24+00:00",
-   "lastmod": "2026-11-25T06:30:14+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118391,8 +118461,8 @@
    "prog": null,
    "pub": "2026-10-08T00:00:00+00:00",
    "mod": "2026-11-11T00:00:00+00:00",
-   "fp": "239577c55ec731f9",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "d1782b93d2ba31e2",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118401,7 +118471,7 @@
    "url": "https://www.zenoti.com/compare/mangomint-vs-boulevard",
    "title": "Mangomint vs Boulevard (2026): AI Receptionist, Pricing",
    "date": "2026-11-23T09:27:26+00:00",
-   "lastmod": "2026-11-25T06:28:56+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118410,8 +118480,8 @@
    "prog": null,
    "pub": "2026-11-12T00:00:00+00:00",
    "mod": "2026-11-12T00:00:00+00:00",
-   "fp": "04738eafb60bb97f",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "5011667de89b9d34",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118420,7 +118490,7 @@
    "url": "https://www.zenoti.com/compare/meevo-vs-vagaro",
    "title": "Meevo vs Vagaro (2026): Booking, Memberships and Payroll Compared",
    "date": "2026-11-23T10:08:00+00:00",
-   "lastmod": "2026-11-25T06:30:53+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118429,8 +118499,8 @@
    "prog": null,
    "pub": "2026-11-13T00:00:00+00:00",
    "mod": "2026-11-13T00:00:00+00:00",
-   "fp": "90ac0e55411a4d03",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "7f2b487ffded1243",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -118440,7 +118510,7 @@
    "url": "https://www.zenoti.com/compare/mindbody-vs-fresha",
    "title": "Mindbody vs Fresha (2026): AI Concierge, Pricing, Payroll",
    "date": "2026-11-23T10:05:56+00:00",
-   "lastmod": "2026-11-25T06:30:01+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118449,8 +118519,8 @@
    "prog": null,
    "pub": "2026-11-12T00:00:00+00:00",
    "mod": "2026-11-12T00:00:00+00:00",
-   "fp": "b0f83555805c38e4",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "1d8f165420d93d2c",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118459,7 +118529,7 @@
    "url": "https://www.zenoti.com/compare/mindbody-vs-gymdesk",
    "title": "Mindbody vs Gymdesk (2026): Pricing, AI and Growth Compared, with Zenoti",
    "date": "2026-11-23T09:29:23+00:00",
-   "lastmod": "2026-11-25T06:25:10+00:00",
+   "lastmod": "2026-12-01T15:18:43+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118468,8 +118538,8 @@
    "prog": null,
    "pub": "2026-11-20T00:00:00+00:00",
    "mod": "2026-11-20T00:00:00+00:00",
-   "fp": "3d68503e3c46eca3",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "44fa7b856b5c8411",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118478,7 +118548,7 @@
    "url": "https://www.zenoti.com/compare/mindbody-vs-vagaro",
    "title": "Mindbody vs Vagaro (2026): Booking, AI and Payroll Compared",
    "date": "2026-11-23T09:26:48+00:00",
-   "lastmod": "2026-11-25T06:29:49+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118487,8 +118557,8 @@
    "prog": null,
    "pub": "2026-11-12T00:00:00+00:00",
    "mod": "2026-11-12T00:00:00+00:00",
-   "fp": "f656092f6f1d1500",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "a68e9cb1f8ec4801",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118497,7 +118567,7 @@
    "url": "https://www.zenoti.com/compare/vagaro-vs-boulevard",
    "title": "Vagaro vs Boulevard (2026): AI, Charting and Payroll",
    "date": "2026-11-23T09:28:16+00:00",
-   "lastmod": "2026-11-25T06:32:26+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118506,8 +118576,8 @@
    "prog": null,
    "pub": "2026-11-12T00:00:00+00:00",
    "mod": "2026-11-12T00:00:00+00:00",
-   "fp": "f7ced75bfd793044",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "a4ccfd1abe2ae549",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -118517,7 +118587,7 @@
    "url": "https://www.zenoti.com/compare/vagaro-vs-square",
    "title": "Vagaro vs Square (2026): AI, Memberships, Charting, Payroll",
    "date": "2026-11-23T10:07:01+00:00",
-   "lastmod": "2026-11-25T06:30:28+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118526,8 +118596,8 @@
    "prog": null,
    "pub": "2026-10-09T00:00:00+00:00",
    "mod": "2026-11-12T00:00:00+00:00",
-   "fp": "953d24d2f8af5c99",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "61172afddfa54176",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -118537,7 +118607,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-abc-fitness",
    "title": "Zenoti vs ABC Fitness (2026): AI Workforce, Gym, Spa and Payroll Compared",
    "date": "2026-11-23T09:25:31+00:00",
-   "lastmod": "2026-11-25T06:24:23+00:00",
+   "lastmod": "2026-12-01T15:18:51+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118546,8 +118616,8 @@
    "prog": null,
    "pub": "2026-11-19T00:00:00+00:00",
    "mod": "2026-11-19T00:00:00+00:00",
-   "fp": "17d1fff06ce9189a",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "91e6f5f4514e51e7",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118556,7 +118626,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-booker",
    "title": "Zenoti vs Booker (2026): AI Workforce, Growth and Payroll Compared",
    "date": "2026-11-23T09:24:45+00:00",
-   "lastmod": "2026-11-25T06:28:30+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118565,8 +118635,8 @@
    "prog": null,
    "pub": "2026-11-20T00:00:00+00:00",
    "mod": "2026-11-20T00:00:00+00:00",
-   "fp": "478698c3615d8def",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "15e38d5b16ae2d9a",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118575,7 +118645,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-booksy",
    "title": "Zenoti vs Booksy (2026): AI Front Desk, Walk-ins and Payroll Compared",
    "date": "2026-11-23T08:28:08+00:00",
-   "lastmod": "2026-11-25T06:26:27+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118584,8 +118654,8 @@
    "prog": null,
    "pub": "2026-11-13T00:00:00+00:00",
    "mod": "2026-11-13T00:00:00+00:00",
-   "fp": "0265f5bfd65858c4",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "8bb69c198453549d",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118594,7 +118664,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-club-automation",
    "title": "Zenoti vs Club Automation (2026): AI Workforce, Spa, Payroll and Growth Compared",
    "date": "2026-11-20T11:44:44+00:00",
-   "lastmod": "2026-11-25T06:24:05+00:00",
+   "lastmod": "2026-12-01T15:18:58+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118603,8 +118673,8 @@
    "prog": null,
    "pub": "2026-11-19T00:00:00+00:00",
    "mod": "2026-11-20T00:00:00+00:00",
-   "fp": "6cb43c7614b82c1a",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "2bcf77ee4b289126",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118613,7 +118683,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-glossgenius",
    "title": "Zenoti vs GlossGenius (2026): Medspa Charting, E-Prescribing and Memberships Compared",
    "date": "2026-11-23T08:25:42+00:00",
-   "lastmod": "2026-11-25T06:26:41+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118622,8 +118692,8 @@
    "prog": null,
    "pub": "2026-11-13T00:00:00+00:00",
    "mod": "2026-11-13T00:00:00+00:00",
-   "fp": "79e6361c7f20da14",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "e166859bbaecc8af",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118632,7 +118702,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-gymdesk",
    "title": "Zenoti vs Gymdesk (2026): AI Workforce, Payroll and Pricing Compared",
    "date": "2026-11-23T08:28:30+00:00",
-   "lastmod": "2026-11-25T06:23:34+00:00",
+   "lastmod": "2026-12-01T15:19:05+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118641,8 +118711,8 @@
    "prog": null,
    "pub": "2026-11-19T00:00:00+00:00",
    "mod": "2026-11-19T00:00:00+00:00",
-   "fp": "8af9c1117b61c290",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "7d3456e0a743022e",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118651,7 +118721,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-meevo",
    "title": "Zenoti vs Meevo (2026): Payroll Taxes, Phones and Medspa Compared",
    "date": "2026-11-23T08:27:09+00:00",
-   "lastmod": "2026-11-25T06:26:53+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118660,8 +118730,8 @@
    "prog": null,
    "pub": "2026-11-13T00:00:00+00:00",
    "mod": "2026-11-13T00:00:00+00:00",
-   "fp": "86846299559b7dcc",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "e833f31ed2d568fc",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118670,7 +118740,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-podium",
    "title": "Zenoti vs Podium (2026): AI Workforce, Payroll and Switching Compared",
    "date": "2026-11-23T08:26:13+00:00",
-   "lastmod": "2026-11-25T06:21:55+00:00",
+   "lastmod": "2026-12-02T05:02:40+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118679,8 +118749,8 @@
    "prog": null,
    "pub": "2026-11-19T00:00:00+00:00",
    "mod": "2026-11-18T00:00:00+00:00",
-   "fp": "a50a899160c72de8",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "dca81227413c3224",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118689,7 +118759,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-saloniq",
    "title": "Zenoti vs SalonIQ (2026): Franchise Tools, Memberships and AI Calls Compared",
    "date": "2026-11-23T08:23:42+00:00",
-   "lastmod": "2026-11-25T06:27:06+00:00",
+   "lastmod": "2026-12-02T10:28:06+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118698,8 +118768,8 @@
    "prog": null,
    "pub": "2026-11-13T00:00:00+00:00",
    "mod": "2026-11-13T00:00:00+00:00",
-   "fp": "845b4b4db31dfe57",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "bf6900fccff5cc74",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118708,7 +118778,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-shortcuts",
    "title": "Zenoti vs Shortcuts (2026): AI Workforce, Cloud and Payroll Compared",
    "date": "2026-11-23T08:24:49+00:00",
-   "lastmod": "2026-11-25T06:21:11+00:00",
+   "lastmod": "2026-12-02T05:12:52+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118717,8 +118787,8 @@
    "prog": null,
    "pub": "2026-11-19T00:00:00+00:00",
    "mod": "2026-11-19T00:00:00+00:00",
-   "fp": "8cee69ed0bf9f74b",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "b0021b27b8193efe",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118727,7 +118797,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-square-appointments",
    "title": "Zenoti vs Square Appointments (2026): AI Workforce, Memberships and Spa Booking Compared",
    "date": "2026-11-20T11:44:34+00:00",
-   "lastmod": "2026-11-25T06:20:56+00:00",
+   "lastmod": "2026-12-02T05:11:59+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118736,8 +118806,8 @@
    "prog": null,
    "pub": "2026-11-19T00:00:00+00:00",
    "mod": "2026-11-19T00:00:00+00:00",
-   "fp": "bf220f1e03f9d635",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "8aea1c017a7e3644",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118746,7 +118816,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-squire",
    "title": "Zenoti vs Squire (2026): AI, Payroll and Memberships Compared",
    "date": "2026-11-23T09:24:00+00:00",
-   "lastmod": "2026-11-25T06:28:20+00:00",
+   "lastmod": "2026-12-02T05:10:56+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118755,8 +118825,8 @@
    "prog": null,
    "pub": "2026-11-19T00:00:00+00:00",
    "mod": "2026-11-19T00:00:00+00:00",
-   "fp": "b008c9d22d6065e3",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "baa72e2a6b09259f",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118765,7 +118835,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-vagaro-vs-mindbody",
    "title": "Zenoti vs Vagaro vs Mindbody (2026): AI, Charting and Memberships Compared",
    "date": "2026-11-23T09:42:18+00:00",
-   "lastmod": "2026-11-25T06:28:43+00:00",
+   "lastmod": "2026-12-02T05:05:52+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118774,8 +118844,8 @@
    "prog": null,
    "pub": "2026-10-08T00:00:00+00:00",
    "mod": "2026-11-12T00:00:00+00:00",
-   "fp": "bc06ebb8b41f9b54",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "a175192f4aaced7f",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -118810,7 +118880,7 @@
    "url": "https://www.mindbodyonline.com/business/education/blog/2026-studio-software-comparison-mindbody-vs-mariana-tek",
    "title": "2026 studio software comparison mindbody vs mariana tek",
    "date": "2026-11-19T20:06:12+00:00",
-   "lastmod": "2026-11-19T20:06:12+00:00",
+   "lastmod": "2026-12-01T20:30:08+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118836,7 +118906,7 @@
    "url": "https://www.mindbodyonline.com/business/education/blog/booking-business-software-yoga-teachers-pilates-instructors-personal-trainers",
    "title": "Booking business software yoga teachers pilates instructors personal trainers",
    "date": "2026-11-20T14:49:06+00:00",
-   "lastmod": "2026-11-20T14:49:06+00:00",
+   "lastmod": "2026-12-03T21:25:17+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118849,7 +118919,7 @@
    "url": "https://www.vagaro.com/pro/vagaro-vs-backbar-pro",
    "title": "Vagaro vs backbar pro",
    "date": "2026-11-17T22:14:48+00:00",
-   "lastmod": "2026-11-17T22:14:48+00:00",
+   "lastmod": "2026-12-02T23:57:05+00:00",
    "first_seen": "2026-11-23T18:17:44+00:00",
    "cls": null,
    "baseline": false,
@@ -118898,7 +118968,7 @@
    "pub": "2026-12-04T00:00:00+00:00",
    "mod": null,
    "fp": "bb3207156ce41e18",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119415,7 +119485,7 @@
    "pub": "2026-11-20T17:34:23+00:00",
    "mod": "2026-11-20T17:43:45+00:00",
    "fp": "29f39b8e8929fe8e",
-   "dates_checked": "2026-11-30T19:21:35+00:00"
+   "dates_checked": "2026-12-07T19:44:29+00:00"
   },
   "phorest.com/au/blog/what-med-spa-software-should-you-choose": {
    "site": "Phorest",
@@ -119435,7 +119505,7 @@
    "pub": "2026-11-20T17:43:40+00:00",
    "mod": "2026-11-20T17:43:45+00:00",
    "fp": "9404614bcb6b4bcc",
-   "dates_checked": "2026-11-30T19:21:35+00:00"
+   "dates_checked": "2026-12-07T19:44:29+00:00"
   },
   "phorest.com/us/blog/med-spa-features-that-matter-most": {
    "site": "Phorest",
@@ -119455,7 +119525,7 @@
    "pub": "2026-11-20T18:11:46+00:00",
    "mod": "2026-11-20T18:11:52+00:00",
    "fp": "fc36d4358c0d3876",
-   "dates_checked": "2026-11-30T19:21:35+00:00"
+   "dates_checked": "2026-12-07T19:44:29+00:00"
   },
   "phorest.com/au/blog/med-spa-features-that-matter-most": {
    "site": "Phorest",
@@ -119475,7 +119545,7 @@
    "pub": "2026-11-20T18:11:48+00:00",
    "mod": "2026-11-20T18:11:52+00:00",
    "fp": "10dbf77aee51d036",
-   "dates_checked": "2026-11-30T19:21:35+00:00"
+   "dates_checked": "2026-12-07T19:44:29+00:00"
   },
   "phorest.com/blog/med-spa-features-that-matter-most": {
    "site": "Phorest",
@@ -119495,7 +119565,7 @@
    "pub": "2026-11-20T18:11:52+00:00",
    "mod": "2026-11-24T11:42:45+00:00",
    "fp": "e95900d9d5a31962",
-   "dates_checked": "2026-11-30T19:21:35+00:00"
+   "dates_checked": "2026-12-07T19:44:29+00:00"
   },
   "phorest.com/gb/blog/med-spa-features-that-matter-most": {
    "site": "Phorest",
@@ -119515,7 +119585,7 @@
    "pub": "2026-11-20T18:11:53+00:00",
    "mod": "2026-11-20T18:12:01+00:00",
    "fp": "ba0a56f7ff763dc2",
-   "dates_checked": "2026-11-30T19:21:35+00:00"
+   "dates_checked": "2026-12-07T19:44:29+00:00"
   },
   "phorest.com/ca/blog/med-spa-features-that-matter-most": {
    "site": "Phorest",
@@ -119535,7 +119605,7 @@
    "pub": "2026-11-20T18:11:59+00:00",
    "mod": "2026-11-20T18:12:03+00:00",
    "fp": "80bfa8ab93207316",
-   "dates_checked": "2026-11-30T19:21:35+00:00"
+   "dates_checked": "2026-12-07T19:44:29+00:00"
   },
   "phorest.com/ca/blog/from-spa-to-med-spa-how-to-rebrand-the-right-way": {
    "site": "Phorest",
@@ -119552,7 +119622,7 @@
    "pub": "2026-11-20T18:17:05+00:00",
    "mod": "2026-11-20T18:22:00+00:00",
    "fp": "6b92e02c38a9f864",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119571,7 +119641,7 @@
    "pub": "2026-11-20T18:17:05+00:00",
    "mod": "2026-11-20T18:34:25+00:00",
    "fp": "b9233ef3e39ae6ef",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119590,7 +119660,7 @@
    "pub": "2026-11-20T18:17:05+00:00",
    "mod": "2026-11-20T18:34:26+00:00",
    "fp": "cf6039c8b7da09b1",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119609,7 +119679,7 @@
    "pub": "2026-11-20T18:17:05+00:00",
    "mod": "2026-11-20T18:34:51+00:00",
    "fp": "3cf80bb11dd82e9c",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119736,7 +119806,7 @@
    "pub": "2026-11-24T00:00:00+00:00",
    "mod": "2026-11-24T00:00:00+00:00",
    "fp": "943ad34b6061ada4",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119755,7 +119825,7 @@
    "pub": null,
    "mod": null,
    "fp": "147d258bae98c462",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119774,7 +119844,7 @@
    "pub": null,
    "mod": null,
    "fp": "b1143bb7d36eedc0",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119783,7 +119853,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-glofox",
    "title": "Zenoti vs Glofox (2026): AI Workforce, Memberships, Payroll and Growth Compared",
    "date": "2026-11-25T06:23:49+00:00",
-   "lastmod": "2026-11-25T06:23:49+00:00",
+   "lastmod": "2026-12-01T15:19:01+00:00",
    "first_seen": "2026-11-30T19:21:35+00:00",
    "cls": null,
    "baseline": false,
@@ -119792,8 +119862,8 @@
    "prog": null,
    "pub": "2026-11-23T00:00:00+00:00",
    "mod": "2026-11-23T00:00:00+00:00",
-   "fp": "2a4f9df743ed874a",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "9eca1587f9f9a003",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119802,7 +119872,7 @@
    "url": "https://www.zenoti.com/compare/zenoti-vs-pushpress",
    "title": "Zenoti vs PushPress (2026): AI Workforce, Payroll and Multi-Location Compared",
    "date": "2026-11-25T06:21:38+00:00",
-   "lastmod": "2026-11-25T06:21:38+00:00",
+   "lastmod": "2026-12-01T15:19:16+00:00",
    "first_seen": "2026-11-30T19:21:35+00:00",
    "cls": null,
    "baseline": false,
@@ -119811,8 +119881,8 @@
    "prog": null,
    "pub": "2026-11-19T00:00:00+00:00",
    "mod": "2026-11-20T00:00:00+00:00",
-   "fp": "09d59e58d159a287",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "fp": "6543d8edce6ad660",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119821,7 +119891,7 @@
    "url": "https://www.mindbodyonline.com/business/education/blog/2026-studio-software-comparison-mindbody-vs-arketa",
    "title": "2026 studio software comparison mindbody vs arketa",
    "date": "2026-11-23T20:24:50+00:00",
-   "lastmod": "2026-11-23T20:24:50+00:00",
+   "lastmod": "2026-12-04T22:43:11+00:00",
    "first_seen": "2026-11-30T19:21:35+00:00",
    "cls": null,
    "baseline": false,
@@ -119857,7 +119927,7 @@
    "pub": null,
    "mod": null,
    "fp": "146ffab010d80860",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119876,7 +119946,7 @@
    "pub": "2026-11-24T00:00:00+00:00",
    "mod": null,
    "fp": "781ca5ad8f5c6838",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -119895,7 +119965,7 @@
    "pub": "2026-11-30T15:26:55+00:00",
    "mod": "2026-11-30T15:26:59+00:00",
    "fp": "9bede6f2dddd5cbb",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -119915,7 +119985,7 @@
    "pub": "2026-11-30T15:27:11+00:00",
    "mod": "2026-11-30T15:27:15+00:00",
    "fp": "4836120303876fa6",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -119935,7 +120005,7 @@
    "pub": "2026-11-30T15:27:14+00:00",
    "mod": "2026-11-30T15:27:17+00:00",
    "fp": "5f66b1d459b4c83f",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -119955,7 +120025,7 @@
    "pub": "2026-11-30T15:27:17+00:00",
    "mod": "2026-11-30T15:27:21+00:00",
    "fp": "5f66b1d459b4c83f",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -119975,7 +120045,7 @@
    "pub": "2026-11-30T15:27:19+00:00",
    "mod": "2026-11-30T15:27:23+00:00",
    "fp": "46bd042ed4b725df",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -119995,7 +120065,7 @@
    "pub": "2026-11-30T16:22:09+00:00",
    "mod": "2026-11-30T16:22:14+00:00",
    "fp": "c8fee336138bdfa0",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120015,7 +120085,7 @@
    "pub": "2026-11-30T16:22:14+00:00",
    "mod": "2026-11-30T16:22:17+00:00",
    "fp": "fa37e4ee0ed76051",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120035,7 +120105,7 @@
    "pub": "2026-11-30T16:22:17+00:00",
    "mod": "2026-11-30T16:22:20+00:00",
    "fp": "2730c30c7f747f5a",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120055,7 +120125,7 @@
    "pub": "2026-11-30T16:22:19+00:00",
    "mod": "2026-11-30T16:22:23+00:00",
    "fp": "a3a28c2e3684ad3e",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120075,7 +120145,7 @@
    "pub": "2026-11-30T16:22:21+00:00",
    "mod": "2026-11-30T16:22:24+00:00",
    "fp": "1b342cd16ce068fc",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120095,7 +120165,7 @@
    "pub": "2026-11-30T16:45:04+00:00",
    "mod": "2026-11-30T16:45:08+00:00",
    "fp": "aaf38ce0ef80f41c",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120115,7 +120185,7 @@
    "pub": "2026-11-30T16:45:06+00:00",
    "mod": "2026-11-30T16:45:09+00:00",
    "fp": "ca7ea79a08f0b9bb",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120135,7 +120205,7 @@
    "pub": "2026-11-30T16:45:07+00:00",
    "mod": "2026-11-30T16:45:10+00:00",
    "fp": "48eded5a5af9d9be",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120155,7 +120225,7 @@
    "pub": "2026-11-30T16:45:09+00:00",
    "mod": "2026-11-30T16:45:12+00:00",
    "fp": "8231b6b55c79bfe2",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120175,7 +120245,7 @@
    "pub": "2026-11-30T16:45:13+00:00",
    "mod": "2026-11-30T16:45:17+00:00",
    "fp": "e69be1a8a127c8d2",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120195,7 +120265,7 @@
    "pub": "2026-11-30T17:36:27+00:00",
    "mod": "2026-11-30T17:36:32+00:00",
    "fp": "91701cef72af5623",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120215,7 +120285,7 @@
    "pub": "2026-11-30T17:36:30+00:00",
    "mod": "2026-11-30T17:36:35+00:00",
    "fp": "70f83a4865533b45",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120235,7 +120305,7 @@
    "pub": "2026-11-30T17:36:32+00:00",
    "mod": "2026-11-30T17:36:36+00:00",
    "fp": "3d6e88b9e39b2407",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120255,7 +120325,7 @@
    "pub": "2026-11-30T17:36:33+00:00",
    "mod": "2026-11-30T17:36:36+00:00",
    "fp": "760aced0a342168f",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120275,7 +120345,7 @@
    "pub": "2026-11-30T17:36:35+00:00",
    "mod": "2026-11-30T17:36:38+00:00",
    "fp": "6dfc49a46bf10244",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": true,
    "bulk_mod": true,
    "bulk_type": "launch"
@@ -120295,7 +120365,7 @@
    "pub": "2026-11-23T14:19:22+00:00",
    "mod": "2026-11-27T12:01:46+00:00",
    "fp": "95689cb599d55203",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -120314,7 +120384,192 @@
    "pub": "2026-11-23T14:19:22+00:00",
    "mod": "2026-11-27T12:03:51+00:00",
    "fp": "d744759dfed612e7",
-   "dates_checked": "2026-11-30T19:21:35+00:00",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "zenoti.com/enterprise-salon-spa-software": {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/enterprise-salon-spa-software",
+   "title": "Enterprise & Multi-Location Salon & Spa Software | Zenoti",
+   "date": "2026-12-01T04:39:41+00:00",
+   "lastmod": "2026-12-01T04:39:41+00:00",
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "780dffe652d230d8",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "zenoti.com/medical-spa-crm": {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/medical-spa-crm",
+   "title": "Medical spa CRM software | Zenoti",
+   "date": "2026-12-04T04:50:44+00:00",
+   "lastmod": "2026-12-04T04:50:44+00:00",
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": null,
+   "pub": "2026-12-04T00:00:00+00:00",
+   "mod": "2026-12-04T00:00:00+00:00",
+   "fp": "7496c35e48e359bf",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "zenoti.com/compare/zenoti-vs-planity": {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare/zenoti-vs-planity",
+   "title": "Zenoti vs Planity (2026) : IA, e-mailing et multi-établissements comparés",
+   "date": "2026-12-03T04:03:09+00:00",
+   "lastmod": "2026-12-03T04:03:09+00:00",
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": null,
+   "pub": "2026-12-01T00:00:00+00:00",
+   "mod": "2026-12-01T00:00:00+00:00",
+   "fp": "4802d0427f7fe4ef",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "mindbodyonline.com/business/education/blog/how-much-do-mindbody-marketing-tools-cost-in-2026-features-and-plans-explained": {
+   "site": "Mindbody",
+   "url": "https://www.mindbodyonline.com/business/education/blog/how-much-do-mindbody-marketing-tools-cost-in-2026-features-and-plans-explained",
+   "title": "How much do mindbody marketing tools cost in 2026 features and plans explained",
+   "date": "2026-11-30T19:06:30+00:00",
+   "lastmod": "2026-11-30T19:06:30+00:00",
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": "business"
+  },
+  "mindbodyonline.com/business/education/blog/2026-studio-software-comparison-mindbody-vs-momence": {
+   "site": "Mindbody",
+   "url": "https://www.mindbodyonline.com/business/education/blog/2026-studio-software-comparison-mindbody-vs-momence",
+   "title": "2026 studio software comparison mindbody vs momence",
+   "date": "2026-12-03T20:55:10+00:00",
+   "lastmod": "2026-12-03T20:55:10+00:00",
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": "business"
+  },
+  "vagaro.com/pro/glowup-guide-salon": {
+   "site": "Vagaro",
+   "url": "https://www.vagaro.com/pro/glowup-guide-salon",
+   "title": "Glowup guide salon",
+   "date": "2026-12-07T18:37:01+00:00",
+   "lastmod": "2026-12-07T18:37:01+00:00",
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": "pro"
+  },
+  "vagaro.com/pro/updates/platform-fee": {
+   "site": "Vagaro",
+   "url": "https://www.vagaro.com/pro/updates/platform-fee",
+   "title": "Platform fee",
+   "date": "2026-12-04T20:44:26+00:00",
+   "lastmod": "2026-12-04T20:44:26+00:00",
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": "pro"
+  },
+  "mangomint.com/salonjobs": {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/salonjobs/",
+   "title": "Mangomint | Salon & Spa Software | Booking & Management",
+   "date": "2026-12-07T19:44:29+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "0c3bf47f41a058c7",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "mangomint.com/referral/himc": {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/referral/himc/",
+   "title": "Med Spa Software: HIPAA-Compliant Booking & EMR | Mangomint",
+   "date": "2026-12-01T16:13:39+00:00",
+   "lastmod": "2026-12-01T16:13:39+00:00",
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "8512926de76b2cc1",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "mangomint.com/referral/nmdn": {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/referral/nmdn/",
+   "title": "Med Spa Software: HIPAA-Compliant Booking & EMR | Mangomint",
+   "date": "2026-12-01T16:11:02+00:00",
+   "lastmod": "2026-12-01T16:11:02+00:00",
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "8512926de76b2cc1",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "mangomint.com/blog/best-new-mangomint-features-of-2026": {
+   "site": "Mangomint",
+   "url": "https://www.mangomint.com/blog/best-new-mangomint-features-of-2026/",
+   "title": "Best new Mangomint features of 2026 | Mangomint Salon and Spa Software",
+   "date": "2026-12-04T17:51:41+00:00",
+   "lastmod": "2026-12-04T17:51:41+00:00",
+   "first_seen": "2026-12-07T19:44:29+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:44:29+00:00",
+   "prog": null,
+   "pub": "2026-12-04T00:00:00+00:00",
+   "mod": null,
+   "fp": "e29ea9ffe4b223df",
+   "dates_checked": "2026-12-07T19:44:29+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   }
@@ -120326,7 +120581,7 @@
   },
   "Zenoti": {
    "initialized": true,
-   "count": 634
+   "count": 632
   },
   "Mindbody": {
    "initialized": true,
@@ -120334,11 +120589,11 @@
   },
   "Vagaro": {
    "initialized": true,
-   "count": 348
+   "count": 350
   },
   "Mangomint": {
    "initialized": true,
-   "count": 887
+   "count": 891
   },
   "Phorest": {
    "initialized": true,
