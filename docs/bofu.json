@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Client-experience and booking software for salons, spas, medspas, and barbershops",
   "you": "Boulevard",
-  "generated": "2026-12-07T19:48:47+00:00",
+  "generated": "2026-12-15T01:59:31+00:00",
   "state_updated": "2026-10-19T03:02:34+00:00",
   "repo": "nico497/Boulevard-Radar"
  },
@@ -50,8 +50,8 @@
   },
   {
    "name": "Zenoti",
-   "tracked": 640,
-   "considered": 547,
+   "tracked": 643,
+   "considered": 550,
    "own_pricing": "https://www.zenoti.com/platform/dynamic-pricing",
    "hubs": [
     "https://www.zenoti.com/compare"
@@ -59,22 +59,22 @@
   },
   {
    "name": "Mindbody",
-   "tracked": 1048,
-   "considered": 0,
+   "tracked": 1072,
+   "considered": 1,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Vagaro",
-   "tracked": 373,
+   "tracked": 374,
    "considered": 0,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Mangomint",
-   "tracked": 894,
-   "considered": 893,
+   "tracked": 900,
+   "considered": 899,
    "own_pricing": "https://www.mangomint.com/pricing/",
    "hubs": [
     "https://www.mangomint.com/go/customers/"
@@ -82,8 +82,8 @@
   },
   {
    "name": "Phorest",
-   "tracked": 4715,
-   "considered": 4127,
+   "tracked": 4731,
+   "considered": 4143,
    "own_pricing": "https://www.phorest.com/pricing/",
    "hubs": [
     "https://www.phorest.com/compare/",
@@ -126,7 +126,7 @@
  ],
  "excluded": {
   "webinars, glossary, events and category pages": 94,
-  "templated pages": 2009
+  "templated pages": 2033
  },
  "pages": [
   {
