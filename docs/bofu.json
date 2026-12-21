@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Client-experience and booking software for salons, spas, medspas, and barbershops",
   "you": "Boulevard",
-  "generated": "2026-12-15T01:59:31+00:00",
+  "generated": "2026-12-21T15:36:13+00:00",
   "state_updated": "2026-10-19T03:02:34+00:00",
   "repo": "nico497/Boulevard-Radar"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Boulevard",
-   "tracked": 602,
-   "considered": 602,
+   "tracked": 609,
+   "considered": 609,
    "own_pricing": "https://www.joinblvd.com/pricing",
    "hubs": [
     "https://www.joinblvd.com/customer-stories",
@@ -50,8 +50,8 @@
   },
   {
    "name": "Zenoti",
-   "tracked": 643,
-   "considered": 550,
+   "tracked": 645,
+   "considered": 552,
    "own_pricing": "https://www.zenoti.com/platform/dynamic-pricing",
    "hubs": [
     "https://www.zenoti.com/compare"
@@ -59,7 +59,7 @@
   },
   {
    "name": "Mindbody",
-   "tracked": 1072,
+   "tracked": 1076,
    "considered": 1,
    "own_pricing": null,
    "hubs": []
@@ -73,8 +73,8 @@
   },
   {
    "name": "Mangomint",
-   "tracked": 900,
-   "considered": 899,
+   "tracked": 903,
+   "considered": 902,
    "own_pricing": "https://www.mangomint.com/pricing/",
    "hubs": [
     "https://www.mangomint.com/go/customers/"
@@ -82,8 +82,8 @@
   },
   {
    "name": "Phorest",
-   "tracked": 4731,
-   "considered": 4143,
+   "tracked": 4767,
+   "considered": 4179,
    "own_pricing": "https://www.phorest.com/pricing/",
    "hubs": [
     "https://www.phorest.com/compare/",
@@ -126,7 +126,7 @@
  ],
  "excluded": {
   "webinars, glossary, events and category pages": 94,
-  "templated pages": 2033
+  "templated pages": 2037
  },
  "pages": [
   {
@@ -145,6 +145,15 @@
    "type": "alt",
    "targets": [
     "Mindbody"
+   ]
+  },
+  {
+   "site": "Boulevard",
+   "url": "https://www.joinblvd.com/blog/vagaro-alternatives",
+   "path": "/blog/vagaro-alternatives",
+   "type": "alt",
+   "targets": [
+    "Vagaro"
    ]
   },
   {
@@ -417,6 +426,20 @@
    "site": "Boulevard",
    "url": "https://www.joinblvd.com/customer-stories/jeffrey-lamorte-salons",
    "path": "/customer-stories/jeffrey-lamorte-salons",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Boulevard",
+   "url": "https://www.joinblvd.com/customer-stories/lash-lovers",
+   "path": "/customer-stories/lash-lovers",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Boulevard",
+   "url": "https://www.joinblvd.com/customer-stories/liz-diane-aesthetics",
+   "path": "/customer-stories/liz-diane-aesthetics",
    "type": "case",
    "targets": []
   },
@@ -1480,6 +1503,24 @@
    "targets": [
     "Mindbody",
     "Vagaro"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare1/zenoti-vs-booker",
+   "path": "/compare1/zenoti-vs-booker",
+   "type": "vs_you",
+   "targets": [
+    "Booker"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare1/zenoti-vs-boulevard",
+   "path": "/compare1/zenoti-vs-boulevard",
+   "type": "vs_you",
+   "targets": [
+    "Boulevard"
    ]
   },
   {
