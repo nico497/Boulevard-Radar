@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Client-experience and booking software for salons, spas, medspas, and barbershops",
   "you": "Boulevard",
-  "generated": "2026-12-21T15:36:13+00:00",
+  "generated": "2026-12-28T16:52:50+00:00",
   "state_updated": "2026-10-19T03:02:34+00:00",
   "repo": "nico497/Boulevard-Radar"
  },
@@ -50,8 +50,8 @@
   },
   {
    "name": "Zenoti",
-   "tracked": 645,
-   "considered": 552,
+   "tracked": 672,
+   "considered": 579,
    "own_pricing": "https://www.zenoti.com/platform/dynamic-pricing",
    "hubs": [
     "https://www.zenoti.com/compare"
@@ -59,7 +59,7 @@
   },
   {
    "name": "Mindbody",
-   "tracked": 1076,
+   "tracked": 1080,
    "considered": 1,
    "own_pricing": null,
    "hubs": []
@@ -73,8 +73,8 @@
   },
   {
    "name": "Mangomint",
-   "tracked": 903,
-   "considered": 902,
+   "tracked": 913,
+   "considered": 912,
    "own_pricing": "https://www.mangomint.com/pricing/",
    "hubs": [
     "https://www.mangomint.com/go/customers/"
@@ -126,7 +126,7 @@
  ],
  "excluded": {
   "webinars, glossary, events and category pages": 94,
-  "templated pages": 2037
+  "templated pages": 2041
  },
  "pages": [
   {
@@ -1248,6 +1248,105 @@
    "path": "/success-stories/well-infused-2",
    "type": "case",
    "targets": []
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-booker",
+   "path": "/compare-zenoti/zenoti-vs-booker",
+   "type": "vs_you",
+   "targets": [
+    "Booker"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-booksy",
+   "path": "/compare-zenoti/zenoti-vs-booksy",
+   "type": "vs_you",
+   "targets": [
+    "Booksy"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-boulevard",
+   "path": "/compare-zenoti/zenoti-vs-boulevard",
+   "type": "vs_you",
+   "targets": [
+    "Boulevard"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-fresha-uk",
+   "path": "/compare-zenoti/zenoti-vs-fresha-uk",
+   "type": "vs_you",
+   "targets": [
+    "Fresha"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-glossgenius",
+   "path": "/compare-zenoti/zenoti-vs-glossgenius",
+   "type": "vs_you",
+   "targets": [
+    "GlossGenius"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-mangomint",
+   "path": "/compare-zenoti/zenoti-vs-mangomint",
+   "type": "vs_you",
+   "targets": [
+    "Mangomint"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-mindbody",
+   "path": "/compare-zenoti/zenoti-vs-mindbody",
+   "type": "vs_you",
+   "targets": [
+    "Mindbody"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-phorest-uk",
+   "path": "/compare-zenoti/zenoti-vs-phorest-uk",
+   "type": "vs_you",
+   "targets": [
+    "Phorest"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-salonbiz",
+   "path": "/compare-zenoti/zenoti-vs-salonbiz",
+   "type": "vs_you",
+   "targets": [
+    "SalonBiz"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-square-appointments",
+   "path": "/compare-zenoti/zenoti-vs-square-appointments",
+   "type": "vs_you",
+   "targets": [
+    "Square Appointments"
+   ]
+  },
+  {
+   "site": "Zenoti",
+   "url": "https://www.zenoti.com/compare-zenoti/zenoti-vs-vagaro",
+   "path": "/compare-zenoti/zenoti-vs-vagaro",
+   "type": "vs_you",
+   "targets": [
+    "Vagaro"
+   ]
   },
   {
    "site": "Zenoti",

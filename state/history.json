@@ -479,6 +479,54 @@
      "pages": 4
     }
    }
+  },
+  {
+   "week": "2026-W53",
+   "date": "2026-12-28T16:48:18+00:00",
+   "sites": {
+    "Boulevard": {
+     "new": 0,
+     "updated": 6,
+     "removed": 2,
+     "pages": 542
+    },
+    "Zenoti": {
+     "new": 1,
+     "updated": 3,
+     "removed": 2,
+     "pages": 661
+    },
+    "Mindbody": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 1
+    },
+    "Vagaro": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Mangomint": {
+     "new": 10,
+     "updated": 15,
+     "removed": 14,
+     "pages": 896
+    },
+    "Phorest": {
+     "new": 0,
+     "updated": 17,
+     "removed": 0,
+     "pages": 4179
+    },
+    "Fresha": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 4
+    }
+   }
   }
  ]
 }
